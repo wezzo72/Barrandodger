@@ -1,0 +1,4 @@
+Batch import continued on Mon Nov 30 04:20:16 UTC 2026
+Scanned root, recent modifications, THE WITNESS REMAINS folder, and additional pages.
+No new unique sizable PDFs found. Existing IDs skipped. Small placeholders skipped. No attack plan titles encountered.
+Current count remains 1386 in primary archive.
