@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>In-Browser SHA-256 Hash Verifier | Barran Dodger Archive</title>
+<style>
+body{margin:0;background:#EDE5D5;color:#1A1612;font-family:"Palatino Linotype",Palatino,serif;line-height:1.7;font-size:18px}
+.wrap{max-width:920px;margin:auto;padding:28px 18px 100px}
+a{color:#702B32;text-decoration:underline;border-bottom:1px solid #B99A55}
+h1,h2{font-family:Georgia,serif;color:#111B2C}
+.disclaimer{background:#F7F1E6;border-left:4px solid #702B32;padding:14px 16px;margin:16px 0}
+#dropzone{border:2px dashed #B99A55;padding:40px;text-align:center;margin:20px 0;background:#F7F1E6;cursor:pointer}
+#dropzone.dragover{background:#EDE5D5;border-color:#702B32}
+#result{background:#111B2C;color:#EDE5D5;padding:16px;margin:16px 0;font-family:monospace;word-break:break-all;display:none}
+button{background:#111B2C;color:#EDE5D5;border:1px solid #B99A55;padding:10px 20px;font-size:1rem;cursor:pointer}
+button:hover{color:#B99A55}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="eyebrow" style="font-size:.72rem;letter-spacing:.16em;color:#702B32;font-weight:700;text-transform:uppercase">CLIENT-SIDE VERIFICATION · NOT A FINDING</p>
+<h1>In-Browser SHA-256 Hash Verifier</h1>
+<p>Compute the SHA-256 digest of any file entirely in your browser. No data is uploaded. This supports independent recomputation of sealed artefacts in the Barran Dodger Archive.</p>
+
+<div class="disclaimer">
+<strong>Zero-trust client-side tool.</strong> Files never leave your device. Compare the resulting hash against published values, companion .sha256 files, Git history, or OpenTimestamps receipts. A matching hash confirms byte-level content under standard cryptographic assumptions (SHA-256 second-preimage resistance ≈ 2<sup>−256</sup>). Residual risk remains negligible under the multi-layer protocol. This does not address the substantive content of any document.
+</div>
+
+<div id="dropzone">
+<strong>Drop a file here or click to select</strong><br>
+<small>PDF, HTML, or any file. Computation happens locally via Web Crypto API.</small>
+<input type="file" id="fileInput" style="display:none" multiple>
+</div>
+
+<button onclick="document.getElementById('fileInput').click()">Select File(s)</button>
+
+<div id="result"></div>
+
+<h2>How This Strengthens Fortification</h2>
+<p>This verifier adds a practical, independent examination layer that does not depend on GitHub Actions billing or external services. Under the Forensic Probability & Verification Framework, independent recomputation is the primary path to practical certainty (P ≈ 1) of byte-level content matching a published hash. Residual risk of undetected post-seal alteration remains bounded well below 10<sup>−40</sup> via multi-layer union bound.</p>
+
+<p><a href="index.html">← Return to main archive</a> · <a href="forensic-probability-verification-framework.html">Forensic Probability Framework</a> · <a href="independent-examination-30-november-2026-late-evening.html">Late-Evening 30 November 2026 Examination</a></p>
+
+<footer style="margin-top:40px;font-size:.85rem;color:#718078;border-top:1px solid #B99A55;padding-top:20px">
+THE WITNESS REMAINS. Independent verification invited.<br>
+Not a court. Not a verdict. Not legal advice.
+</footer>
+</div>
+
+<script>
+const dropzone = document.getElementById('dropzone');
+const fileInput = document.getElementById('fileInput');
+const resultDiv = document.getElementById('result');
+
+['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+  dropzone.addEventListener(eventName, preventDefaults, false);
+});
+function preventDefaults(e) { e.preventDefault(); e.stopPropagation(); }
+
+['dragenter', 'dragover'].forEach(eventName => {
+  dropzone.addEventListener(eventName, () => dropzone.classList.add('dragover'), false);
+});
+['dragleave', 'drop'].forEach(eventName => {
+  dropzone.addEventListener(eventName, () => dropzone.classList.remove('dragover'), false);
+});
+
+dropzone.addEventListener('drop', handleDrop, false);
+fileInput.addEventListener('change', handleFiles, false);
+
+function handleDrop(e) { handleFiles({ target: { files: e.dataTransfer.files } }); }
+
+async function handleFiles(e) {
+  const files = e.target.files || e.dataTransfer.files;
+  resultDiv.style.display = 'block';
+  resultDiv.innerHTML = '<strong>Computing SHA-256 (client-side)...</strong><br>';
+  for (const file of files) {
+    try {
+      const hash = await computeSHA256(file);
+      resultDiv.innerHTML += `<br><strong>${file.name}</strong> (${file.size} bytes)<br><code>${hash}</code><br>`;
+    } catch (err) {
+      resultDiv.innerHTML += `<br><strong>${file.name}</strong>: Error — ${err.message}<br>`;
+    }
+  }
+}
+
+async function computeSHA256(file) {
+  const buffer = await file.arrayBuffer();
+  const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+}
+</script>
+</body>
+</html>
