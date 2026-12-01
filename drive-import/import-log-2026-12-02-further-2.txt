@@ -1,0 +1,1 @@
+Further continued scan 2 December 2026: scanned additional folders including evidence-forensic (containing several large PDFs already checked), pdf-archive (empty), and others. No additional unique sizable PDFs found not already present in the trees. Count remains 1396. Skipped existing and small placeholders. No attack-plan titles. Process continues as requested.
