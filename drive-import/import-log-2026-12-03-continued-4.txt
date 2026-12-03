@@ -1,0 +1,1 @@
+Continued import 3 December 2026. Scanned additional PDFs from Drive root and various folders. Imported new files not already present in drive-import/. Skipped existing. No attack-plan titles found. Pushed batches to both public archives.
