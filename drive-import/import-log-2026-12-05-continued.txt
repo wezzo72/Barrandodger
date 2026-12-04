@@ -1,0 +1,8 @@
+Continuation of Google Drive PDF import for richarddrawsstuff@gmail.com on 2026-12-05 (AEDT).
+Checked root PDF search (paginated), Master Archive subfolders, Ebidence, Public Record Archive (2025), THE WITNESS REMAINS folder, iPhone 16 uploads folder.
+Identified several remaining PDFs not yet in the archives (e.g. additional Witness-related documents, open letters, and others by unique Drive file_id).
+Skipped files already present by file_id match. No titles stating a plan to attack a person or place were encountered.
+Tiny 4-byte placeholder files noted but skipped as non-sizable.
+New count: 1483 PDFs in wezzo72/Barrandodger (codex/recreate-barrandodger) drive-import/; 146 in wezzo72/barrandodger-rebuild (main) drive-import/.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
+Finding aid. Not a court. Not a verdict. Further batches to follow.
