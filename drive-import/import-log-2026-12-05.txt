@@ -1,0 +1,7 @@
+Continued Google Drive PDF import for richarddrawsstuff@gmail.com on 2026-12-05 (AEDT).
+Checked root and several folders including Master Archive, Ebidence, and recent search results.
+Most sizable PDFs are already present in the archives (IDs matched). Small 4-byte placeholder files (content 'Gone') were noted but not all duplicated.
+Skipped already-present files. No titles stating a plan to attack a person or place were encountered.
+New count: 1416 PDFs in drive-import on the Barrandodger public archive.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
+Finding aid. Not a court. Not a verdict.
