@@ -1,0 +1,8 @@
+Continuation of Google Drive PDF import for richarddrawsstuff@gmail.com on 2026-12-07 (AEDT).
+Checked Public Record Archive (2025) folder, iPhone 16 uploads folder, Master Archive subfolders, and root.
+Identified 11 new sizable PDFs not present by file_id (e.g. Doctrine of Complicity by Deliberate Omission, Glory & Remembrance, How Does Blockchain Evidence Change..., Christina Ma recommending SILS, Credit Contract Schedule, and others).
+Skipped 4-byte placeholder files and any already present. No titles stating a plan to attack a person or place were encountered.
+New files downloaded locally for verification. Binary push limited by interface; further batches to follow with full binary content.
+New count approximate: previous ~1483 in Barrandodger, ~146 in rebuild; +11 pending full push.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
+Finding aid. Not a court. Not a verdict.
