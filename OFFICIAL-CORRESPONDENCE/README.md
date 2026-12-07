@@ -156,3 +156,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 
 - [2025 government correspondence audit — batch 14](2025/2025-government-correspondence-audit-batch-14.md): ten further threads, 551 messages; includes the completed NSW Trustee & Guardian internal review that set aside the original vehicle-disposal decision.
 - [NSW Trustee & Guardian internal review outcome — extracted text, 4 December 2025](2025/NSW-TRUSTEE-GUARDIAN/2025-12-04-IROD-internal-review-outcome-extracted.md): transcription and analysis of the three PDF attachments, including the set-aside decision, reasons, evidence requested and NCAT external-review pathway.
+
+- [2025 government correspondence audit — batch 15](2025/2025-government-correspondence-audit-batch-15.md): ten further threads, 521 messages; includes NSW Trustee & Guardian accommodation-funding conditions, NDIS Commission intake, IBAC acknowledgements and media routing. 2025 batches 01–15: 142 threads and 4,541 messages.
