@@ -158,3 +158,6 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [NSW Trustee & Guardian internal review outcome — extracted text, 4 December 2025](2025/NSW-TRUSTEE-GUARDIAN/2025-12-04-IROD-internal-review-outcome-extracted.md): transcription and analysis of the three PDF attachments, including the set-aside decision, reasons, evidence requested and NCAT external-review pathway.
 
 - [2025 government correspondence audit — batch 15](2025/2025-government-correspondence-audit-batch-15.md): ten further threads, 521 messages; includes NSW Trustee & Guardian accommodation-funding conditions, NDIS Commission intake, IBAC acknowledgements and media routing. 2025 batches 01–15: 142 threads and 4,541 messages.
+
+- [2025 government correspondence audit — batch 16](2025/2025-government-correspondence-audit-batch-16.md): ten further threads, 541 messages; includes the original NSW Trustee & Guardian Ford Territory disposal decision and $150 allowance / $100 accommodation payment response.
+- [NSW Trustee & Guardian initial vehicle-disposal decision — extracted text, 11 November 2025](2025/NSW-TRUSTEE-GUARDIAN/2025-11-11-initial-vehicle-disposal-decision-extracted.md): OCR transcription of the original decision letter, review deadline and cross-reference to the later decision being set aside.
