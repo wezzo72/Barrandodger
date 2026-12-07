@@ -82,3 +82,20 @@ Attachments are not yet fully downloaded or preserved. A message's attachment id
 6. Publish the resulting index and preservation files here only after each batch has actually been retrieved and checked.
 
 **Principle:** PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
+
+
+## Records actually preserved in this repository
+
+The following correspondence has now been retrieved from Gmail and committed as separate UTF-8 Markdown records:
+
+- [NSW Ministry of Health GIPA — original 5 March 2026 sent request](NSW-HEALTH-GIPA/2026-03-05-FOI-request-and-correspondence.md). The retrieved thread contains one sent message; the corresponding automatic reply and follow-up are preserved separately.
+- [NSW Ministry of Health GIPA — 5 March 2026 automatic reply and follow-up](NSW-HEALTH-GIPA/2026-03-05-GIPA-automatic-reply-and-follow-up.md). This thread contains a Ministry of Health GIPA inbox automatic response and the sender's follow-up. It is an acknowledgement/routing response, not a decision on the information request.
+- [NSW Ombudsman — 2–3 January 2026 acknowledgement thread](OMBUDSMAN-NSW/2026-01-02-to-2026-01-03-acknowledgement-thread.md). Five messages were retrieved: the initial acknowledgement, the sender's follow-up and repeated acknowledgements. No substantive decision or outcome appears in this retrieved thread. This does not prove that no later response exists elsewhere.
+
+### Additional cross-agency thread located
+
+A separate 42-message Gmail thread beginning 24 December 2025 was retrieved. It records a multi-agency email sent to NDIS, Queensland Public Guardian, Queensland Human Rights Commission, Queensland Ombudsman, Legal Aid Queensland, Queensland Advocacy Inc, Queensland Police, Australian Human Rights Commission and media recipients. The thread includes delivery-failure notices for some addresses, an automated Guardian Australia acknowledgement, an NDIS Commission response, Queensland Human Rights Commission correspondence, Public Guardian correspondence and Queensland Advocacy Inc correspondence. It therefore cannot accurately be described as “no response”. Its detailed message-by-message preservation and classification remains outstanding.
+
+### Method and format
+
+This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Markdown using the connected Gmail and GitHub services. No spreadsheet, data-analysis runtime or PDF-generation tool was used. These are text preservation records, not PDF exports. Attachment identifiers are recorded when returned by Gmail, but attachment bytes have not yet been downloaded or archived. The full mailbox remains unprocessed.
