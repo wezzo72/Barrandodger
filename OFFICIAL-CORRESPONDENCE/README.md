@@ -1,0 +1,84 @@
+# Official Correspondence — Institutional Response Record
+
+**Project status:** Initial inventory and methodology record  
+**Mailbox searched:** `richarddrawsstuff@gmail.com`  
+**Coverage requested:** All agencies and relevant institutions across the available Gmail history  
+**Search date:** 7 December 2026
+
+## Important status statement
+
+This is an initial, incomplete inventory. It is **not** a complete mailbox export, a final count of unique complaints, or proof that every message went unanswered.
+
+The initial Gmail search `in:sent to:gov.au` returned an estimated **2,779+ matching threads**. The estimate is a lower-bound search estimate, not a verified message count. Annual searches returned the following estimates:
+
+| Year | Gmail search estimate | Threads returned in first page |
+|---|---:|---:|
+| 2026 | 829 | 50 |
+| 2025 | 357 | 50 |
+| 2024 | 106 | 50 |
+| 2023 | 517 | 50 |
+| 2022 | 504 | 50 |
+| 2021 | 297 | 50 |
+| 2020 | 9 | 9 |
+
+These annual estimates sum to 2,619; they are not additive proof of a unique total because Gmail search results can overlap across messages and threads, and the connector returned only the first 50 threads for years with larger result sets. A separate broad query estimated 2,779+.
+
+## Agencies and institutions already visible in the initial search sample
+
+The search results include correspondence addressed to or involving:
+- National Disability Insurance Agency (NDIA) and NDIS Quality and Safeguards Commission
+- Comcare and the Administrative Appeals Tribunal (AAT)
+- Commonwealth and state Ombudsman offices
+- Independent Broad-based Anti-corruption Commission (IBAC)
+- Victorian Inspectorate and Victorian equal opportunity / human-rights bodies
+- Australian Securities and Investments Commission (ASIC)
+- Australian Prudential Regulation Authority (APRA)
+- Australian Financial Security Authority (AFSA)
+- Australian Taxation Office (ATO)
+- Fair Work Commission
+- Victorian Civil and Administrative Tribunal (VCAT)
+- NSW Trustee and Guardian / Public Guardian
+- NSW and Victorian police and government departments
+- Legal aid and other legal-support organisations
+- WorkSafe Victoria and health oversight bodies
+
+This list is preliminary, based on visible recipient addresses and subject lines. It is not an exhaustive agency register.
+
+## Classification rules
+
+Every thread must be examined before assigning a response status:
+
+1. **Substantive response located** — a reply addresses the issue or provides a decision, action, referral or explanation.
+2. **Acknowledgement only** — automated or human acknowledgement without substantive resolution.
+3. **Partial response** — some questions or requested actions are addressed, others remain open.
+4. **No response located in searched material** — no reply was found in the material examined; this does not prove no response exists elsewhere.
+5. **Unclear / requires review** — forwarded chains, mixed recipients, missing attachments or ambiguous thread structure prevent a reliable classification.
+
+A sent message or a thread with one visible message is not, by itself, proof of institutional non-response. Search results can match one message while the conversation thread contains replies; quoted material can also contain earlier correspondence.
+
+## Preservation standard
+
+For each examined thread, preserve the original Gmail date, sender, recipients, CC, subject, body, attachment names/identifiers where available, and Gmail thread reference. Keep the original correspondence separate from analytical commentary. Do not silently rewrite, paraphrase, or remove content from the preservation copy.
+
+## Retrieval limitations encountered
+
+The Gmail search connector exposes a maximum of 50 threads per query. For several annual searches with hundreds of estimated matches, it returned 50 threads and did not expose a continuation token in the response. This means the complete history cannot be claimed from those results alone. Narrower date partitions and additional searches across non-government domains are required.
+
+Attachments are not yet fully downloaded or preserved. A message's attachment identifier is not the attachment file itself.
+
+## Initial examples reviewed
+
+- A 2020 email titled **“Medical malpractice and professional misconduct by a GP”** was retrieved as a single-message sent thread addressed to the Victorian Mental Health Complaints Commissioner. The retrieved thread contains no reply. Its status is therefore **“no reply located in this retrieved thread”**, not a definitive finding that the agency never responded.
+- A 2020 **“Artist support”** correspondence thread with Creative Victoria contains substantive replies offering grant-program guidance and further funding information. It must not be classified as unanswered.
+- A 2015 thread returned by a broad search contains multiple replies from personal and professional contacts. This demonstrates why the thread body must be inspected and why search matching alone cannot establish an unanswered agency complaint.
+
+## Next stages
+
+1. Partition each year into smaller date ranges so the 50-thread ceiling does not conceal results.
+2. Expand beyond `.gov.au` to statutory authorities, regulators, service providers, legal organisations, advocacy bodies, media and other relevant institutions.
+3. Retrieve complete message threads and available attachment files.
+4. Cross-check each sent contact against received replies and subsequent follow-ups.
+5. Produce agency-by-agency chronologies, response classifications and PDF preservation volumes.
+6. Publish the resulting index and preservation files here only after each batch has actually been retrieved and checked.
+
+**Principle:** PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
