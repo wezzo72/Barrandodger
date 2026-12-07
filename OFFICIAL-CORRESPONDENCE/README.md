@@ -163,3 +163,32 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [NSW Trustee & Guardian initial vehicle-disposal decision — extracted text, 11 November 2025](2025/NSW-TRUSTEE-GUARDIAN/2025-11-11-initial-vehicle-disposal-decision-extracted.md): OCR transcription of the original decision letter, review deadline and cross-reference to the later decision being set aside.
 
 - [2025 government correspondence audit — batch 17](2025/2025-government-correspondence-audit-batch-17.md): ten further threads, 458 messages; includes NDIS Commission intake acknowledgements and repeated Ombudsman / NDIA / Federal Court / Transparency International delivery failures. 2025 batches 01–17: 162 threads and 5,539 messages; 20 retrieved thread IDs remain unopened.
+
+
+## Expanded historical Gmail inventory — 8 December 2026
+
+The following year-partitioned searches were run across sent mail. Each query returned at most 50 thread summaries and did not provide a continuation token, so these are **partial annual inventories**, not complete year exports. Counts below are search estimates, not verified unique agency threads.
+
+| Year | Gmail sent-thread estimate | Threads returned | Agency/public-institution recipient matches |
+|---|---:|---:|---:|
+| 2026 | 1,302+ | 50 | 41 |
+| 2025 | 510+ | 50 | 34 |
+| 2024 | 401+ | 50 | 29 |
+| 2023 | 1,947+ | 50 | 23 |
+| 2022 | 1,679+ | 50 | 20 |
+| 2021 | 941+ | 50 | 24 |
+| 2020 | 76+ | 50 | 10 |
+
+**181 filtered agency/public-institution thread summaries** were added to the year inventories. The annual searches returned 350 thread summaries in total (50 per year); the recipient filter was applied to the returned subset. These inventories may overlap earlier audit batches and must be deduplicated by Gmail thread ID before totals are combined.
+
+### Year inventories
+- [2026 sent agency inventory](INVENTORY/2026-sent-agency-inventory.md)
+- [2025 sent agency inventory](INVENTORY/2025-sent-agency-inventory.md)
+- [2024 sent agency inventory](INVENTORY/2024-sent-agency-inventory.md)
+- [2023 sent agency inventory](INVENTORY/2023-sent-agency-inventory.md)
+- [2022 sent agency inventory](INVENTORY/2022-sent-agency-inventory.md)
+- [2021 sent agency inventory](INVENTORY/2021-sent-agency-inventory.md)
+- [2020 sent agency inventory](INVENTORY/2020-sent-agency-inventory.md)
+- [2026 recent agency threads — full-text review](2026/2026-recent-agency-threads-full-text-review.md)
+
+A further 12 recent 2026 threads were retrieved in plain-text format for full-message review, containing 360 messages according to Gmail thread metadata. This sample has not yet been deduplicated against the earlier 80-thread audit. Personal email addresses in the inventory are represented as recipient domains where possible.
