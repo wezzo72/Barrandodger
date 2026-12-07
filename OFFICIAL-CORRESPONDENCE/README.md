@@ -141,3 +141,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [2025 government correspondence audit — batch 06](2025/2025-government-correspondence-audit-batch-06.md): ten further September threads, 628 messages; includes NSW Trustee & Guardian payment response, NDIS Commission intake acknowledgements and extensive delivery failures. 2025 batches 01–06: 60 threads and 1,158 messages.
 
 - [2025 government correspondence audit — batch 07](2025/2025-government-correspondence-audit-batch-07.md): ten further threads, 526 messages; includes PM&C revised FOI decision FOI/2022/045IC and OAIC review MR22/00677. 2025 batches 01–07: 70 threads and 1,684 messages.
+
+- [2025 government correspondence audit — batch 08](2025/2025-government-correspondence-audit-batch-08.md): ten further threads, 159 messages; includes SAPOL Internal Investigation Section responses (including C2025-2272), SAPOL Media acknowledgement and OPA jurisdiction response. 2025 batches 01–08: 80 threads and 1,843 messages.
