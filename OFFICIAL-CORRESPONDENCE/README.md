@@ -161,3 +161,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 
 - [2025 government correspondence audit — batch 16](2025/2025-government-correspondence-audit-batch-16.md): ten further threads, 541 messages; includes the original NSW Trustee & Guardian Ford Territory disposal decision and $150 allowance / $100 accommodation payment response.
 - [NSW Trustee & Guardian initial vehicle-disposal decision — extracted text, 11 November 2025](2025/NSW-TRUSTEE-GUARDIAN/2025-11-11-initial-vehicle-disposal-decision-extracted.md): OCR transcription of the original decision letter, review deadline and cross-reference to the later decision being set aside.
+
+- [2025 government correspondence audit — batch 17](2025/2025-government-correspondence-audit-batch-17.md): ten further threads, 458 messages; includes NDIS Commission intake acknowledgements and repeated Ombudsman / NDIA / Federal Court / Transparency International delivery failures. 2025 batches 01–17: 162 threads and 5,539 messages; 20 retrieved thread IDs remain unopened.
