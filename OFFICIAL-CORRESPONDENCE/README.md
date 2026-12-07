@@ -131,3 +131,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [2025 government correspondence audit — batch 01](2025/2025-government-correspondence-audit-batch-01.md): first ten distinct January–February search threads, 47 messages; includes Administrative Review Tribunal procedural correspondence and NDIS Commission complaint intake reference 4-44418923357.
 
 - [2025 government correspondence audit — batch 02](2025/2025-government-correspondence-audit-batch-02.md): ten further threads, 50 messages; includes Attorney-General correspondence, NDIA Payments Integrity review, NSW Trustee & Guardian funding response and Legal Aid NSW service response.
+
+- [2025 government correspondence audit — batch 03](2025/2025-government-correspondence-audit-batch-03.md): ten further threads, 46 messages; includes NSW Trustee & Guardian funding/accommodation and compensation correspondence, ART listing, Legal Aid appointment, and AFCA intake response.
