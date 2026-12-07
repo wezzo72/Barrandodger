@@ -135,3 +135,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [2025 government correspondence audit — batch 03](2025/2025-government-correspondence-audit-batch-03.md): ten further threads, 46 messages; includes NSW Trustee & Guardian funding/accommodation and compensation correspondence, ART listing, Legal Aid appointment, and AFCA intake response.
 
 - [2025 government correspondence audit — batch 04](2025/2025-government-correspondence-audit-batch-04.md): ten further threads, 184 messages; includes NDIA contact restrictions, ART hearing directions, NDIS Commission intake and IMHA advocacy offer. 2025 batches 01–04: 40 threads and 327 messages.
+
+- [2025 government correspondence audit — batch 05](2025/2025-government-correspondence-audit-batch-05.md): ten further threads, 203 messages; includes ART proposal for a hearing on the papers and delivery-barrier evidence. 2025 batches 01–05: 50 threads and 530 messages.
