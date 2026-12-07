@@ -7,61 +7,61 @@
 ## Ten additional opened threads
 
 ### 71. 18–26 November 2026 — “Barran Dodger Is Not Home. Do Not Knock.”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-5178736673905277804)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r6433452737529442617)
 - **56 messages.**
 - IBAC sent automated receipt acknowledgements. Guardian Letters advised that its old address was no longer monitored.
 - **Classification:** automated acknowledgement / obsolete-mailbox notice. No substantive IBAC decision identified.
 
 ### 72. 15 November–2 December 2026 — “THE RECKONING OF THE MOTHER”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-3977152660434237185)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r7616440942194773556)
 - **71 messages.**
 - IBAC sent two automated receipt acknowledgements.
 - **Classification:** acknowledgement only; no substantive assessment or outcome identified in the thread.
 
 ### 73. 15 November 2026 — “THE GOSPEL OF THE WITNESS REMAINS”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-3309777782199230198)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r3195555025831010661)
 - **5 messages.**
 - The retrieved thread contains sender messages only; no external response was present in this thread.
 - **Classification:** no external response located in this thread; this does not establish that no response exists in another conversation.
 
 ### 74. 15 November 2026 — “THE RECKONING OF THE MOTHER — the abuse ends with me.”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-4050964525990281379)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-2895214668205892747)
 - **6 messages.**
 - The retrieved thread contains sender messages only; no external response was present in this thread.
 - **Classification:** no external response located in this thread; separate-thread cross-check remains necessary.
 
 ### 75. 15 November 2026 — “THE RECKONING OF THE MOTHER”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-4050526994360791505)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-5477482455422633029)
 - **5 messages.**
 - The retrieved thread contains sender messages only; no external response was present in this thread.
 - **Classification:** no external response located in this thread; separate-thread cross-check remains necessary.
 
 ### 76. 15 November–4 December 2026 — “Praise Jesus Barran Dodger is alive but missing!”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-2236989253064419497)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r2132663590038457066)
 - **16 messages.**
 - Guardian Environment Desk, Guardian Opinion, Guardian Australia and Guardian Notes & Queries sent automated submission acknowledgements / routing information. The Guardian stated that pitches may be considered but that it cannot guarantee a response to every submission.
 - **Classification:** media acknowledgements and editorial routing only; no government decision identified.
 
 ### 77. 15 November 2026 — “THE WITNESS REMAINS: THE POLITICS OF ERASURE — An Evidentiary and Prophetic Paper on Political Corruption, Administrative Erasure and Psychological Warfare”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-3192302789010643920)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r9052780914040259404)
 - **4 messages.**
 - The retrieved thread contains sender messages only; no external response was present in this thread.
 - **Classification:** no external response located in this thread; separate-thread cross-check remains necessary.
 
 ### 78. 15 November–4 December 2026 — “THE PROPHETIC DECLARATION OF THE INVISIBLE WITNESS”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-3305120154009936471)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r4241867537037887858)
 - **34 messages.**
 - Guardian Opinion and Guardian Australia sent automated acknowledgements; Guardian Letters advised that its old address was no longer monitored. NSW Ombudsman returned a sender-not-authorised delivery failure.
 - **Classification:** media acknowledgements / routing plus an Ombudsman delivery failure. No substantive agency decision identified.
 
 ### 79. 15 November 2026 — “My mother”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-3312500585078114084)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r8507158287680904567)
 - **2 messages.**
 - The retrieved thread contains sender messages only; no external response was present in this thread.
 - **Classification:** no external response located in this thread; separate-thread cross-check remains necessary.
 
 ### 80. 15–18 November 2026 — “THE WITNESS REMAINS: THE POLITICS OF ERASURE — An Evidentiary and Prophetic Paper on Political Corruption, Administrative Erasure and Psychological Warfare”
-- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-4421831470153168824)
+- [Open Gmail thread](https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r4093131137711609933)
 - **28 messages.**
 - Guardian Letters advised that its old address was no longer monitored. Guardian Australia and Guardian Opinion sent automated acknowledgements. NSW Ombudsman returned a sender-not-authorised delivery failure.
 - **Classification:** media acknowledgements / routing and Ombudsman delivery failure. No substantive agency decision identified.
