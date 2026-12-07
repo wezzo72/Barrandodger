@@ -15,7 +15,7 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 - [Annual government CC inventory](CC-MULTI-AGENCY/2026-12-08-cc-government-paginated-inventory.md)
 - [Additional institutional CC searches](CC-MULTI-AGENCY/2026-12-08-additional-institution-cc-searches.md)
 - [AAT/Comcare 2022 thread](CC-MULTI-AGENCY/2022-AAT-COMCARE-HEARING-PREFERENCES-THREAD.md)
-- [AAT/Comcare attachment register](../ATTACHMENTS/2022-AAT-COMCARE/attachment-register.md)
+- [AAT/Comcare attachment register](ATTACHMENTS/2022-AAT-COMCARE/attachment-register.md)
 
 ## Coverage status
 
