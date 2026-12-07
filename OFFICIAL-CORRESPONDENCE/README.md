@@ -143,3 +143,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [2025 government correspondence audit — batch 07](2025/2025-government-correspondence-audit-batch-07.md): ten further threads, 526 messages; includes PM&C revised FOI decision FOI/2022/045IC and OAIC review MR22/00677. 2025 batches 01–07: 70 threads and 1,684 messages.
 
 - [2025 government correspondence audit — batch 08](2025/2025-government-correspondence-audit-batch-08.md): ten further threads, 159 messages; includes SAPOL Internal Investigation Section responses (including C2025-2272), SAPOL Media acknowledgement and OPA jurisdiction response. 2025 batches 01–08: 80 threads and 1,843 messages.
+
+- [2025 government correspondence audit — batch 09](2025/2025-government-correspondence-audit-batch-09.md): ten further threads, 362 messages; includes NDIS Commission FOI guidance / invalid-request notice and complaints intake, plus Wisr and media replies. 2025 batches 01–09: 90 threads and 2,205 messages.
