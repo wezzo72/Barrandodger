@@ -112,3 +112,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [November 2026 government correspondence audit — batch 04](2026/2026-11-government-correspondence-audit-batch-04.md): ten further opened threads, 181 messages, including the substantive VDWC 104383 jurisdictional response and IPC intake acknowledgement. Combined batches 01–04: 40 distinct opened threads and 1,145 messages.
 
 - [November 2026 government correspondence audit — batch 05](2026/2026-11-government-correspondence-audit-batch-05.md): ten further opened threads, 325 messages. Combined batches 01–05: 50 distinct opened threads and 1,470 messages.
+
+- [November 2026 government correspondence audit — batch 06](2026/2026-11-government-correspondence-audit-batch-06.md): ten further opened threads, 484 messages. Combined batches 01–06: 60 distinct opened threads and 1,954 messages.
