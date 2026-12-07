@@ -1,0 +1,12 @@
+Continuation of Google Drive PDF import for richarddrawsstuff@gmail.com on 2026-12-08 (AEDT).
+Scanned root, Public Record Archive (2025) folder (1oRBT1rfkDx8DEYWb35xrEsbrMtPpL_jh), Master Archive and subfolders, THE WITNESS REMAINS, and others.
+Identified and imported additional PDFs not previously present by file_id:
+- Affidavit on the Existence and Operation of the Unspoken Mandate (1wWEDyKSfjUUrG5v5i0zs7FLsP8SDST3u)
+- Psychological Operations, Intelligence Surveillance, and State-Linked Harassment (1OXxudWPiGsjdUin-OBvy5UubuUEPqubV)
+- SMOKING GUN BRIEF — FORENSIC EVIDENCE SUMMARY (1B77DZtQUIKrHBGCa5U-fILsLURUG_YW5)
+Skipped already present files and 4-byte placeholders. No titles stating a plan to attack a person or place were encountered.
+Pushed each batch to both wezzo72/Barrandodger (codex/recreate-barrandodger) and wezzo72/barrandodger-rebuild (main) under drive-import/.
+New count in rebuild drive-import: approximately 133 PDFs (including new).
+Process continues across remaining folders. Do not stop after one folder.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
+Finding aid. Not a court. Not a verdict.
