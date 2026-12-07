@@ -99,3 +99,8 @@ A separate 42-message Gmail thread beginning 24 December 2025 was retrieved. It 
 ### Method and format
 
 This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Markdown using the connected Gmail and GitHub services. No spreadsheet, data-analysis runtime or PDF-generation tool was used. These are text preservation records, not PDF exports. Attachment identifiers are recorded when returned by Gmail, but attachment bytes have not yet been downloaded or archived. The full mailbox remains unprocessed.
+
+
+## Expanded historical audit batches
+
+- [November 2026 government correspondence audit — batch 01](2026/2026-11-government-correspondence-audit-batch-01.md): ten opened Gmail threads, 303 total messages, including agency acknowledgements, referrals, closure decisions, delivery failures and unresolved attachment review. This is a first inspected batch, not a complete archive.
