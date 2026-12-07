@@ -1,0 +1,11 @@
+THE WITNESS REMAINS — FINAL EDITION MANIFEST
+Foundational source words: 109880
+Supplement words: 5495
+URL occurrences across foundational report and supplement: 507
+Unique URL destinations across both texts: 133
+PDF pages: 195
+PDF clickable link annotations: 562
+TXT SHA-256: d95e523c6407113540ff96001c43fcad94e5d34337888caec1b54b72f6e072cd
+PDF SHA-256: 6f4a8fe6214a89849e66904459bfcc228de8cacebcb76c4fa6cf3680f7df881c
+URL register SHA-256: 7b3a0451b1667db595ce95efa10db04789e23e8c8197fac4c0e3bf4aeb2ed933
+Hashes identify these exported files only; they do not authenticate the truth of their contents.
