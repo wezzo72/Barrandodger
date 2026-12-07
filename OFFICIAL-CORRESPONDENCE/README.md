@@ -151,3 +151,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [2025 government correspondence audit — batch 11](2025/2025-government-correspondence-audit-batch-11.md): ten further threads, 316 messages; includes IBAC acknowledgements, delivery failures and superannuation-service correspondence. 2025 batches 01–11: 102 threads and 2,566 messages.
 
 - [2025 government correspondence audit — batch 12](2025/2025-government-correspondence-audit-batch-12.md): ten further threads, 364 messages; includes NDIS Commission intake, Aged Care Quality and Safety Commission guidance, GAP whistleblower intake and Anglicare acknowledgement. 2025 batches 01–12: 112 threads and 2,930 messages; 70 retrieved thread IDs remain unopened.
+
+- [2025 government correspondence audit — batch 13](2025/2025-government-correspondence-audit-batch-13.md): ten further threads, 539 messages; includes Public Guardian accommodation planning, NDIS Commission complaint intake, and provider service-agreement proposal. 2025 batches 01–13: 122 threads and 3,469 messages; 60 retrieved thread IDs remain unopened.
