@@ -1,0 +1,26 @@
+# Official correspondence archive — master index
+
+Repository: [wezzo72/Barrandodger](https://github.com/wezzo72/Barrandodger)
+
+This index tracks the Gmail correspondence preservation work under `OFFICIAL-CORRESPONDENCE`. Counts describe retrieved samples and preserved thread records, not the total historical mailbox.
+
+## Latest batch
+
+- [8 December 2026 continuation batch](2026-12-08-continuation-batch.md): targeted sent-mail searches across 20 institutional recipient domains for 2024–2026; 211 unique thread IDs across those three disjoint year partitions in the retrieved query results; 3 additional full threads preserved.
+- [CC multi-agency folder](CC-MULTI-AGENCY/): inventories and full-thread transcripts.
+- [Full-thread transcripts](CC-MULTI-AGENCY/FULL-THREADS/): chronological message bodies and message metadata.
+
+## Previously preserved material
+
+- [Annual government CC inventory](CC-MULTI-AGENCY/2026-12-08-cc-government-paginated-inventory.md)
+- [Additional institutional CC searches](CC-MULTI-AGENCY/2026-12-08-additional-institution-cc-searches.md)
+- [AAT/Comcare 2022 thread](CC-MULTI-AGENCY/2022-AAT-COMCARE-HEARING-PREFERENCES-THREAD.md)
+- [AAT/Comcare attachment register](../ATTACHMENTS/2022-AAT-COMCARE/attachment-register.md)
+
+## Coverage status
+
+**Incomplete.** Searches have been performed across several years and recipient domains, but no exhaustive all-years/all-domains scan has been completed. Gmail search responses have sometimes returned a 50-thread cap without a continuation token even where the result estimate was higher. Additional narrow date partitions and recipient-domain searches are required. No unanswered status should be assigned solely because no reply appears in a sampled page; each thread must be examined for acknowledgements, substantive replies, delivery failures and later follow-ups.
+
+## Preservation and privacy
+
+Preserve source wording and chronological context. Do not publish passwords, credentials, bank/payment identifiers, or unnecessary private third-party contact details. Maintain separate registers for official incoming records, user-created attachments, and other supporting material. A filename or attachment listing is not proof that the attachment binary has been archived.
