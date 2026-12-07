@@ -106,3 +106,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [November 2026 government correspondence audit — batch 01](2026/2026-11-government-correspondence-audit-batch-01.md): ten opened Gmail threads, 303 total messages, including agency acknowledgements, referrals, closure decisions, delivery failures and unresolved attachment review. This is a first inspected batch, not a complete archive.
 
 - [November 2026 government correspondence audit — batch 02](2026/2026-11-government-correspondence-audit-batch-02.md): ten further opened threads, 463 messages, distinguishing automated acknowledgements, jurisdiction notices and delivery failures. Combined batches 01–02: 20 opened threads and 766 messages.
+
+- [November 2026 government correspondence audit — batch 03](2026/2026-11-government-correspondence-audit-batch-03.md): ten further opened threads, 198 messages. Combined batches 01–03: 30 distinct opened threads and 964 messages.
