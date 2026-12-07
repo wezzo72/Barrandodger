@@ -124,3 +124,5 @@ This batch was transferred directly from Gmail retrieval to GitHub as UTF-8 Mark
 - [November 2026 government correspondence audit — batch 10](2026/2026-11-government-correspondence-audit-batch-10.md): ten further opened threads, 191 messages. Combined batches 01–10: 100 distinct opened threads and 3,092 messages; 26 retrieved November thread IDs remain unopened.
 
 - [November 2026 government correspondence audit — batch 11](2026/2026-11-government-correspondence-audit-batch-11.md): ten further opened threads, 357 messages. Combined batches 01–11: 110 distinct opened threads and 3,449 messages; 16 retrieved November thread IDs remain unopened.
+
+- [November 2026 government correspondence audit — batch 12 (final retrieved November set)](2026/2026-11-government-correspondence-audit-batch-12.md): final 16 retrieved threads, 421 messages. Batches 01–12 cover all 126 distinct thread IDs returned by the November date-window search and 3,870 messages; earlier years and non-government recipients remain outstanding.
