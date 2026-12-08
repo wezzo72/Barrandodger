@@ -6,6 +6,7 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 ## Latest batch
 
+- [9 December 2026 continuation batch 02](2026-12-09-continuation-batch-02.md): seven annual broad sent-mail searches (2020–2026), each capped at 50 results without continuation tokens; three additional relevant threads opened (9 messages reported), with response-status and privacy limitations recorded.
 - [8 December 2026 continuation batch](2026-12-08-continuation-batch.md): targeted sent-mail searches across 20 institutional recipient domains for 2024–2026; 211 unique thread IDs across those three disjoint year partitions in the retrieved query results; 3 additional full threads preserved.
 - [CC multi-agency folder](CC-MULTI-AGENCY/): inventories and full-thread transcripts.
 - [Full-thread transcripts](CC-MULTI-AGENCY/FULL-THREADS/): chronological message bodies and message metadata.
