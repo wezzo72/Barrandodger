@@ -1,0 +1,375 @@
+# Historical sent institutional correspondence — continuation batch 03
+
+Search date: 10 December 2026.
+
+## Coverage
+
+Seven annual partitions were searched: 2020-01-01 through 2026-12-31 (exclusive end 2027-01-01). Each query searched sent mail addressed or copied to recipient domains gov.au, org.au, edu.au and com.au. Up to four pages of 50 threads were retrieved per year. Results were deduplicated by Gmail thread ID across years.
+
+| Year | Estimate | Pages fetched | Threads returned | Further page token after cap |
+|---|---:|---:|---:|---|
+| 2020 | 42 | 1 | 42 | No |
+| 2021 | 599 | 1 | 50 | No |
+| 2022 | 1130 | 1 | 50 | No |
+| 2023 | 1111 | 1 | 50 | No |
+| 2024 | 240 | 1 | 50 | No |
+| 2025 | 427 | 1 | 50 | No |
+| 2026 | 996 | 1 | 50 | No |
+
+Unique thread IDs in this batch: **340**. This is a search sample, not a complete mailbox count. Gmail's domain matching and query semantics may exclude relevant correspondence; personal domains and domains outside the four broad suffixes are not guaranteed captured.
+
+## Inventory
+
+- 2020 | `174e6a5600f4af35` | 1 messages | date unavailable | URGENT | Gmail URL unavailable
+- 2020 | `175c04d2e9b36433` | 1 messages | date unavailable | Howdy! | Gmail URL unavailable
+- 2020 | `1762abac5799c29f` | 1 messages | date unavailable | Your Enquiry | Gmail URL unavailable
+- 2020 | `1758848ac01285ec` | 1 messages | date unavailable | Fwd: Att Wendy Barnett-invoice #2 for Magdelina | Gmail URL unavailable
+- 2020 | `172eecd86cf85e75` | 1 messages | date unavailable | TWS_53-JUNE-desktop | Gmail URL unavailable
+- 2020 | `1751a646a27cbeb3` | 1 messages | date unavailable | Fwd: Why have I not received a response from you [SEC=OFFICIAL:Sensitive] | Gmail URL unavailable
+- 2020 | `17312bd512257539` | 1 messages | date unavailable | Hi from Rich Mclean | Gmail URL unavailable
+- 2020 | `175fcd0af4eab98c` | 1 messages | date unavailable | 2017/2691 - VOCAT Enquiry | Gmail URL unavailable
+- 2020 | `176010b25e7f28a2` | 1 messages | date unavailable | From NDIS registered therapist Dr Rich McLean | Gmail URL unavailable
+- 2020 | `174faa5f09356f39` | 1 messages | date unavailable | from draws stuff | Gmail URL unavailable
+- 2020 | `174f5ece0d6a54b1` | 1 messages | date unavailable | Ivnvoice details from Rich | Gmail URL unavailable
+- 2020 | `170b1f6266d86b0d` | 1 messages | date unavailable | From Richard William Mclean | Gmail URL unavailable
+- 2020 | `17505d0c8668336c` | 1 messages | date unavailable | Ahpra correspondence - Private and Confidential | Our Reference: 00445222 | Gmail URL unavailable
+- 2020 | `17506901d3766013` | 1 messages | date unavailable | Third Round of Business Support Fund Grants | Gmail URL unavailable
+- 2020 | `1750ba9db065cb83` | 1 messages | date unavailable | A shipment from order #27250 is on the way | Gmail URL unavailable
+- 2020 | `17175ca4af1f31a3` | 1 messages | date unavailable | MyBudget | Gmail URL unavailable
+- 2020 | `17441ab79194e295` | 1 messages | date unavailable | I have availability Mondays and Fridays RE: NDIS Therapeutic Support, Melbourne | Gmail URL unavailable
+- 2020 | `175008a94474ebde` | 1 messages | date unavailable | Test | Gmail URL unavailable
+- 2020 | `171b9fa6fc93a35c` | 1 messages | date unavailable | From Rich Mclean URGENT | Gmail URL unavailable
+- 2020 | `171611eb53547422` | 1 messages | date unavailable | Supprting documents for grant | Gmail URL unavailable
+- 2020 | `1703646fbe7c1d05` | 1 messages | date unavailable | Invoices 1 and 2 for Donna Payton and complaint about Natasha Ling | Gmail URL unavailable
+- 2020 | `173a32029969858b` | 1 messages | date unavailable | Introduction from Rich Mclean | Gmail URL unavailable
+- 2020 | `173bd235c6c66cc4` | 1 messages | date unavailable | Advertise my business | Gmail URL unavailable
+- 2020 | `17369442b90a75a5` | 1 messages | date unavailable | Artist support | Gmail URL unavailable
+- 2020 | `171fb95c9476e9d6` | 1 messages | date unavailable | Medical malpractice and professional misconduct by a GP | Gmail URL unavailable
+- 2020 | `1751a708ad1691ae` | 1 messages | date unavailable | 30 Herald Sun Advertising Deals - Get in Quick | Gmail URL unavailable
+- 2020 | `170612431a0055e4` | 1 messages | date unavailable | Hi Susan | Gmail URL unavailable
+- 2020 | `1741db5dbbb0ad07` | 1 messages | date unavailable | Hello family law no win no fee please? | Gmail URL unavailable
+- 2020 | `170364e337178629` | 1 messages | date unavailable | Invoices and complaint | Gmail URL unavailable
+- 2020 | `1713e5ffee026942` | 1 messages | date unavailable | Who does the documents? | Gmail URL unavailable
+- 2020 | `170efa59637e61dc` | 1 messages | date unavailable | From Rich McLean - medical malpractice and professional duty of care | Gmail URL unavailable
+- 2020 | `170231360bf20b7f` | 1 messages | date unavailable | Loan | Gmail URL unavailable
+- 2020 | `175582dc1c3ba276` | 1 messages | date unavailable | Complaint with Bendigo and Adelaide Bank Limited, case number 758027 | Gmail URL unavailable
+- 2020 | `1705a3e87f1f85b1` | 1 messages | date unavailable | Roalties for Rich(ard) Mclean | Gmail URL unavailable
+- 2020 | `17506f3fea890f36` | 1 messages | date unavailable | We're awaiting your response: Member question about royalties payments and my listings from Rich McLean | Gmail URL unavailable
+- 2020 | `171ba00eaaca6e52` | 1 messages | date unavailable | From Rich McLean | Gmail URL unavailable
+- 2020 | `1702bf3f300c4899` | 1 messages | date unavailable | Insyrance | Gmail URL unavailable
+- 2020 | `170ef8eb65e5aade` | 1 messages | date unavailable | CR360 further information | Gmail URL unavailable
+- 2020 | `1713e62fba0ca2e1` | 1 messages | date unavailable | Dear Hosay, I am under some confusion about what is happening with my credit card and my overdraft if you would be kind enough to clarify. TIA Rich Mclean [ CBA Information Classification ... | Gmail URL unavailable
+- 2020 | `1748989582106793` | 1 messages | date unavailable | Rich Mclean Arts-Life-Coach and NDIS Therapeutic support taking bookings. | Gmail URL unavailable
+- 2020 | `1738a507043a474a` | 1 messages | date unavailable | Muses, madness and currencies of creativity and kindness | Gmail URL unavailable
+- 2020 | `173657f6890d127f` | 1 messages | date unavailable | Registered NDIS therapeutic support for the NDIS taking clients! Rich Mclean, Artist & Author | Gmail URL unavailable
+- 2021 | `17d3532b3abc8e82` | 1 messages | date unavailable | invoicing | Gmail URL unavailable
+- 2021 | `17b9f97cbd98aeca` | 1 messages | date unavailable | ATT BERNADETTE WHITE & ATT OF PAUL FOWLER- RESPONSE BY 11.30am TOMORROW | Gmail URL unavailable
+- 2021 | `17b344eaa2241504` | 1 messages | date unavailable | It is noted you will refuse to speak with me. | Gmail URL unavailable
+- 2021 | `17ca6c815d449156` | 1 messages | date unavailable | Fwd: PID whistleblower intentions pleas response with methodology and time scale to officially report and how [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17ac79c256265049` | 1 messages | date unavailable | Update regarding your complaint to the Victorian Ombudsman C/21/14020 [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17935d73ed35a0a0` | 1 messages | date unavailable | Fwd: GT6|Re: URGENT REVIEW S29 | Gmail URL unavailable
+- 2021 | `17c39bf15c03c8db` | 1 messages | date unavailable | Micron21 | Reference CAS-03112-H4W1V5 [SEC=OFFICIAL:Sensitive] | Gmail URL unavailable
+- 2021 | `17b80a61505bf06e` | 1 messages | date unavailable | OFFICIAL: Re: Urgent inquiry-please value and acknowledge this email. | Gmail URL unavailable
+- 2021 | `17b9f7f6f949a40f` | 1 messages | date unavailable | Please act for me re: HCF | Gmail URL unavailable
+- 2021 | `17d311f5f649ff6c` | 1 messages | date unavailable | Your enquiry with Knight Family Lawyers | Gmail URL unavailable
+- 2021 | `17d91fc31dca960d` | 1 messages | date unavailable | OFFICIAL: Correspondence from the Victorian Inspectorate (VI) | Gmail URL unavailable
+- 2021 | `17d9d58f10e2660f` | 1 messages | date unavailable | Nominee for rich mclean | Gmail URL unavailable
+- 2021 | `17cedc8b702253cf` | 1 messages | date unavailable | Peter Dunstan does now acknowledge my emails [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17d5f8a62bce431a` | 1 messages | date unavailable | How to request a Disability Liaison Officer | Gmail URL unavailable
+- 2021 | `17dbc8dc2a43dc56` | 1 messages | date unavailable | our NDIS plan | Gmail URL unavailable
+- 2021 | `17dd5ac17771619d` | 1 messages | date unavailable | URGENTLY validate Yusef as my nominee | Gmail URL unavailable
+- 2021 | `17def7f72549f927` | 1 messages | date unavailable | ATT FWC - I have a systemic issue of malicious oppression that is systemic by the Aus Govt | Gmail URL unavailable
+- 2021 | `17d78cd3d702fe42` | 1 messages | date unavailable | Equal Opportunity Application to VCAT | Gmail URL unavailable
+- 2021 | `17d8dfcc62a8e961` | 1 messages | date unavailable | Equal Opportunity Application to VCAT - H114/2020 | Gmail URL unavailable
+- 2021 | `17d729113ee5996a` | 1 messages | date unavailable | RB-INV-3496861 for medium term accommodation $4,212.00 | Gmail URL unavailable
+- 2021 | `17d9d33931881ecc` | 1 messages | date unavailable | 2021/7478 - RE Mclean and Comcare - General Correspondence [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17dc1dc02127212d` | 1 messages | date unavailable | [SEC=OFFICIAL]RE: [SEC=OFFICIAL]Fwd: Note | Gmail URL unavailable
+- 2021 | `17de524ae7ba5205` | 1 messages | date unavailable | Plan Partners | Gmail URL unavailable
+- 2021 | `17d6e7cde8462dc8` | 1 messages | date unavailable | Fwd: Plan Partners | Gmail URL unavailable
+- 2021 | `17db7cc17f8cac6a` | 1 messages | date unavailable | Reimbursement RB-INV-3539456 for Richard McLean | Gmail URL unavailable
+- 2021 | `17c53225fbd1a3a6` | 1 messages | date unavailable | Fwd: Please acknowledge this email before the end of the week | Gmail URL unavailable
+- 2021 | `17cf448383ac1ab3` | 1 messages | date unavailable | Fwd: Please help a kind dude | Gmail URL unavailable
+- 2021 | `17be6b7214cb721d` | 1 messages | date unavailable | It is illegal to sustain a “lethal” attempt at life under the MHA | Gmail URL unavailable
+- 2021 | `17c5fcb204d27302` | 1 messages | date unavailable | Ben Calder's cover up of my suicide with illegal contraband- please acknowledge this email | Gmail URL unavailable
+- 2021 | `17c82298fafd1057` | 1 messages | date unavailable | Re cover up justice | Gmail URL unavailable
+- 2021 | `17b37cb62e93fb57` | 1 messages | date unavailable | Your complaint about the Victorian Equal Opportunities and Human Rights Commission (VEOHRC) C/21/16558 [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17bab7212ae90a5f` | 1 messages | date unavailable | VMIAC | Gmail URL unavailable
+- 2021 | `17cc01580fc1b3c6` | 1 messages | date unavailable | I AM OWED ABOUT 85 MILLION DOLLARD | Gmail URL unavailable
+- 2021 | `17b61c15755a5377` | 1 messages | date unavailable | Access to documents | Gmail URL unavailable
+- 2021 | `17ca664c7b6ee1d2` | 1 messages | date unavailable | PID from Rich McLean- please acknowledge this | Gmail URL unavailable
+- 2021 | `17c10b135e33e389` | 1 messages | date unavailable | Your complaint about Werribee Mercy Hospital and the Mental Health Complaints Commissioner [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17ce933b9f3cc57a` | 1 messages | date unavailable | Membership no.: 35023306 / Third party authority - nomination by Policy holder form | Gmail URL unavailable
+- 2021 | `17c71ce554d01b41` | 1 messages | date unavailable | Service Victoria [ ref:_00D7FpPLT._5004a4obGT:ref ] | Gmail URL unavailable
+- 2021 | `17ca5ecd51337362` | 1 messages | date unavailable | URGENT Please help me - compensation - conspiracy to murder corruption im a human being [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17b617bfb583d20d` | 1 messages | date unavailable | Fwd: Automatic reply: Your complaint about the Victorian Equal Opportunities and Human Rights Commission (VEOHRC) C/21/16558 [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `17c80ce70f14255d` | 1 messages | date unavailable | Police [SEC=OFFICIAL] | Gmail URL unavailable
+- 2021 | `179873d0318f544b` | 1 messages | date unavailable | Urgent by COB otherwise ms Alex Tinter and the MHCC and Mercy will be charged | Gmail URL unavailable
+- 2021 | `17d92b2e0bdf0873` | 1 messages | date unavailable | Plan Partners | Gmail URL unavailable
+- 2021 | `1798e1b3cc257525` | 1 messages | date unavailable | Your recent correspondence with AFCA | Gmail URL unavailable
+- 2021 | `17d81bac8b2c928e` | 1 messages | date unavailable | Invoice INV-3378207 has been Escalated | Gmail URL unavailable
+- 2021 | `17c92b627feb8829` | 1 messages | date unavailable | Evidence | Gmail URL unavailable
+- 2021 | `17bc91e8945bfdd5` | 1 messages | date unavailable | McLean - Micron 21 | Gmail URL unavailable
+- 2021 | `17c95ebaa5477ffe` | 1 messages | date unavailable | Fwd: Your invoice Number INV 20455 | Gmail URL unavailable
+- 2021 | `17baaabad5e9499c` | 1 messages | date unavailable | URGENT or LITIGATION for MANGEMENT | Gmail URL unavailable
+- 2021 | `17ba3da2c7d95cf8` | 1 messages | date unavailable | Your invoice Number INV 20455 | Gmail URL unavailable
+- 2022 | `18041e6821debb8c` | 1 messages | date unavailable | How to request a Disability Liaison Officer | Gmail URL unavailable
+- 2022 | `18025e503a0d6264` | 1 messages | date unavailable | ATT 'Ashling' RESPONSE BY TODAY PLEASE | Gmail URL unavailable
+- 2022 | `17e9fb480d7725db` | 1 messages | date unavailable | Hi its rich again this is my second issue: | Gmail URL unavailable
+- 2022 | `17ed737084dc5371` | 1 messages | date unavailable | Plan Partners | Gmail URL unavailable
+- 2022 | `17ed338abff3fa97` | 1 messages | date unavailable | The Hon Martin Foley MP URGENT by Midday Monday | Gmail URL unavailable
+- 2022 | `17e8e030547a65a9` | 1 messages | date unavailable | 2021/7478 - RE McLean and Comcare - Pre hearing check [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `17e66091cbf4187e` | 1 messages | date unavailable | CSC - Complaint Acknowledgement - Richard McClean (G70848) | Gmail URL unavailable
+- 2022 | `17eb9b50eaea87e7` | 1 messages | date unavailable | ATT MINISTER REYNOLDS NDIS/A | Gmail URL unavailable
+- 2022 | `17de44b8d8fafced` | 1 messages | date unavailable | 2021/7478 - RE McLean and Comcare - Listing Notice [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `17ec25cf8afc65da` | 1 messages | date unavailable | Your question to ASIC: 1-47334866383 | Gmail URL unavailable
+- 2022 | `17ef15261f2e82ff` | 1 messages | date unavailable | Licence for rich mclean | Gmail URL unavailable
+- 2022 | `182f7c1323a8cd7b` | 1 messages | date unavailable | FW: Your successful claim | Gmail URL unavailable
+- 2022 | `180720f8906551c8` | 1 messages | date unavailable | Invoice RB-INV-4295034 for Reimbursement- Proof of purchase required | Gmail URL unavailable
+- 2022 | `18026bd058253bc2` | 1 messages | date unavailable | LHD Lawyers Enquiry - Richard McLean BHNF Jeffrie Trika | Gmail URL unavailable
+- 2022 | `18006d94e908a26d` | 1 messages | date unavailable | ATT: Tom | Gmail URL unavailable
+- 2022 | `17f4e6eea3966f72` | 1 messages | date unavailable | Review of Invoice RB-INV-3975372 for Richard McLean | Gmail URL unavailable
+- 2022 | `1856012944aa13ad` | 1 messages | date unavailable | consent to contact | Gmail URL unavailable
+- 2022 | `1850ecb98daf30e0` | 1 messages | date unavailable | Legal assistance | Gmail URL unavailable
+- 2022 | `1850b0f31d8b3a44` | 1 messages | date unavailable | Why there is a conspiracy and cover up and living on my own .pdf | Gmail URL unavailable
+- 2022 | `1850b1cfb9e651c1` | 1 messages | date unavailable | Representation | Gmail URL unavailable
+- 2022 | `184e074a2892c2ca` | 1 messages | date unavailable | IMHA assistance | Gmail URL unavailable
+- 2022 | `184e0515db7baebf` | 1 messages | date unavailable | 2021/7478 - RE McLean and Comcare - Listing Notice [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `18498ae696a6c70e` | 1 messages | date unavailable | Crystal the dog Richard McLean's pet | Gmail URL unavailable
+- 2022 | `184978a0b66bc65c` | 1 messages | date unavailable | Recording_4.mp3 | Gmail URL unavailable
+- 2022 | `1844ebd10635fa8e` | 1 messages | date unavailable | Plea for help from Dr Mclean. | Gmail URL unavailable
+- 2022 | `18421be179e05b58` | 1 messages | date unavailable | Urgent | Gmail URL unavailable
+- 2022 | `18408714ed186b03` | 1 messages | date unavailable | Claim 1326583/1 change in claims manager[SEC=OFFICIAL:Sensitive] | Gmail URL unavailable
+- 2022 | `1837cff35e477b1b` | 1 messages | date unavailable | 2021/7478 - RE McLean and Comcare - General Correspondence [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `182e86a181f7c1eb` | 1 messages | date unavailable | Fwd: Unpaid Super Inquiry - Additional Information Requested REF#: 2410688580025 [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `183da54c509fb8ca` | 1 messages | date unavailable | ﻿I sent this email on 3rd of October (in red) They still have not been paid I have a record from NDIS that plan partners can pay this., But plan partners say no And ndis say no Bill shorten is nowhere and ... | Gmail URL unavailable
+- 2022 | `183b1cffaae432ad` | 1 messages | date unavailable | Automatic reply: To union act bill hi bill ndis and plan partners and Kate and attorney general - PROOF | Gmail URL unavailable
+- 2022 | `1837cb997916438e` | 1 messages | date unavailable | confirmation | Gmail URL unavailable
+- 2022 | `18387ab2eca3aa0b` | 1 messages | date unavailable | reimbursement to be paid immediately | Gmail URL unavailable
+- 2022 | `1838ce67cec9e27f` | 1 messages | date unavailable | PID | Gmail URL unavailable
+- 2022 | `1837ccdfe874d96b` | 1 messages | date unavailable | reinstating plan partners | Gmail URL unavailable
+- 2022 | `18295132c5a30682` | 1 messages | date unavailable | Vcat hearing details on 26th aug | Gmail URL unavailable
+- 2022 | `182e874f581a4106` | 1 messages | date unavailable | Hi | Gmail URL unavailable
+- 2022 | `1828a839320c809f` | 1 messages | date unavailable | Fwd: Dr Rich McLean needs to be paid by 3pm 09060103251 (plus claim number from Feb 21) | Gmail URL unavailable
+- 2022 | `1828730d3f9b926d` | 1 messages | date unavailable | He did WHAT lol | Gmail URL unavailable
+- 2022 | `1820e7fa8a4439d8` | 1 messages | date unavailable | Your number is unavailable | Gmail URL unavailable
+- 2022 | `1828781deacf4326` | 1 messages | date unavailable | 'There it goes''What dear?' 'Dr Dicks last fuck to give' lol | Gmail URL unavailable
+- 2022 | `180ef64b84633f13` | 1 messages | date unavailable | Workcover and NDIS issue [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `18139d1679e12a00` | 1 messages | date unavailable | AFP National Police Check Application Processed | Gmail URL unavailable
+- 2022 | `181cc653b8886865` | 1 messages | date unavailable | WorkSafe Victoria - Reply to your enquiry ENQ-00142478 | Gmail URL unavailable
+- 2022 | `181b396ef42a916b` | 1 messages | date unavailable | 2021/7478 - RE McLean and Comcare - Hearing Preferences [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `181027cbbf0b5975` | 1 messages | date unavailable | regarding invoice RB-INV-4393618 | Gmail URL unavailable
+- 2022 | `180de9c5a48fe969` | 1 messages | date unavailable | Hello regarding my transport payment did number 430938559 | Gmail URL unavailable
+- 2022 | `180b63dea97d95b4` | 1 messages | date unavailable | A brain fart killing [SEC=OFFICIAL] | Gmail URL unavailable
+- 2022 | `17e1df334ba76502` | 1 messages | date unavailable | Urgent Super issue and the Fair Work Act Regarding NDIA Enterprise Agreement 2020-2023 | Gmail URL unavailable
+- 2022 | `184cba901baaff78` | 1 messages | date unavailable | Richard McLean | Authority form [MD 221764] | Gmail URL unavailable
+- 2023 | `18b66c33b5565c28` | 1 messages | date unavailable | URGENT - Acknowledgement of relationship with Stefan Iasonidis and settlement of super and assets | Gmail URL unavailable
+- 2023 | `18968c4895fb7664` | 1 messages | date unavailable | Notification of decision not to allocate a disclosure [SEC=OFFICIAL:Sensitive, ACCESS=Personal-Privacy] | Gmail URL unavailable
+- 2023 | `18701726e49410ef` | 1 messages | date unavailable | Fwd: CONFIDENTIAL your complaint | Gmail URL unavailable
+- 2023 | `186fcc1febcaee02` | 1 messages | date unavailable | Supporting evidence from Rich Mclean | Gmail URL unavailable
+- 2023 | `186b9a3c82d681ca` | 1 messages | date unavailable | 2021/7478 - RE McLean and Comcare - Order [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2023 | `1868143cc97f5200` | 1 messages | date unavailable | Advocacy support | Gmail URL unavailable
+- 2023 | `18670ed9f8e308fd` | 1 messages | date unavailable | Richard William Mclean - Acknowledgement of Complaint - CASE-20231101 | Gmail URL unavailable
+- 2023 | `186477895caf66ad` | 1 messages | date unavailable | Fwd: Reports | Gmail URL unavailable
+- 2023 | `185ec0e433040594` | 1 messages | date unavailable | Support letter ack richards concerns | Gmail URL unavailable
+- 2023 | `185c311745cbc3cf` | 1 messages | date unavailable | Complaint with HCF Life Insurance Company Pty Limited, case number 946037 | Gmail URL unavailable
+- 2023 | `1857fd0059c7c30c` | 1 messages | date unavailable | Call | Gmail URL unavailable
+- 2023 | `18bd64b59bf96a9a` | 1 messages | date unavailable | Fwd: Dr rich McLean statutory declaration | Gmail URL unavailable
+- 2023 | `18bc12c4c19e6fc9` | 1 messages | date unavailable | Your application for $700 - richard mclean | Gmail URL unavailable
+- 2023 | `18b8395a869a0bf7` | 1 messages | date unavailable | From rich mclean please help me | Gmail URL unavailable
+- 2023 | `18aba934d3bb59fb` | 1 messages | date unavailable | Fwd: Question regarding CASE-2020712 | Gmail URL unavailable
+- 2023 | `18acb2c78f3f5cc7` | 1 messages | date unavailable | Fwd: Help for a scapegoat | Gmail URL unavailable
+- 2023 | `18aa6c2493147454` | 1 messages | date unavailable | Call Centre Message | Gmail URL unavailable
+- 2023 | `18aa664bc177cb91` | 1 messages | date unavailable | TPD payout - urgent | Gmail URL unavailable
+- 2023 | `18aa5b4103a97d0a` | 1 messages | date unavailable | Zoom Car Loans – Congratulations on your pre-approval | Gmail URL unavailable
+- 2023 | `18aa450c615c7077` | 1 messages | date unavailable | Your application for $5,000 - richard mclean | Gmail URL unavailable
+- 2023 | `18aa26dd4916bd71` | 1 messages | date unavailable | Requesting help. Proof of Conspiracy victimising Rich McLean and Injustice - Join the Fight for Justice! | Gmail URL unavailable
+- 2023 | `18a8bf4a5b810e1c` | 1 messages | date unavailable | Frame repair | Gmail URL unavailable
+- 2023 | `18a8233a2dff485d` | 1 messages | date unavailable | Fwd: Barran dodger | Gmail URL unavailable
+- 2023 | `18a5e8cd28bf993e` | 1 messages | date unavailable | R.McL | Gmail URL unavailable
+- 2023 | `18a5ec805e76d2e4` | 1 messages | date unavailable | IMPORTANT REPORT | Gmail URL unavailable
+- 2023 | `189d375ad833e8be` | 1 messages | date unavailable | 2023/5778 - RE McLean and Decision Maker - Further information/material requested [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] [SEC=OFFICIAL] | Gmail URL unavailable
+- 2023 | `1899a9fe4d4bea5b` | 1 messages | date unavailable | From Rich McLean | Gmail URL unavailable
+- 2023 | `1899f9d24633c792` | 1 messages | date unavailable | Dr Dilan dharmages report | Gmail URL unavailable
+- 2023 | `18948ff384389998` | 1 messages | date unavailable | Your Mental Health Tribunal Matter | Gmail URL unavailable
+- 2023 | `189612c30d6f8122` | 1 messages | date unavailable | Fwd: From Rich McLean | Gmail URL unavailable
+- 2023 | `1898a73b5166be33` | 1 messages | date unavailable | My dexamphetamine | Gmail URL unavailable
+- 2023 | `189771bb722d54e3` | 1 messages | date unavailable | Human rights abuses and victimisation | Gmail URL unavailable
+- 2023 | `188e5d461a0a8b31` | 1 messages | date unavailable | Power of attorney and requests from Dr Rich McLean | Gmail URL unavailable
+- 2023 | `1828a839320c809f` | 1 messages | date unavailable | Fwd: Dr Rich McLean needs to be paid by 3pm 09060103251 (plus claim number from Feb 21) | Gmail URL unavailable
+- 2023 | `180d994f0165273d` | 1 messages | date unavailable | Fwd: Your email of 26 April 2022 enclosing a Workers Injury claim Form and other documents. | Gmail URL unavailable
+- 2023 | `183e6474b9730281` | 1 messages | date unavailable | Fwd: Signed work cover form | Gmail URL unavailable
+- 2023 | `1894712dad76b6c8` | 1 messages | date unavailable | Your energy eInvoice - Lumo Energy | Gmail URL unavailable
+- 2023 | `1892a5821184b71c` | 1 messages | date unavailable | If you ignore this you or your children could be next - My PID for DSS [SEC=OFFICIAL:Sensitive, ACCESS=Personal-Privacy] | Gmail URL unavailable
+- 2023 | `188dc7378fe72d07` | 1 messages | date unavailable | Leave | Gmail URL unavailable
+- 2023 | `1892e88c6d5bff7a` | 1 messages | date unavailable | From Rich McLean | Gmail URL unavailable
+- 2023 | `189290ca9a7e15c9` | 1 messages | date unavailable | Please urgently intervene my human rights are being abused | Gmail URL unavailable
+- 2023 | `18914fcdcf0798bf` | 1 messages | date unavailable | Supporting Richard McLean | Gmail URL unavailable
+- 2023 | `18904daa5ea190ad` | 1 messages | date unavailable | Redress Scheme | Gmail URL unavailable
+- 2023 | `188f738791979c44` | 1 messages | date unavailable | Help for Rich & Crystal | Gmail URL unavailable
+- 2023 | `188f6e7fe7b4841c` | 1 messages | date unavailable | Whistleblower protections now - please acknowledge | Gmail URL unavailable
+- 2023 | `188d6c2135f8d1c0` | 1 messages | date unavailable | contract | Gmail URL unavailable
+- 2023 | `188c16ed0a5de557` | 1 messages | date unavailable | acknowledge | Gmail URL unavailable
+- 2023 | `1886604d265269d8` | 1 messages | date unavailable | Any updates | Gmail URL unavailable
+- 2023 | `1889df430027a1ec` | 1 messages | date unavailable | Fwd: Information | Gmail URL unavailable
+- 2023 | `188696d7aa37e549` | 1 messages | date unavailable | NDIS Complaint 8101187978 [SEC=UNOFFICIAL] | Gmail URL unavailable
+- 2024 | `1909f7abef6c4e10` | 1 messages | date unavailable | MY DEPOT BARRAN DODGER EVERYONE REPLY PLEASE | Gmail URL unavailable
+- 2024 | `19260376ce13451f` | 1 messages | date unavailable | Mental Margarita manifests | Gmail URL unavailable
+- 2024 | `192460b5dff0e359` | 1 messages | date unavailable | Adjournment Form - 2024/00338219 | Gmail URL unavailable
+- 2024 | `19245b25f2c0ad1a` | 1 messages | date unavailable | subject unavailable | Gmail URL unavailable
+- 2024 | `192328968a24dedb` | 1 messages | date unavailable | Collaborating with Barran | Gmail URL unavailable
+- 2024 | `192291104e5f4fe3` | 1 messages | date unavailable | Consent Form | Gmail URL unavailable
+- 2024 | `1921cf928ec68b96` | 1 messages | date unavailable | Auto-Reply | Gmail URL unavailable
+- 2024 | `1921cf92a45e9057` | 1 messages | date unavailable | Automatic Reply: Thanks for your email | Gmail URL unavailable
+- 2024 | `1921d2722d77cb46` | 1 messages | date unavailable | Important: Action Required! [Ref:6546176 - Mt Druitt] | Gmail URL unavailable
+- 2024 | `1921357132e9802b` | 1 messages | date unavailable | Dear Thrive, Mum, and Guardianship at NCAT, and NCAT and Legal Aid, police | Gmail URL unavailable
+- 2024 | `1920e2746373c2ed` | 1 messages | date unavailable | 2024/7082 - RE Mclean and National Disability Insurance Agency - Extension of time [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] | Gmail URL unavailable
+- 2024 | `191f3d013fb56b03` | 1 messages | date unavailable | Subject:** Urgent Complaint Regarding WorkCover Rejection and Corruption within DSS – Attention Ray Griggs | Gmail URL unavailable
+- 2024 | `191b05ef5a878388` | 1 messages | date unavailable | Application for Guardianship Nomination case number 2024/00306827 | Gmail URL unavailable
+- 2024 | `191b01a2a5a58c29` | 1 messages | date unavailable | Richard McLean vs aligned community care | Gmail URL unavailable
+- 2024 | `191979d0cebbab28` | 1 messages | date unavailable | Evidence aligned mclean | Gmail URL unavailable
+- 2024 | `19096567863de9a3` | 1 messages | date unavailable | MCLEAN, Richard - Implementation of NDIS support and services | Gmail URL unavailable
+- 2024 | `19153ba18fe44d56` | 1 messages | date unavailable | Fraud regarding Rich McLean | Gmail URL unavailable
+- 2024 | `1885f69df1520c6e` | 1 messages | date unavailable | Fwd: Contact us form submission received - richard mclean | Gmail URL unavailable
+- 2024 | `17ce36b59bfddec0` | 1 messages | date unavailable | Your complaint to IGIS | Gmail URL unavailable
+- 2024 | `1912a00c6eeeb79d` | 1 messages | date unavailable | Richard McLean Outstanding Arrears & Invoice | Gmail URL unavailable
+- 2024 | `1912c1f554f838b5` | 1 messages | date unavailable | Richard Maclean Barran Dodger plan | Gmail URL unavailable
+- 2024 | `1912ae13f6ec6225` | 1 messages | date unavailable | Permission for Michael | Gmail URL unavailable
+- 2024 | `180176013f340db4` | 1 messages | date unavailable | Claim for Impairment Benefits - 09060103251 | Gmail URL unavailable
+- 2024 | `190f419505cffd81` | 1 messages | date unavailable | Subject: Urgent Assistance Required for Accommodation and SILS Application | Gmail URL unavailable
+- 2024 | `190ecc34e9a7c1ae` | 1 messages | date unavailable | Fwd: Termination of Current Service Agreement and Tenancy Agreement with Aligned Community Care - RM | Gmail URL unavailable
+- 2024 | `190ddf7f9fc26df7` | 1 messages | date unavailable | Response from ACC to Barran Dodger (Richard McLean) | Gmail URL unavailable
+- 2024 | `190dd2e06b046653` | 1 messages | date unavailable | OFFICIAL: RE: Demand for reparations and apology regarding Legislative Obligations for Worker Compensation and Reintegration | Gmail URL unavailable
+- 2024 | `190c045cf6e0d44a` | 1 messages | date unavailable | Fwd: Demand for reparations and apology regarding Legislative Obligations for Worker Compensation and Reintegration | Gmail URL unavailable
+- 2024 | `190b033b61fd4004` | 1 messages | date unavailable | OHCHR Submission: Ref. UR/UST/23/AUS/17 Urgent Appeal for Recognition and Redress for Human Rights Violations Related to Disability | Gmail URL unavailable
+- 2024 | `190bf2c284a5a593` | 1 messages | date unavailable | Fwd: Subject: CRITICAL INCIDENT RESPONSE TO NDiS please IGNORE (sarcasm) DONT PROVIDE RECEIPT: Immediate Intervention not Required: Detailed Account of NDIS Neglect and ... | Gmail URL unavailable
+- 2024 | `190b451b01b3fecd` | 1 messages | date unavailable | You're hurting me | Gmail URL unavailable
+- 2024 | `190b0010ff227c0f` | 1 messages | date unavailable | letter urgent reply | Gmail URL unavailable
+- 2024 | `1908089d3437705e` | 1 messages | date unavailable | appointments | Gmail URL unavailable
+- 2024 | `190519d4a2b50bfd` | 1 messages | date unavailable | Freedom of information request - McLEAN - 84983/23 (LR) | Gmail URL unavailable
+- 2024 | `18f65b6d32bae511` | 1 messages | date unavailable | Fraud n ndia wisdom care services | Gmail URL unavailable
+- 2024 | `18f21294549c0211` | 1 messages | date unavailable | Careview monthly statement | Gmail URL unavailable
+- 2024 | `18f3cf16c7bca6ad` | 1 messages | date unavailable | Confidential classified evidence | Gmail URL unavailable
+- 2024 | `18f236c7ae6abc35` | 1 messages | date unavailable | Hi | Gmail URL unavailable
+- 2024 | `18f04dca4690bb33` | 1 messages | date unavailable | Automatic reply: Corruption and threat to kill me and my dog from homeless man with chronic disability | Gmail URL unavailable
+- 2024 | `18f0d9cdec2d2e20` | 1 messages | date unavailable | NDIS Appointment of Specialist Support Coordinator [SEC=OFFICIAL] | Gmail URL unavailable
+- 2024 | `18efa73d99e04fc6` | 1 messages | date unavailable | Corruption and threat to kill me and my dog from homeless man with chronic disability | Gmail URL unavailable
+- 2024 | `18efbb2f5a0efbe4` | 1 messages | date unavailable | Greek boy can you help no home food money legal or human rights | Gmail URL unavailable
+- 2024 | `18efa74b302879fe` | 1 messages | date unavailable | Corruption and threat to kill me and my dog from homeless man with chronic disability | Gmail URL unavailable
+- 2024 | `190be2c9bb05a23d` | 1 messages | date unavailable | Please read: NDIA Information [SEC=OFFICIAL] | Gmail URL unavailable
+- 2024 | `192a2fac7d0f806f` | 1 messages | date unavailable | Fwd: 2024/7082 - RE Mclean and National Disability Insurance Agency - Acknowledgment of Application [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] | Gmail URL unavailable
+- 2024 | `192707f86b5b3746` | 1 messages | date unavailable | 2024/7082 - RE Mclean and National Disability Insurance Agency - Further information/material requested [SEC=OFFICIAL: Sensitive, ACCESS=Personal-Privacy] | Gmail URL unavailable
+- 2024 | `19254c3c58db66c2` | 1 messages | date unavailable | Fwd: REMINDER NOTICE - YOUR LUMO ENERGY GAS BILL IS OVERDUE | Gmail URL unavailable
+- 2024 | `191f3b1c8314751b` | 1 messages | date unavailable | I am safe (kind of) | Gmail URL unavailable
+- 2024 | `191cb16be824c819` | 1 messages | date unavailable | Hello | Gmail URL unavailable
+- 2024 | `191b1817a25318da` | 1 messages | date unavailable | Please help me | Gmail URL unavailable
+- 2025 | `19b647ccaa005173` | 1 messages | date unavailable | Emergency respite | Gmail URL unavailable
+- 2025 | `19ad8baa14425f4c` | 1 messages | date unavailable | NDIS plan | Gmail URL unavailable
+- 2025 | `19ad8d8a41b70569` | 1 messages | date unavailable | Urgent Humanitarian Assistance Request – Political Exile and Critical Risk Situation | Gmail URL unavailable
+- 2025 | `19a9bb0b3739e57a` | 1 messages | date unavailable | Nathan helped barran and that's recorded in heavens Gavil and the hammer is coming down | Gmail URL unavailable
+- 2025 | `19b5cbcb70cb47f1` | 1 messages | date unavailable | Call me 0431156907 | Gmail URL unavailable
+- 2025 | `19b4fa1b6cf70fcf` | 1 messages | date unavailable | . FORMAL LEGAL DEMAND LETTER | Gmail URL unavailable
+- 2025 | `19adbf6f84f3c1f2` | 1 messages | date unavailable | EVIDENCE OF SYSTEMATIC PERSECUTION, DOCUMENTED HARM, AND DIGITAL-FORENSIC AUTHENTICATION** | Gmail URL unavailable
+- 2025 | `19b4f4be673ca692` | 1 messages | date unavailable | Immediate demand for evacuation fromWhen harry met sally ndis entrapment | Gmail URL unavailable
+- 2025 | `19ad8e215b19389a` | 1 messages | date unavailable | Documentation for Richard William McLean / Barran Dodger | Gmail URL unavailable
+- 2025 | `19ad50fe9efed709` | 1 messages | date unavailable | Chosen through fire | Gmail URL unavailable
+- 2025 | `19ad4123fc44e50d` | 1 messages | date unavailable | Essay v2k cowards are in here | Gmail URL unavailable
+- 2025 | `19ad3d5c03f297aa` | 1 messages | date unavailable | I'm dead | Gmail URL unavailable
+- 2025 | `19ad18be7a27dd6e` | 1 messages | date unavailable | The UN has classified me outside jurisdiction | Gmail URL unavailable
+- 2025 | `19acf9379ec1b74e` | 1 messages | date unavailable | ⚖️ LEGAL DEMAND NOTICE — FAILURE TO PROVIDE SIL SUPPORT | Gmail URL unavailable
+- 2025 | `19acfd0f9c5a1b75` | 1 messages | date unavailable | Service Agreement & NDIS consent to act - Urgent | Gmail URL unavailable
+- 2025 | `19ac8ed20ed23bb0` | 1 messages | date unavailable | Barran Dodger - Update | Gmail URL unavailable
+- 2025 | `19ac8787bffad63c` | 1 messages | date unavailable | Community Health Intake email received | Gmail URL unavailable
+- 2025 | `19ac7a03b6787092` | 1 messages | date unavailable | Public Guardian - Barran Dodger - Accommodation | Gmail URL unavailable
+- 2025 | `19ac7bb5a33b2c98` | 1 messages | date unavailable | Subject: Immediate Action Required — Safety Risk & Principal Guardian Consent Confirmed | Gmail URL unavailable
+- 2025 | `19aa87bb78047ffb` | 1 messages | date unavailable | Is he dead yet | Gmail URL unavailable
+- 2025 | `19ac32607df7d2db` | 1 messages | date unavailable | subject unavailable | Gmail URL unavailable
+- 2025 | `19abeba51f063986` | 1 messages | date unavailable | Apotheosis | Gmail URL unavailable
+- 2025 | `19abab669a20307a` | 1 messages | date unavailable | Rkeep me safe an emergency | Gmail URL unavailable
+- 2025 | `19abd1d2218e2a78` | 1 messages | date unavailable | Drugged at hellish Salvation Army hostel of entrapment police report | Gmail URL unavailable
+- 2025 | `19ab9a51e1b0899e` | 1 messages | date unavailable | New NDIS Plan and Letter | Gmail URL unavailable
+- 2025 | `19ab8b563db70c79` | 1 messages | date unavailable | Emergency | Gmail URL unavailable
+- 2025 | `19a7fa689360d1c5` | 1 messages | date unavailable | IROD Request - Barren Dodger #658238 | Gmail URL unavailable
+- 2025 | `19a7f6b70c88d77d` | 1 messages | date unavailable | 24 hour response clause sukhi tear Phillip glass Goulbourn hospital NDIA | Gmail URL unavailable
+- 2025 | `18aa6c2493147454` | 1 messages | date unavailable | Call Centre Message | Gmail URL unavailable
+- 2025 | `19ab8b0acb0f7293` | 1 messages | date unavailable | Help | Gmail URL unavailable
+- 2025 | `19aa8ef1b641448e` | 1 messages | date unavailable | Subject: Elon, I Need Your Help — My Life Is in Danger and My Evidence Is Now Immutable | Gmail URL unavailable
+- 2025 | `19ab87817efa7789` | 1 messages | date unavailable | Emergency evacuation please after damning AI report | Gmail URL unavailable
+- 2025 | `19a7f5e6f200f01c` | 1 messages | date unavailable | EMERGENCY NOTICE — URGENT PROTECTIVE ACTION REQUIRED | Gmail URL unavailable
+- 2025 | `19ab3d020883ef4f` | 1 messages | date unavailable | My rise | Gmail URL unavailable
+- 2025 | `19a14ff62fbaae49` | 1 messages | date unavailable | Your CommBank complaint outcome CF-14935306C | Gmail URL unavailable
+- 2025 | `199b285c1a63be48` | 1 messages | date unavailable | Ps I forgive you all | Gmail URL unavailable
+- 2025 | `19aa8677d2377de7` | 1 messages | date unavailable | Demand immediate asylum | Gmail URL unavailable
+- 2025 | `19aa69b7119a45b2` | 1 messages | date unavailable | Evidence | Gmail URL unavailable
+- 2025 | `19aa3695b975ff95` | 1 messages | date unavailable | Rich/barran | Gmail URL unavailable
+- 2025 | `19a9afdde5aa29db` | 1 messages | date unavailable | subject unavailable | Gmail URL unavailable
+- 2025 | `19b5cf6ed80ad102` | 1 messages | date unavailable | Recording_422 criminal investigation. | Gmail URL unavailable
+- 2025 | `19b4ff7b60bfa60f` | 1 messages | date unavailable | Kill a saint | Gmail URL unavailable
+- 2025 | `19ad86e5fc5ada9b` | 1 messages | date unavailable | Sukhi tear and Phillip glass leading the charge to murder me | Gmail URL unavailable
+- 2025 | `19ad86da92c07323` | 1 messages | date unavailable | They're gonna murder me | Gmail URL unavailable
+- 2025 | `19ac87a66d8a0d29` | 1 messages | date unavailable | Automatic reply: Ochcr | Gmail URL unavailable
+- 2025 | `19ad8667d9df6b23` | 1 messages | date unavailable | Kill him | Gmail URL unavailable
+- 2025 | `19ad4eda68ddb2f4` | 1 messages | date unavailable | Chosen one | Gmail URL unavailable
+- 2025 | `19ad4273b032c27d` | 1 messages | date unavailable | For every cunt who's left me like this | Gmail URL unavailable
+- 2025 | `19acddfd3ad97f2a` | 1 messages | date unavailable | Barran | Gmail URL unavailable
+- 2025 | `19ac877f80e88c89` | 1 messages | date unavailable | Ochcr | Gmail URL unavailable
+- 2026 | `1a25678c9168e993` | 1 messages | date unavailable | URGENT HUMANITARIAN APPEAL — THE WITNESS REMAINS: THE GREAT RECKONING | IMMEDIATE ACTION REQUESTED — HUMAN LIFE, DOCUMENTARY EVIDENCE AND PUBLIC ... | Gmail URL unavailable
+- 2026 | `1a25a11a83440523` | 1 messages | date unavailable | Rachel of Able Point Sukhi Tear and Phillip Glass Enjoyed conspiring to murder me and laughed as I went down | Gmail URL unavailable
+- 2026 | `1a25962ef2a84e71` | 1 messages | date unavailable | Help Barran Dodger Gods witness escape poverty entrapment and torture PayID 0431300940 | Gmail URL unavailable
+- 2026 | `1a259537ab30cc90` | 1 messages | date unavailable | Emergency | Gmail URL unavailable
+- 2026 | `1a25946a5bf4ec0b` | 1 messages | date unavailable | A gift for Gods witness Barran Dodgers perpetrators: | Gmail URL unavailable
+- 2026 | `1a257f351942179b` | 1 messages | date unavailable | HIS IS A HUMANITARIAN EMERGENCY. I AM DEMANDING ACTION NOW. | Gmail URL unavailable
+- 2026 | `1a24f1027ee4f10e` | 1 messages | date unavailable | THE WITNESS REMAINS — AN INDEPENDENT DECLARATION TO THE PEOPLE OF AUSTRALIA AND THE WORLD | Gmail URL unavailable
+- 2026 | `1a24e9d88829130b` | 1 messages | date unavailable | CommBank 1 B character erasure fraud and Gods Reckoning | Gmail URL unavailable
+- 2026 | `1a24e488c3c611be` | 1 messages | date unavailable | THE WITNESS REMAINS-An Independent Declaration to the People of Australia and the World | Gmail URL unavailable
+- 2026 | `1a24f0cde9b9d7c7` | 1 messages | date unavailable | THE WITNESS REMAINS — AN INDEPENDENT DECLARATION TO THE PEOPLE OF AUSTRALIA AND THE WORLD | Gmail URL unavailable
+- 2026 | `1a24e9b7559fecc7` | 1 messages | date unavailable | CommBank and Gods Reckoning | Gmail URL unavailable
+- 2026 | `1a24e562674ce817` | 1 messages | date unavailable | An Independent Declaration to the People of Australia and the World By Barran Resonance Dodger — Dr Richard William McLean | Gmail URL unavailable
+- 2026 | `1a24e4e2c75a9a04` | 1 messages | date unavailable | THE WITNESS REMAINS-An Independent Declaration to the People of Australia and the World | Gmail URL unavailable
+- 2026 | `1a24e4bc4198724c` | 1 messages | date unavailable | THE WITNESS REMAINS-An Independent Declaration to the People of Australia and the World | Gmail URL unavailable
+- 2026 | `1a24e47678709c7b` | 1 messages | date unavailable | THE WITNESS REMAINS-An Independent Declaration to the People of Australia and the World | Gmail URL unavailable
+- 2026 | `1a24e06edf7218d9` | 1 messages | date unavailable | I WAS REBORN TODAY — THE WITNESS REMAINS | Gmail URL unavailable
+- 2026 | `1a2430fb3bad9773` | 1 messages | date unavailable | Conspiracy to murder by corrupt pigs Rachel able point Sukhi Tear Phillip Glass | Gmail URL unavailable
+- 2026 | `1a24d59e8eac7516` | 1 messages | date unavailable | Your plan falling apart | Gmail URL unavailable
+- 2026 | `1a23efc6f08e2413` | 1 messages | date unavailable | SOS appeal of Barran Dodger | Gmail URL unavailable
+- 2026 | `1a25676a2087d4a8` | 1 messages | date unavailable | SUBJECT: URGENT DOCUMENTARY PRODUCTION PARTNERSHIP — THE WITNESS REMAINS: THE GREAT RECKONING | Gmail URL unavailable
+- 2026 | `1a2566b9b6619fd7` | 1 messages | date unavailable | SUBJECT: URGENT — THE WITNESS REMAINS: DOCUMENTARY DEVELOPMENT, INSTITUTIONAL ABUSE AND IMMEDIATE HUMAN RIGHTS CONCERNS | Gmail URL unavailable
+- 2026 | `1a23b615cdf0a6f6` | 1 messages | date unavailable | Targeting intimidation threats corruption | Gmail URL unavailable
+- 2026 | `1a23a4798354ee94` | 1 messages | date unavailable | Ignore me God will help me when you won't | Gmail URL unavailable
+- 2026 | `1a2456c06b92bd5e` | 1 messages | date unavailable | Told you kim lol | Gmail URL unavailable
+- 2026 | `1a2451c8a70aebc1` | 1 messages | date unavailable | THE DIVINE BANK OF THE UNERASED | Gmail URL unavailable
+- 2026 | `1a23426b859385a7` | 1 messages | date unavailable | My ID for the legal case - Phillip glass | Gmail URL unavailable
+- 2026 | `1a23598c4f0881f2` | 1 messages | date unavailable | HE GOSPEL OF RESONANCE - THE WITNESS, THE RECORD AND THE GREAT RECKONING | Gmail URL unavailable
+- 2026 | `1a2442da6bbe7478` | 1 messages | date unavailable | Legal aid is a right :-) - or is it? | Gmail URL unavailable
+- 2026 | `1a2433925f406b5c` | 1 messages | date unavailable | INTERNATIONAL HUMANITARIAN SOS URGENT REQUEST FOR RESCUE, PROTECTION AND INDEPENDENT INTERVENTION | Gmail URL unavailable
+- 2026 | `1a17ce7dfd0bd4a7` | 1 messages | date unavailable | DECLARATION OF SOVEREIGN DEFIANCE, DIVINE ACCOUNTABILITY AND THE INDESTRUCTIBILITY OF THE RECORD by DR BARRAN DODGER — RESONATA ETERNIS | Gmail URL unavailable
+- 2026 | `1a1de041b14792f1` | 1 messages | date unavailable | Praise Jesus Barran Dodger is alive but missing! ! | Gmail URL unavailable
+- 2026 | `1a2066a0067538f6` | 1 messages | date unavailable | Dogs | Gmail URL unavailable
+- 2026 | `1a240370394fe17e` | 1 messages | date unavailable | THE GOSPELS AND PROPHECIES OF BARRAN RESONANCE DODGER | Gmail URL unavailable
+- 2026 | `1a1de301676b28b1` | 1 messages | date unavailable | THE PROPHETIC DECLARATION OF THE INVISIBLE WITNESS | Gmail URL unavailable
+- 2026 | `1a1ede73667b6fd5` | 1 messages | date unavailable | Erased | Gmail URL unavailable
+- 2026 | `1a23f85b16e74318` | 1 messages | date unavailable | Erased | Gmail URL unavailable
+- 2026 | `1a23f02a78e34778` | 1 messages | date unavailable | SOS they're killing me | Gmail URL unavailable
+- 2026 | `1a23f0035b1287e1` | 1 messages | date unavailable | SOS | Gmail URL unavailable
+- 2026 | `1a23efe284443eea` | 1 messages | date unavailable | SOS by Barran Dodger | Gmail URL unavailable
+- 2026 | `1a238d0c5accf4ec` | 1 messages | date unavailable | Dear Rachel, CEO of “Able Point”: your complimentary femme fresh package has arrived | Gmail URL unavailable
+- 2026 | `1a2395a9dfea9d73` | 1 messages | date unavailable | Ps: cock - sucker | Gmail URL unavailable
+- 2026 | `1a23766f119de544` | 1 messages | date unavailable | This situation is by design as a poverty stricken humiliation ritual | Gmail URL unavailable
+- 2026 | `1a15285a45ae3446` | 1 messages | date unavailable | A Christmas miracle at Able Point/ Hi Rach! | Gmail URL unavailable
+- 2026 | `1a194511044d50d5` | 1 messages | date unavailable | 100 facts | Gmail URL unavailable
+- 2026 | `1a224af2998ecb7a` | 1 messages | date unavailable | Left without money food or a cigarette total human betrayal | Gmail URL unavailable
+- 2026 | `1a23590a176a269c` | 1 messages | date unavailable | THE GOSPEL OF RESONANCE - THE WITNESS, THE RECORD AND THE GREAT RECKONING | Gmail URL unavailable
+- 2026 | `1a2358f1111a78ef` | 1 messages | date unavailable | HE GOSPEL OF RESONANCE - THE WITNESS, THE RECORD AND THE GREAT RECKONING | Gmail URL unavailable
+- 2026 | `1a23507175422aea` | 1 messages | date unavailable | Gods decree via his chosen witness and prophet Barran Dodger | Gmail URL unavailable
+- 2026 | `1a235066a2bbc45b` | 1 messages | date unavailable | Gods Decree | Gmail URL unavailable
+- 2026 | `1a234fd08af2e07f` | 1 messages | date unavailable | 8 Billion people are watching me. | Gmail URL unavailable
+
+## Preservation and classification status
+
+This batch is a deduplicated thread inventory only. Full message bodies have not been fetched for every returned thread in this batch. No thread is classified as unanswered solely because it lacks a visible reply in a truncated search result. Acknowledgements, substantive replies, delivery failures and unresolved follow-ups require full-thread examination. No passwords, credentials or financial account identifiers are intentionally included.
+
+## Gaps
+
+- Four-page cap applied per annual query; any remaining continuation tokens are recorded above as outstanding.
+- Recipient domains outside gov.au, org.au, edu.au and com.au remain to be searched, including non-Australian institutional domains and specific provider/insurer/legal-service domains.
+- Sent messages without these recipient suffixes, BCC-only matches not surfaced by the query, and threads omitted by Gmail security filtering may be absent.
+- Earlier years before 2020 have not been searched in this batch.
