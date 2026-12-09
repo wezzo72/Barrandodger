@@ -6,6 +6,8 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 ## Latest batch
 
+- [10 December 2026 continuation batch 03](2026-12-10-continuation-batch-03.md): seven annual broad sent-mail partitions (2020–2026), 340 unique retrieved thread IDs from 342 returned thread records; estimates ranged from 42 to 1,130 per year. Gmail supplied no continuation tokens, so years with estimates above 50 remain severely under-retrieved. This batch is inventory-only; no complete-thread status classification is claimed.
+
 - [9 December 2026 continuation batch 02](2026-12-09-continuation-batch-02.md): seven annual broad sent-mail searches (2020–2026), each capped at 50 results without continuation tokens; three additional relevant threads opened (9 messages reported), with response-status and privacy limitations recorded.
 - [8 December 2026 continuation batch](2026-12-08-continuation-batch.md): targeted sent-mail searches across 20 institutional recipient domains for 2024–2026; 211 unique thread IDs across those three disjoint year partitions in the retrieved query results; 3 additional full threads preserved.
 - [CC multi-agency folder](CC-MULTI-AGENCY/): inventories and full-thread transcripts.
@@ -20,7 +22,7 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 ## Coverage status
 
-**Incomplete.** Searches have been performed across several years and recipient domains, but no exhaustive all-years/all-domains scan has been completed. Gmail search responses have sometimes returned a 50-thread cap without a continuation token even where the result estimate was higher. Additional narrow date partitions and recipient-domain searches are required. No unanswered status should be assigned solely because no reply appears in a sampled page; each thread must be examined for acknowledgements, substantive replies, delivery failures and later follow-ups.
+**Incomplete.** Searches have been performed across several years and recipient domains, but no exhaustive all-years/all-domains scan has been completed. Gmail search responses have repeatedly returned a 50-thread cap without a continuation token even where the result estimate was higher. The 10 December 2026 batch illustrates this: 2021–2026 each returned only 50 threads despite estimates from 240 to 1,130. Annual partitions are therefore not evidence of full pagination. Additional narrow date partitions and recipient-domain searches are required. No unanswered status should be assigned solely because no reply appears in a sampled page; each thread must be examined for acknowledgements, substantive replies, delivery failures and later follow-ups.
 
 ## Preservation and privacy
 
