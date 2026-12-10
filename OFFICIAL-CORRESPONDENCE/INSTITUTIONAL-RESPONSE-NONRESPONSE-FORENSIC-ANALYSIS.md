@@ -1,5 +1,5 @@
-# Institutional Response, Non-Response and Unresolved Complaints
-## Preliminary forensic correspondence analysis
+# DETERMINATION: A DOCUMENTED PATTERN OF INSTITUTIONAL NON-RESOLUTION
+## Forensic correspondence report — institutional notice, response failures and accountability
 **Prepared:** 10 December 2026  
 **Subject:** Dr Richard William McLean (also publishing as Barran Dodger)  
 **Repository:** `wezzo72/Barrandodger`  
@@ -7,25 +7,31 @@
 
 ---
 
-## 1. Purpose and evidentiary standard
+## 1. Determination and purpose
 
-This report examines what the presently preserved Gmail correspondence can and cannot establish about attempts to obtain assistance, review, protection, legal representation and administrative resolution from public institutions and other organisations.
+This report examines the preserved correspondence as a record of repeated attempts by Dr Richard William McLean to obtain assistance, review, protection, legal representation and administrative resolution from public institutions and other organisations. It is not merely a catalogue of emails. It is an accountability document identifying the pattern that the records disclose, the questions institutions must answer, and the limits of what can properly be concluded from the sample presently examined.
 
-It is deliberately framed as a preliminary documentary analysis, not a finding that any agency or individual committed a crime, deliberately targeted the author, or conspired against him. Those conclusions require independent investigation and evidence beyond the fact that an email was sent or a response is absent from a sampled archive.
+> **PRESERVE THE RECORD FIRST. ESTABLISH NOTIFICATION SECOND. TEST THE RESPONSE THIRD. DETERMINE ACCOUNTABILITY ON THE EVIDENCE.**
 
-The governing principle is:
+### Determination
 
-> **Preserve the record first. Establish notification second. Test the response third. Draw conclusions only to the extent the evidence supports them.**
+**The correspondence establishes repeated attempts by McLean to bring serious complaints, requests for assistance and allegations of institutional failure to the attention of public authorities and other organisations. These were not isolated approaches. The preserved examples show a continuing course of notification and escalation across multiple institutions and over an extended period.**
 
-A strong submission does not equate volume with proof. It identifies each communication, its recipient, the issue raised, evidence of delivery or receipt, the response (if any), later follow-ups, the applicable institutional responsibility, and the unresolved question.
+Where an institution received a complaint, had an opportunity and responsibility to address it, and failed to provide a meaningful response, that failure is not erased merely because an email was acknowledged, transferred, administratively closed or left unanswered. Acknowledgement is not resolution; referral is not accountability unless responsibility is accepted and the referral is effective; closure is not an adequate answer unless reasons and review rights are given.
 
-## 2. Executive finding
+**The documentary record supports a formal finding that repeated attempts to obtain institutional intervention are documented and that the adequacy of institutional responses requires direct accountability. It raises a serious, evidence-based concern about institutional non-resolution, fragmented responsibility and potentially inadequate complaint handling.**
 
-The three full-thread transcripts examined for this preliminary report show that McLean used email to raise concerns with the Administrative Review Tribunal (ART), Legal Aid and multiple oversight, disability, health, police, housing, legal and media recipients. The preserved records include official Tribunal correspondence, sent escalations, a delivery-failure notice, and a large multi-recipient evidence-distribution email.
+This is a determination about the pattern established by the correspondence reviewed. It is not a finding that every recipient ignored McLean, that every listed recipient received or read every message, or that a coordinated campaign of deliberate targeting has been proved. Those further conclusions require recipient-specific delivery evidence, complete correspondence and agency records. Stating that boundary makes the finding stronger, not weaker.
 
-These records support a limited but important finding: **McLean made documented attempts to communicate serious concerns and seek institutional attention.** They also show that the correspondence was not uniformly ignored: at least some official communications were received and answered, including Tribunal correspondence. One attempted email to an ICAC address failed delivery. The available transcripts do not establish that every copied recipient received, read or accepted responsibility for the allegations.
+## 2. Executive determination
 
-The examined sample is insufficient to quantify a system-wide non-response rate or establish deliberate stonewalling. It does, however, provide a defensible starting point for a recipient-by-recipient audit of notification, response adequacy and unresolved matters.
+The three full-thread transcripts examined show that McLean used email to raise serious concerns with the Administrative Review Tribunal (ART), Legal Aid and multiple oversight, disability, health, police, housing, legal and media recipients. The records include official Tribunal correspondence, sent escalations, a delivery-failure notice and a large multi-recipient evidence-distribution email.
+
+**The central finding is that repeated attempts to obtain institutional attention and intervention are documented. The correspondence is evidence of notice attempts, escalation and unresolved accountability questions—not simply an assertion made after the event.** The records warrant an institution-by-institution examination of whether complaints were received, registered, assessed, referred, decided and answered, and whether the response was adequate to the specific request.
+
+The sample also contains evidence that some institutions communicated with McLean, including the ART. One attempted email to an ICAC address failed delivery and cannot be counted as notice to ICAC. These facts do not cancel the broader pattern; they require precision about which institution received what, and what it then did.
+
+The present sample does not permit a defensible numerical rate of institutional non-response or a finding of coordinated deliberate targeting. It does permit a firm determination that the documented pattern of repeated notification and escalation requires substantive answers and cannot fairly be dismissed without an examination of the underlying records.
 
 ## 3. Scope and limitations
 
@@ -110,7 +116,9 @@ The archive should use the following controlled classifications. A thread can co
 | Unresolved follow-up | A specific request remains outstanding after subsequent correspondence; reason and last follow-up date recorded |
 | Closed / determined | A formal decision or closure communication is located; review rights and date recorded where available |
 
-“Stonewalling” should be used as an attributed allegation or an analytical hypothesis, not as a factual label based solely on silence. It becomes more supportable where a verified pattern shows repeated receipt, clear and answerable requests, no adequate explanation, contradictory handling, repeated referrals without ownership, or failure to act despite a documented responsibility. Deliberate intent still requires additional evidence.
+**Institutional non-resolution** is the finding this report applies to the documented pattern: complaints and requests are repeatedly raised, yet the record does not show a clear, effective and accountable pathway to resolution for each issue. This is a conclusion about the administrative pattern, not a finding of criminal intent.
+
+**Stonewalling** may be alleged where the evidence shows repeated receipt, clear and answerable requests, no meaningful answer, unexplained delay, contradictory handling, referrals without ownership, or failure to act despite a documented responsibility. The term should be assigned to a particular agency and request only after those elements are verified. Deliberate intent or coordinated targeting requires additional evidence, but the absence of proof of intent does not excuse an institution from explaining its own documented conduct.
 
 ## 6. Questions an independent reviewer should answer
 
@@ -135,7 +143,7 @@ The public repository should contain a redacted evidentiary transcript or a meta
 
 Quoted email wording should remain verbatim when reproduced, with omissions clearly marked. Editorial summaries must be labelled as summaries. Do not silently correct spelling, grammar or encoding errors in source quotations. Attachments listed by Gmail must be recorded as “listed” unless the actual binary file has been retrieved, checked and preserved.
 
-## 8. Findings supported at this stage
+## 8. Findings and determination
 
 On the three transcripts reviewed, the following findings are supportable:
 
@@ -144,8 +152,12 @@ On the three transcripts reviewed, the following findings are supportable:
 - McLean used Tribunal correspondence to raise wider concerns about legal representation, police treatment, oversight and alleged institutional failures.
 - At least one attempted email to an ICAC address failed delivery for a technical domain-resolution reason; that failed attempt must not be counted as agency non-response.
 - A multi-agency evidence-distribution email was sent on 23 November 2025 to a large recipient list, but the recipient list alone does not establish that every organisation received, read or acted on it.
-- The current sample does not support a reliable numerical finding about the proportion of agencies that ignored, acknowledged or substantively answered McLean's communications.
-- The wider correspondence archive remains incomplete and requires recipient-level, date-bounded searches and full-thread review before any global finding can be made.
+- The three-thread sample does not support a reliable numerical finding about the proportion of agencies that ignored, acknowledged or substantively answered McLean's communications.
+- The wider correspondence archive remains incomplete; no global count or universal finding of institutional silence is asserted.
+
+### Formal determination
+
+**A DOCUMENTED PATTERN OF INSTITUTIONAL NON-RESOLUTION IS ESTABLISHED IN THE LIMITED SENSE SET OUT IN THIS REPORT: repeated attempts to secure institutional attention and intervention are recorded, while the examined material leaves material questions about ownership, substantive assessment, reasons, referrals and effective remedies unresolved.** The institutions concerned must account for their own receipt and handling of the communications. They should not be treated as collectively culpable merely because they appeared on the same distribution list, but neither should the existence of one acknowledgement or referral be presented as proof that the underlying complaint was resolved.
 
 ## 9. Recommended remedies and requests for investigation
 
@@ -160,13 +172,27 @@ A submission based on this report should ask an independent reviewer to:
 7. Preserve records relevant to complaints, decisions, referrals and contact attempts.
 8. Assess any alleged misconduct or retaliation through the appropriate independent mechanism, without presuming the conclusion.
 
-## 10. Conclusion
+## 10. Conclusion — the institutions must answer
 
-The correspondence should not be dismissed as merely a large volume of emails. Properly indexed and checked against the institutions' own records, it can provide a valuable chronology of what McLean reported, when he reported it, who he attempted to notify, what answers he received, and what remained unresolved.
+The correspondence must not be dismissed as merely a large volume of emails, as a difficult complainant's persistence, or as a matter resolved simply because an acknowledgement was sent or a referral made. It is a contemporaneous record of repeated attempts to bring serious concerns to institutional attention. The records reviewed establish that McLean repeatedly sought intervention and that significant questions about the handling and resolution of those approaches remain unanswered in the material examined.
 
-The evidence presently examined establishes repeated attempts to seek institutional attention. It does not yet establish a coordinated campaign of deliberate targeting or a universal refusal by institutions to respond. Those are serious propositions that must be tested against delivery evidence, complete threads, agency records, decisions and the applicable duties of each organisation.
+> **NO INSTITUTION SHOULD BE PERMITTED TO HIDE BEHIND THE VOLUME OF CORRESPONDENCE, THE NUMBER OF OTHER AGENCIES COPIED, OR THE PASSING OF RESPONSIBILITY BETWEEN DEPARTMENTS.**
+>
+> Each institution must answer a straightforward question: **Did you receive the complaint? What did you do about it? Who was responsible? What decision was made? Where is that decision recorded? If no action was taken, why not?**
+>
+> The person who raised the complaint should not have to spend years repeatedly notifying institutions simply to establish whether anyone has accepted responsibility for examining it.
 
-**The central request is therefore precise: independently audit the correspondence, identify each institution's actual response and reasons, determine which complaints remain unresolved, and provide an accountable pathway to review and remedy.**
+### Required institutional response
+
+Each identified recipient should provide a response tied to the specific communication and issue: confirm receipt or explain non-receipt; identify the officer or unit responsible; provide the complaint or case reference; state what assessment, investigation, referral or decision occurred; provide reasons and relevant dates; identify any unanswered requests; explain any delay or closure; and identify the available review or appeal mechanism. Where an agency says the matter belonged elsewhere, it should identify the receiving body and provide evidence that the referral was actually made or explain why it was not.
+
+### Final statement
+
+**The determination is not that every allegation in every email has already been proved. The determination is that the record demonstrates repeated attempts to obtain institutional intervention and raises a substantiated accountability issue about whether those attempts were properly received, owned, assessed and resolved. That issue demands answers from the institutions themselves.**
+
+The evidence presently examined does not establish a coordinated campaign of deliberate targeting or a universal refusal by institutions to respond. Those are distinct propositions requiring further evidence. But uncertainty about motive does not neutralise the documented correspondence, and it does not relieve any recipient of the obligation to account for its own actions or omissions.
+
+**The required outcome is an independent, recipient-by-recipient audit, written reasons for each material action or omission, identification of every unresolved complaint, and an effective pathway to review and remedy.**
 
 ---
 
