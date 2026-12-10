@@ -10,6 +10,9 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 ## Latest batch
 
+- [1–10 December 2026 sent-correspondence inventory](BATCH-2026-12-01-TO-2026-12-10-SENT-INVENTORY.md): date-partitioned `in:sent` searches returned 156 thread-result records; deduplication produced 133 distinct thread IDs. A recipient-address screen flagged 108 candidate threads for institutional/public-service review. Each daily partition returned fewer than 50 results and no continuation token. Metadata inventory only: full bodies and response classifications remain outstanding. The search included non-government recipients and did not restrict the archive to `.gov.au` addresses.
+
+
 - [10 December 2026 continuation batch 03](2026-12-10-continuation-batch-03.md): seven annual broad sent-mail partitions (2020–2026), 340 unique retrieved thread IDs from 342 returned thread records; estimates ranged from 42 to 1,130 per year. Gmail supplied no continuation tokens, so years with estimates above 50 remain severely under-retrieved. This batch is inventory-only; no complete-thread status classification is claimed.
 
 - [9 December 2026 continuation batch 02](2026-12-09-continuation-batch-02.md): seven annual broad sent-mail searches (2020–2026), each capped at 50 results without continuation tokens; three additional relevant threads opened (9 messages reported), with response-status and privacy limitations recorded.
@@ -25,6 +28,9 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 - [AAT/Comcare attachment register](ATTACHMENTS/2022-AAT-COMCARE/attachment-register.md)
 
 ## Coverage status
+
+**Newly completed date slice:** 1–10 December 2026. Ten one-day `in:sent` searches were run separately. Daily result counts were 14, 20, 4, 28, 9, 1, 18, 15, 12 and 35 respectively (156 returned thread records; 133 unique thread IDs after cross-day deduplication). A separate 11 December search returned zero at the time of collection. The 1–11 December undivided query returned only 50 records against a lower-bound estimate of 154 and no continuation token; date partitioning therefore materially improved coverage. The recipient screen flagged 108 threads, but it is a pattern-based triage list, not a verified agency-only subset. The inventory records To/Cc/Bcc metadata and Gmail thread links. Full-thread body preservation and response-status classification have not been completed for this slice. Search metadata may show only a subset of messages in each thread; the displayed date is not guaranteed to be the exact date of the matching sent message.
+
 
 **Incomplete.** Searches have been performed across several years and recipient domains, but no exhaustive all-years/all-domains scan has been completed. Gmail search responses have repeatedly returned a 50-thread cap without a continuation token even where the result estimate was higher. The 10 December 2026 batch illustrates this: 2021–2026 each returned only 50 threads despite estimates from 240 to 1,130. Annual partitions are therefore not evidence of full pagination. Additional narrow date partitions and recipient-domain searches are required. No unanswered status should be assigned solely because no reply appears in a sampled page; each thread must be examined for acknowledgements, substantive replies, delivery failures and later follow-ups.
 
