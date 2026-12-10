@@ -4,6 +4,10 @@ Repository: [wezzo72/Barrandodger](https://github.com/wezzo72/Barrandodger)
 
 This index tracks the Gmail correspondence preservation work under `OFFICIAL-CORRESPONDENCE`. Counts describe retrieved samples and preserved thread records, not the total historical mailbox.
 
+## Forensic analysis
+
+- [Institutional Response, Non-Response and Unresolved Complaints — Preliminary Forensic Correspondence Analysis](INSTITUTIONAL-RESPONSE-NONRESPONSE-FORENSIC-ANALYSIS.md): examines three preserved full-thread transcripts, identifies what the records establish and do not establish, classifies response status, and sets out an agency-by-agency audit method. This is a preliminary sample analysis, not a finding of universal institutional silence or deliberate targeting.
+
 ## Latest batch
 
 - [10 December 2026 continuation batch 03](2026-12-10-continuation-batch-03.md): seven annual broad sent-mail partitions (2020–2026), 340 unique retrieved thread IDs from 342 returned thread records; estimates ranged from 42 to 1,130 per year. Gmail supplied no continuation tokens, so years with estimates above 50 remain severely under-retrieved. This batch is inventory-only; no complete-thread status classification is claimed.
