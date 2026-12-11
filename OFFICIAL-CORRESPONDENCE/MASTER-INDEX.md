@@ -8,6 +8,10 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 - [Institutional Response, Non-Response and Unresolved Complaints — Preliminary Forensic Correspondence Analysis](INSTITUTIONAL-RESPONSE-NONRESPONSE-FORENSIC-ANALYSIS.md): examines three preserved full-thread transcripts, identifies what the records establish and do not establish, classifies response status, and sets out an agency-by-agency audit method. This is a preliminary sample analysis, not a finding of universal institutional silence or deliberate targeting.
 
+## Historical batch — 2020
+
+- [2020 quarterly sent-correspondence batch](2026-12-12-2020-quarterly-sent-correspondence-batch.md): four disjoint quarterly `in:sent` searches returned 76 thread records and 76 unique IDs. Five selected institutional threads were retrieved in full plain text and included with personal contact/location details redacted. Remaining 71 threads require full-body retrieval and status classification. Exact dates for the unexpanded inventory entries remain pending; no claim of complete 2020 coverage is made.
+
 ## Latest batch
 
 - [1–10 December 2026 sent-correspondence inventory](BATCH-2026-12-01-TO-2026-12-10-SENT-INVENTORY.md): date-partitioned `in:sent` searches returned 156 thread-result records; deduplication produced 133 distinct thread IDs. A recipient-address screen flagged 108 candidate threads for institutional/public-service review. Each daily partition returned fewer than 50 results and no continuation token. Metadata inventory only: full bodies and response classifications remain outstanding. The search included non-government recipients and did not restrict the archive to `.gov.au` addresses.
