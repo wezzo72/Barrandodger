@@ -16,6 +16,10 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 - [2021 quarterly sent-correspondence inventory](2026-12-12-2021-quarterly-sent-correspondence-inventory.md): four disjoint quarterly sent-mail searches, paginated when Gmail supplied continuation tokens. Returned 169 unique thread IDs after deduplication. Full-thread retrieval and recipient-level response classification remain outstanding; quarter caps and result estimates are documented in the batch file. Not a completeness claim.
 
+## 2021 monthly recovery audit
+
+- [2021 monthly capped-search recovery](2026-12-12-2021-monthly-capped-search-recovery.md): April–December monthly searches returned 391 records and 374 unique IDs within those monthly results. Multiple months remained capped at 50 with higher estimates and no continuation token; weekly partitions are still required. These searches overlap the quarterly inventory and must not be summed with it.
+
 ## Latest batch
 
 - [1–10 December 2026 sent-correspondence inventory](BATCH-2026-12-01-TO-2026-12-10-SENT-INVENTORY.md): date-partitioned `in:sent` searches returned 156 thread-result records; deduplication produced 133 distinct thread IDs. A recipient-address screen flagged 108 candidate threads for institutional/public-service review. Each daily partition returned fewer than 50 results and no continuation token. Metadata inventory only: full bodies and response classifications remain outstanding. The search included non-government recipients and did not restrict the archive to `.gov.au` addresses.
