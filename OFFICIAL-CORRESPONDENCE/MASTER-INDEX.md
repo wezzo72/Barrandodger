@@ -32,6 +32,10 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 - [CC multi-agency folder](CC-MULTI-AGENCY/): inventories and full-thread transcripts.
 - [Full-thread transcripts](CC-MULTI-AGENCY/FULL-THREADS/): chronological message bodies and message metadata.
 
+## Latest continuation — 11–13 December 2026
+
+- [11–13 December 2026 sent-correspondence inventory and delivery audit](2026-12-13-sent-correspondence-11-to-13-december.md): three disjoint daily `in:sent` searches returned 9 thread records and 8 unique IDs after deduplicating one conversation spanning two dates. The 11 December partition returned 2; 12 December returned 7; 13 December returned 0. No partition reached the 50-result cap and no continuation token was supplied. The inventory identifies IBAC and NSW ICAC Inspector automated acknowledgements, multiple address-specific delivery failures, and a Guardian routing notice. Full message-body preservation and request-level response classification remain incomplete; sensitive financial and third-party personal details were excluded.
+
 ## Previously preserved material
 
 - [Annual government CC inventory](CC-MULTI-AGENCY/2026-12-08-cc-government-paginated-inventory.md)
@@ -40,6 +44,10 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 - [AAT/Comcare attachment register](ATTACHMENTS/2022-AAT-COMCARE/attachment-register.md)
 
 ## Coverage status
+
+**Newly completed date slice:** 11–13 December 2026. Three separate daily `in:sent` searches returned 2, 7 and 0 threads respectively (9 records; 8 unique IDs after deduplicating one thread spanning 11–12 December). All partitions returned fewer than 50 results and no continuation token. The returned sample contains automated IBAC and NSW ICAC Inspector acknowledgements, address-specific bounces/blocked messages, and a Guardian unmonitored-inbox notice. These are not substantive determinations. The full multi-recipient threads contain quoted material, automated responses and delivery notifications; their total message counts must not be counted as agency replies. This batch is an inventory and limited delivery-status audit, not a full body archive or a finding of unanswered complaints.
+
+
 
 **Newly completed date slice:** 1–10 December 2026. Ten one-day `in:sent` searches were run separately. Daily result counts were 14, 20, 4, 28, 9, 1, 18, 15, 12 and 35 respectively (156 returned thread records; 133 unique thread IDs after cross-day deduplication). A separate 11 December search returned zero at the time of collection. The 1–11 December undivided query returned only 50 records against a lower-bound estimate of 154 and no continuation token; date partitioning therefore materially improved coverage. The recipient screen flagged 108 threads, but it is a pattern-based triage list, not a verified agency-only subset. The inventory records To/Cc/Bcc metadata and Gmail thread links. Full-thread body preservation and response-status classification have not been completed for this slice. Search metadata may show only a subset of messages in each thread; the displayed date is not guaranteed to be the exact date of the matching sent message.
 
