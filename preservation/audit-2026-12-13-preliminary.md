@@ -59,3 +59,27 @@ A timestamp proves that the committed data existed no later than the attested bl
 **Preservation rule:** Do not alter, delete, rename, or overwrite source evidence or existing timestamp receipts during this audit.
 
 **Status:** Preliminary inventory completed; receipt-level cryptographic verification and workflow diagnosis remain outstanding.
+
+
+## Follow-up inspection of failed Actions attempts
+
+A second inspection of the latest attempts found that both workflow jobs returned an empty step list:
+
+- Blockchain job ID: 150901753314; run attempt 2; job completed with failure; no steps returned.
+- Integrity job ID: 150901762491; run attempt 2; job completed with failure; no steps returned.
+
+The connector could not retrieve either job log; the GitHub log endpoint returned HTTP 404 (BlobNotFound). Because no step records are exposed, the evidence does not show that checkout, Python installation, hashing, or OpenTimestamps submission actually began. The failure therefore cannot responsibly be attributed to the Python code or timestamp calendars. Runner provisioning, Actions availability/billing, or another pre-step GitHub service failure remain possibilities, not established causes. The owner should inspect the run pages directly for GitHub's displayed failure annotation and repository Actions/billing status.
+
+## Material defect found in the existing integrity workflow
+
+The current `.github/workflows/verify-archive.yml` content was inspected. Its shell script begins with `set +e`, labels numerous checks as non-fatal, and ends with an unconditional `exit 0`. If the job reaches the script, missing critical files or failed hash commands do not cause the workflow to fail. It therefore cannot serve as a reliable pass/fail integrity gate in its present form. The script also prints a numerical residual-risk claim and statements about force-push protection, mirrors, and operational automation that are not established by the checks performed in that script. Those statements should not be treated as verified findings.
+
+The blockchain workflow itself is more substantive: it hashes tracked files into a timestamped JSON manifest and calls `ots stamp`. However, no successful run or committed output was observed at the inspected commit. A successful manifest creation or an initial pending OTS receipt must not be described as a confirmed Bitcoin anchor.
+
+## Current disposition
+
+- Repository inventory: completed at the stated base commit.
+- Receipt-to-source mapping and receipt cryptographic verification: not completed.
+- Workflow runtime diagnosis: incomplete because GitHub returned no job steps and no logs.
+- Existing integrity workflow: code-level reliability defect identified; not yet changed on the production branch.
+- Bitcoin anchoring of the archive: not established by the inspected evidence.
