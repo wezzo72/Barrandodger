@@ -16,6 +16,8 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 - [2021 quarterly sent-correspondence inventory](2026-12-12-2021-quarterly-sent-correspondence-inventory.md): four disjoint quarterly sent-mail searches, paginated when Gmail supplied continuation tokens. Returned 169 unique thread IDs after deduplication. Full-thread retrieval and recipient-level response classification remain outstanding; quarter caps and result estimates are documented in the batch file. Not a completeness claim.
 
+- [14 December 2026 — 2021 September weekly recovery attempt](2026-12-14-2021-september-weekly-recovery-attempt.md): five disjoint weekly partitions were planned, but Gmail returned HTTP 429 on the initial request and retry. Zero results were retrieved; this is a blocked-attempt record, not a completed search. September–December 2021 caps remain unresolved.
+
 ## 2021 monthly recovery audit
 
 - [2021 monthly capped-search recovery](2026-12-12-2021-monthly-capped-search-recovery.md): April–December monthly searches returned 391 records and 374 unique IDs within those monthly results. Multiple months remained capped at 50 with higher estimates and no continuation token; weekly partitions are still required. These searches overlap the quarterly inventory and must not be summed with it.
@@ -57,3 +59,6 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 ## Preservation and privacy
 
 Preserve source wording and chronological context. Do not publish passwords, credentials, bank/payment identifiers, or unnecessary private third-party contact details. Maintain separate registers for official incoming records, user-created attachments, and other supporting material. A filename or attachment listing is not proof that the attachment binary has been archived.
+
+
+**Latest recovery attempt (14 December 2026):** The planned 2021 September weekly recovery queries could not run because the Gmail connector returned HTTP 429 rate limiting on the first request and retry. Zero results or new thread IDs were collected. This does not change any coverage counts. Retry the same five disjoint weekly partitions when Gmail access is restored; continue pagination and deduplication as specified in the batch record.
