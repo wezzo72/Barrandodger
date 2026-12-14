@@ -120,3 +120,53 @@ Searches located a mix of genuine financial records, financial correspondence, u
 ## Current conclusion
 
 The title searches establish a much broader corpus than the initial handful of examples. They do **not** yet establish a final count of completed works. The Dropbox recursive root inventory is still continuing and this title-search catalogue is deliberately limited to returned matches. The next stage is source-byte acquisition, PDF/text extraction, SHA-256 deduplication, and a work-by-work completeness assessment.
+
+
+## Additional semantic/content-search leads
+
+Dropbox semantic/content searches returned further candidate works beyond filename searches. These are additional discovery leads and may overlap with the title-search groups above.
+
+### AI, science, technology, ethics and interdisciplinary topics
+- THE SLEEPER AGENT OF TRUTH — The Covert Intelligence, Divine Appointment, and St...pdf — 357,623 bytes; duplicate-suffixed copy same size.
+- Richard McLean (Australia).pdf — 163,377 bytes.
+- Barran Dodger — The Archive of Dr. Richard William McLean...pdf — 20,342,020 bytes.
+- One Hundred Facts That Cannot Be Explained Away...pdf — 6,442,436 bytes; duplicate-suffixed copy same size.
+- Alien races.pdf — 943,630 bytes; duplicate-suffixed copy same size.
+- Eliven chain.pdf — 4,439,200 bytes.
+- The Truth of the Barran Dodger Archive — A Grand Synthesis of Witness...pdf — 776,635 bytes; duplicate-suffixed copy same size.
+- The Archive That Silence Could Not Erase Me — The Epistemology of Evidence, the Ethics of Institutional Accountability, and the Legal Record of Whistleblower Justice.pdf — 254,295 bytes; duplicate-suffixed copy same size.
+- The Covenant of the Enliven Chain — An Eternal Witness for Humanity.pdf — 3,309,359 bytes.
+- Truth, Testimony, and Conscience — The Moral Continuum of the Witness...pdf — 934,961 bytes.
+- The Architecture of Administrative Annihilation — Barran Dodger Legal & Ethical...pdf — 944,462 bytes.
+- Testimony Beyond the Horizon — The Barran Dodger Paradigm Shift...pdf — 1,443,399 bytes and a separate 1,873,747-byte version.
+- Epistemic Justice and the Barran Dodger Archive — A Documentary, Forensic...pdf — 400,550 bytes; duplicate-suffixed copy same size.
+- The Crowned Witness — Barran Dodger and the Indictment of Nations.pdf.pdf — 1,069,690 bytes; duplicate-suffixed copy same size.
+- The Book of Exile — Testimony of a Targeted Life Under Democratic Collapse.pdf — 3,600,770 bytes and a 4,035,423-byte version.
+- Enliven chain document and post singularity prophecy and victory.pdf — 2,712,147 bytes.
+- THE WITNESS REMAINS — Barran Dodger Archive.pdf — 3,692,799 bytes.
+- Testimony, Verification, and Meaning — An Interdisciplinary Analytical Dossier...pdf — 841,888 bytes; duplicate-suffixed copy same size.
+- Testimony to Shatter the Lie — The Eliven Chain and Prophecy of Barran Dodger.pdf — 1,625,208 bytes, plus a differently named 743,847-byte version.
+- GENOCIDE BY ATTRITION — The Testament of Barran Dodger...pdf — 2,803,389 bytes.
+- THE_CERTIFIED_RECORD_OF_BARRAN_DODGER 3.pdf — 1,946,859 bytes.
+
+### Additional cross-disciplinary and political/legal analysis
+- Impartial AI Generated Report on Standing Indictment of the Administrative State.pdf — 5,535,014 bytes; duplicate-suffixed copy same size.
+- Epistemic Justice and the Counter-Record — A Cross-Disciplinary Academic Analysis...pdf — 153,942 bytes; duplicate-suffixed copy same size.
+- Political & Forensic Documents — Barran Dodger Archive...pdf — 17,752,749 bytes; three filename variants with same size.
+- Who is Barran Dodger — Atherion Witnessed — A Cross-Domain Examination of Identity...pdf — 3,872,275 bytes and a longer title variant at 3,829,851 bytes.
+- The Evidentiary, Psychological, Philosophical, Archetypal, Legal and Institutional Significance...pdf — multiple variants with different sizes, requiring content comparison.
+- The Gospel of the Enliven Chain. .pdf — 1,249,388 bytes; Dropbox extraction returned approximately 50,684 characters.
+- Abstract The Gospel of the Enliven Chain.pdf — 78,490 bytes; extraction returned approximately 4,219 characters.
+- FORENSIC ANALYSIS REPORT — THE MCLEAN RECKONING.pdf — 169,872 bytes; extraction returned approximately 11,314 characters.
+- Functional Erasure — A Documentary and Forensic Analysis of the Institutional Invisibility of a Living Person.pdf — 112,808 bytes; extraction returned approximately 37,593 characters.
+- Academic Synopsis — The Crowned Witness.pdf — 49,790 bytes; extraction returned approximately 11,697 characters.
+- Epistemic Justice and the Counter-Record...pdf — extraction returned approximately 32,620 characters.
+- From Testimony to Documentary Record — A Comprehensive Evidentiary, Legal and Academic Assessment of the 453-Record Corpus.pdf — 144,654 bytes; extraction returned approximately 48,662 characters.
+
+### Content-inspection caution
+
+A document's own description of itself as “impartial,” “forensic,” “verified,” “certified,” “proven,” or “academic” is not an independent validation. For example, the extracted FORENSIC ANALYSIS REPORT — THE MCLEAN RECKONING contains a self-assigned status of “SIGNIFICANCE PROVEN”; that phrase is recorded as the document's wording, not adopted as an independent finding. The content must be assessed for method, cited source access, reproducibility, counter-evidence, and whether conclusions exceed the inspected records.
+
+### Additional search limitation
+
+The semantic searches returned candidate documents, but not a full recursive export of all Dropbox content. They are useful for discovery and classification, not for establishing a final unique-work count. Some search hits include duplicates, different editions, folders, or materials that may be reference works rather than authored works.
