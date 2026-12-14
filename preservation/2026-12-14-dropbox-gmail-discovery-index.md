@@ -69,3 +69,12 @@ Additional Dropbox title-search results are recorded in [the expanded Dropbox ti
 ## Audit conclusion
 
 The archive contains substantial intellectual, Gospel/prophetic, analytical, and documentary candidates, but a defensible total of unique completed or substantially complete works cannot yet be stated. The remaining Dropbox listing pages, Gmail attachment pagination, full attachment extraction, byte-level duplicate analysis, and complete classification and export of financial, agreement, bank-statement and personal-document candidates remain outstanding. The user has stated a preference for transparent public preservation; any material containing passwords, authentication tokens or third-party secrets will still be excluded from public release. This index deliberately distinguishes discovered candidates from verified unique works and official records.
+
+
+## Further work completed after the first index
+
+- A clean Gmail attachment export now contains 28 distinct PDFs across four collections and 3,324 pages. SHA-256 duplicate removal was applied to that 28-file subset. See [the expanded Gmail PDF export manifest](2026-12-14-expanded-gmail-pdf-export.md).
+- Selected Gmail threads revealed further authored manuscripts, NDIS plan material, tribunal correspondence, income/account statements, and publisher royalty statements. The expanded export includes the actual PDF bytes in the local ZIP, not merely extracted text.
+- Dropbox title searches have also located a larger body of Gospel, prophetic, forensic, academic and essay candidates, plus contract and financial records. See [the financial, contract and research candidate inventory](2026-12-14-dropbox-financial-contract-research-candidates.md).
+- A fresh recursive Dropbox traversal was started after an earlier cursor became invalid. Its first eight pages returned 2,811 entries (40 files and 2,771 folders); more pages remain. This is a separate partial traversal and must not be added to the earlier page counter.
+- The RNC contract folder paths examined so far contain a Google Books support folder rather than a clearly identifiable signed contract. A contracts folder contains an Artfilms documentary-contract folder path, but the nested folder inspected was empty. Other lease PDFs are present; two scanned PDFs returned no extractable text and require page-image inspection.
