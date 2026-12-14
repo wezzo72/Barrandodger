@@ -6,7 +6,9 @@ This directory records the current discovery and preservation work across the co
 
 - [Dropbox and Gmail discovery index](2026-12-14-dropbox-gmail-discovery-index.md) — initial scope, candidate classes, duplicate controls and incomplete-scan status.
 - [Expanded Dropbox title-search catalogue](2026-12-14-expanded-dropbox-title-search-catalogue.md) — returned Dropbox title-search candidates for Gospel/prophetic, forensic, academic, essay, government and financial subject areas. Search hits are not unique-work totals.
-- [Gmail PDF preservation export manifest](2026-12-14-gmail-pdf-preservation-export.md) — 11 distinct Gmail PDF files preserved in a local ZIP export, with SHA-256 hashes and page counts.
+- [Gmail PDF preservation export manifest](2026-12-14-gmail-pdf-preservation-export.md) — initial 11-file subset.
+- [Expanded Gmail PDF export](2026-12-14-expanded-gmail-pdf-export.md) — 28 distinct PDFs / 3,324 pages in the expanded local ZIP, with SHA-256 hashes.
+- [Dropbox financial, contract and research candidates](2026-12-14-dropbox-financial-contract-research-candidates.md) — title-search leads for bank/financial material, leases, contracts, academic and forensic works.
 
 ## Actual binary files
 
