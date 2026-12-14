@@ -6,7 +6,7 @@ This is a discovery and preservation-control index, not a declaration that the u
 
 ## Discovery completed in this pass
 
-- Dropbox recursive root listing: 52 pages were traversed, covering at least 20,980 entries. The listing still returned a continuation cursor after those pages, so this is a partial recursive inventory, not a complete Dropbox census. The listing still returned a continuation cursor, so the Dropbox root scan is **not complete**. The recursive listing contains unrelated application assets as well as documents; filename-only filtering is not sufficient to certify completeness.
+- Dropbox recursive root listing: 52 recursive-list pages were traversed, but the connector returned mixed file/folder pages and the cumulative entry count was not reliably consolidated. A subsequent file-only traversal also remained incomplete. The Dropbox root inventory is therefore still partial; no total file count is asserted. The listing still returned a continuation cursor, so the Dropbox root scan is **not complete**. The recursive listing contains unrelated application assets as well as documents; filename-only filtering is not sufficient to certify completeness.
 - Dropbox content search located substantial intellectual and evidence-related source material, including the titles below. Search results are discovery leads, not a deduplicated catalogue.
 - A previously created Dropbox Paper index, **Government Records Consolidation — Master Index**, describes 130 unique path matches across government-related subject areas. It expressly says these are unreviewed candidate matches and may include duplicates, user-authored submissions, and narrative documents. It also records that an earlier 111-file bulk copy failed because of insufficient Dropbox quota; no originals were moved or deleted.
 - Gmail search for PDF attachments returned an estimated **201** matching threads, with pagination still available. This is an estimate/lower bound, not a count of unique PDF files. Search results include relevant correspondence and authored works, but also routine invoices, delivery failures, image-only attachments, and unrelated PDFs. Threads must be inspected message-by-message before classifying attachments.
@@ -61,6 +61,10 @@ The Gmail search estimate of 201 matching threads is not a count of 201 unique P
 ## Transfer and conversion status
 
 No claim is made here that all files have been converted to PDF or copied into GitHub. This pass created a discovery index only. The Dropbox connector's extraction function returns text, not the original binary bytes; the Dropbox temporary download URLs and Gmail attachment file references require a separate byte-transfer and storage workflow. A reliable binary transfer, PDF conversion, SHA-256 deduplication, and private-storage path must be verified before those operations can be certified.
+
+## Expanded catalogues and attachment manifest
+
+Additional Dropbox title-search results are recorded in [the expanded Dropbox title-search catalogue](2026-12-14-expanded-dropbox-title-search-catalogue.md). Gmail PDF attachment occurrences, source dates, page counts, file sizes and SHA-256 checksums are recorded in [the Gmail PDF attachment manifest](2026-12-14-gmail-pdf-attachment-manifest.md). A five-file PDF bundle was assembled in the current ChatGPT working area; its bytes have not been uploaded to GitHub.
 
 ## Audit conclusion
 
