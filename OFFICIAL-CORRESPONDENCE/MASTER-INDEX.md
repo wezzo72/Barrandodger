@@ -62,3 +62,13 @@ Preserve source wording and chronological context. Do not publish passwords, cre
 
 
 **Latest recovery attempt (14 December 2026):** The planned 2021 September weekly recovery queries could not run because the Gmail connector returned HTTP 429 rate limiting on the first request and retry. Zero results or new thread IDs were collected. This does not change any coverage counts. Retry the same five disjoint weekly partitions when Gmail access is restored; continue pagination and deduplication as specified in the batch record.
+
+
+## 15 December 2026 — September 2021 daily/weekly recovery
+
+- [September 2021 daily/weekly recovery and selected redacted full threads](2026-12-15-2021-september-daily-weekly-recovery.md)
+- Coverage: 1 September–5 October 2021; seven daily partitions for 1–7 September and four date blocks for 8 September–5 October.
+- Returned records: 166; unique thread IDs: 151; candidate institutional/public-service threads: 89.
+- Nine selected full threads retrieved; three full redacted threads reproduced in the batch. Remaining candidate bodies and full 89-row metadata export outstanding.
+- All 11 queries returned one page and no continuation token. Earlier 1–7 September query returned 50 and was split into daily searches, which returned 53 records.
+- Not complete: 2021 recipient-domain audit, remaining full threads, attachments, other months/years and cross-thread response classification remain outstanding.
