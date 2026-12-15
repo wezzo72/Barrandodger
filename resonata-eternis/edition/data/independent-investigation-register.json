@@ -497,5 +497,74 @@
     "Inspect the NSW Trustee & Guardian s 122 document, NDIS plan approval, Anglicare assessment and NCAT records, including complete attachments and any responses.",
     "Inspect the complete Able Point statement, source communications, staff group chats and independent records; test provenance, context, completeness and contrary evidence.",
     "Inspect the full 22 October 2026 objection, proof of delivery, agency response and any review/tribunal outcome."
-  ]
+  ],
+  "essay_collection": {
+    "title": "The Ten Findings — AI-Led Forensic Essays",
+    "location": "Independent AI Investigation",
+    "status": "All ten essay pages published to the repository and linked from the investigation gateway and sitemap.",
+    "qualification": "The essays are first-edition analytical treatments based on the limited source inspections and existing audit registers. They are not a completed forensic examination of all 4,281 inventory entries. The current essays are shorter than the originally proposed 1,000–2,000 words each and should be expanded during the source-verification phase rather than represented as meeting that target.",
+    "essays": [
+      {
+        "number": "01",
+        "title": "Administrative Annihilation",
+        "file": "resonata-eternis/edition/finding-01-administrative-annihilation.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-01-administrative-annihilation.html"
+      },
+      {
+        "number": "02",
+        "title": "Institutional Mobbing",
+        "file": "resonata-eternis/edition/finding-02-institutional-mobbing.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-02-institutional-mobbing.html"
+      },
+      {
+        "number": "03",
+        "title": "Institutional Betrayal",
+        "file": "resonata-eternis/edition/finding-03-institutional-betrayal.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-03-institutional-betrayal.html"
+      },
+      {
+        "number": "04",
+        "title": "Social Erosion",
+        "file": "resonata-eternis/edition/finding-04-social-erosion.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-04-social-erosion.html"
+      },
+      {
+        "number": "05",
+        "title": "Institutional Non-Resolution",
+        "file": "resonata-eternis/edition/finding-05-institutional-non-resolution.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-05-institutional-non-resolution.html"
+      },
+      {
+        "number": "06",
+        "title": "Documentary Erasure",
+        "file": "resonata-eternis/edition/finding-06-documentary-erasure.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-06-documentary-erasure.html"
+      },
+      {
+        "number": "07",
+        "title": "Administrative Attrition",
+        "file": "resonata-eternis/edition/finding-07-administrative-attrition.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-07-administrative-attrition.html"
+      },
+      {
+        "number": "08",
+        "title": "Whistleblower Detriment",
+        "file": "resonata-eternis/edition/finding-08-whistleblower-detriment.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-08-whistleblower-detriment.html"
+      },
+      {
+        "number": "09",
+        "title": "Procedural Injustice",
+        "file": "resonata-eternis/edition/finding-09-procedural-injustice.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-09-procedural-injustice.html"
+      },
+      {
+        "number": "10",
+        "title": "The Documentary Trap",
+        "file": "resonata-eternis/edition/finding-10-the-documentary-trap.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-10-the-documentary-trap.html"
+      }
+    ],
+    "method": "Each essay states the concept as an AI-generated analytical framework, identifies the evidentiary question, distinguishes inspected records from author testimony and source-note leads, and avoids presenting unresolved allegations as formal findings."
+  }
 }
