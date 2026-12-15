@@ -10,6 +10,10 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 - [Institutional Response, Non-Response and Unresolved Complaints — Preliminary Forensic Correspondence Analysis](INSTITUTIONAL-RESPONSE-NONRESPONSE-FORENSIC-ANALYSIS.md): examines three preserved full-thread transcripts, identifies what the records establish and do not establish, classifies response status, and sets out an agency-by-agency audit method. This is a preliminary sample analysis, not a finding of universal institutional silence or deliberate targeting.
 
+## Latest recovery — 16 December 2026
+
+- [2025 quarterly sent-correspondence recovery — institutional/public-service candidate inventory](2026-12-16-2025-quarterly-sent-correspondence-recovery.md): four disjoint quarterly `in:sent` searches, pagination followed wherever Gmail supplied a continuation token; 108 distinct screened candidate thread IDs across the 2025 result set; 8 selected full threads preserved with routine private identifier screening. This is not exhaustive: broad recipient screening, Gmail filtering, attachments, full-body retrieval for the remaining candidates and cross-thread response classification remain outstanding.
+
 ## Historical batch — 2020
 
 - [2020 quarterly sent-correspondence batch](2026-12-12-2020-quarterly-sent-correspondence-batch.md): four disjoint quarterly `in:sent` searches returned 76 thread records and 76 unique IDs. Five selected institutional threads were retrieved in full plain text and included with personal contact/location details redacted. Remaining 71 threads require full-body retrieval and status classification. Exact dates for the unexpanded inventory entries remain pending; no claim of complete 2020 coverage is made.
