@@ -6,6 +6,8 @@ This index tracks the Gmail correspondence preservation work under `OFFICIAL-COR
 
 ## Forensic analysis
 
+- [Institutional Notice, Response and Unresolved Complaints — Evidence-Based Forensic Correspondence Report](INSTITUTIONAL-NOTICE-RESPONSE-UNRESOLVED-COMPLAINTS-REPORT-2026-12-15.md): consolidated report linking the September 2021 recovery, selected full Gmail threads, the 2020–2021 inventories, the 11–13 December 2026 delivery audit and the earlier three-thread forensic sample. It distinguishes notice attempts, delivery, acknowledgement, substantive response and resolution; it states the limits and outstanding work and makes no claim of exhaustive mailbox coverage.
+
 - [Institutional Response, Non-Response and Unresolved Complaints — Preliminary Forensic Correspondence Analysis](INSTITUTIONAL-RESPONSE-NONRESPONSE-FORENSIC-ANALYSIS.md): examines three preserved full-thread transcripts, identifies what the records establish and do not establish, classifies response status, and sets out an agency-by-agency audit method. This is a preliminary sample analysis, not a finding of universal institutional silence or deliberate targeting.
 
 ## Historical batch — 2020
