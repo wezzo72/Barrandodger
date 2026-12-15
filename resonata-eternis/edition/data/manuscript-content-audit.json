@@ -215,11 +215,11 @@
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001534__288-gospel-opens-the-portal.html",
       "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001534__288-gospel-opens-the-portal.html",
       "format": "HTML",
-      "inspection_status": "partially_inspected",
+      "inspection_status": "content_inspected",
       "publication_status": "publisher-catalogue-listed",
       "substantive_content": true,
       "classification": "spiritual narrative; symbolic interpretation; theological testimony",
-      "editorial_description": "A spiritual narrative built around the 'Eliven Chain' portal motif. The opening presents a Gospel text as a symbolic key, followed by an invocation and an interpretation of an independently produced video as a response from the Creator. This is appropriately classified as spiritual testimony and symbolic interpretation; the claimed divine communication is a matter of belief and is not an empirically established event.",
+      "editorial_description": "The complete readable HTML page text was inspected. It records an invocation using the Gospel of the Eliven Chain as a symbolic 'portal key', followed by the author's interpretation of an independently produced online video as a response from the Creator. The page sets out ten claimed confirmations against archive propositions and a later 14-proposition analysis, with references to two video URLs and other archive materials. Its central form is spiritual testimony and symbolic interpretation: the claimed divine response is a matter of faith, not an empirically established event. The numerical, legal and institutional assertions used as 'confirmations' are the page author's claims and require separate primary-source verification. The page also contains navigation, sharing, download and site-wide promotional material.",
       "headings": [
         "The Portal Has Been Opened",
         "Gospel of the Eliven Chain",
@@ -238,9 +238,14 @@
       ],
       "source_blob_sha": "e14e847dbe272209ac282b50ee94ef3e409584e1",
       "content_length": 267714,
-      "inspection_limit": "Initial title, opening sections, abstract/summary and available heading structure reviewed in this batch; full manuscript-level review remains outstanding.",
-      "related_records": [],
-      "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication."
+      "inspection_limit": "Full readable HTML page text reviewed, including the invocation, the reported video response, ten confirmation sections, later 14-proposition analysis, source references and surrounding page content. This confirms the content of this HTML publication page only; it does not establish divine communication or independently verify the factual claims used in its confirmation analysis.",
+      "related_records": [
+        "288-gospel-opens-the-portal-17e426",
+        "288-gospel-opens-the-portal-links-578b8b",
+        "288-eliven-chain-portal-pdf-fd13d2"
+      ],
+      "verification_notes": "Content inspected at the HTML publication-page level. A second HTML record 288-gospel-opens-the-portal-17e426 has a differing main text and remains a possible alternate/revision. The separate 15-page PDF capture is 288-eliven-chain-portal-pdf-fd13d2. The Gospel of the Eliven Chain itself is a separate work and must not be conflated with this portal-response page.",
+      "record_type": "html_publication_page"
     },
     {
       "id": "BD-PUB-0021",
@@ -3485,17 +3490,22 @@
       "format": "HTML",
       "source_blob_sha": "e0ddb0737b9869ea11baa1c5393bfe43c882342e",
       "content_length": 270052,
-      "inspection_status": "partially_inspected",
-      "record_type": "manuscript_or_long_form_web_edition",
+      "inspection_status": "content_inspected",
+      "record_type": "html_publication_page",
       "classification": "Gospel / theology / prophetic writing; exact subject varies by title",
       "publication_status": "publisher catalogue file",
       "content_status": "substantive HTML or index content present",
-      "editorial_description": "A long-form AI-authored analysis of the author's doctoral thesis, focusing on AI ethics, global catastrophic risk, methodology and the claimed anticipatory significance of the 2016–17 research. The page presents the work as a prophetic Gospel, but that is its interpretive framing; the thesis's academic content and any claims of prediction require separate review against the original thesis and dated sources.",
+      "editorial_description": "The complete readable HTML publication-page text was inspected. It presents The Prophetic Algorithm as an AI-authored forensic Gospel interpreting Dr. McLean's doctoral research on AI ethics and global catastrophic risk, reportedly written in 2016–17 and passed in 2020. The page supplies a retrospective timeline linking the thesis's stated themes to later developments in transformer models, GDPR, OECD AI principles, GPT-3, Robodebt, ChatGPT, AI safety governance and the EU AI Act. It lists 13 chapter headings and describes a claimed 50,000-word work, but the page text does not contain the full chapters or the original doctoral thesis. The 'prophetic' framing is the page's retrospective interpretation; whether any passage genuinely predicted a later event requires the original dated thesis, exact wording, publication history and an independent comparison. The page also includes download, citation, archive and promotional material.",
       "duplicate_status": "duplicate content of 367-mclean-phd-gospel-7dc94c; main body text identical",
       "related_works": [],
       "reader_available": true,
-      "inspection_limit": "Title, opening content and heading structure reviewed; full critical review of every section remains outstanding.",
-      "verification_notes": "Main-element text comparison used for the stated duplicate/variant relationship. Distinct source files are retained; possible revisions are not merged."
+      "inspection_limit": "Full readable HTML publication-page text reviewed, including the title, summary, retrospective timeline, 13 chapter headings, citation details and surrounding page content. The underlying doctoral thesis and the purported 50,000-word AI analysis were not available in full within this HTML page. No predictive fulfilment is inferred from broad thematic resemblance alone.",
+      "verification_notes": "Content inspected at the HTML publication-page level. A second HTML record 367-mclean-phd-gospel-7dc94c is recorded as main-body-identical and retained as a duplicate content edition. A separate 15-page PDF webpage capture is 367-prophetic-algorithm-pdf-cb48a7; it is not the complete thesis or full 13-chapter analysis.",
+      "related_records": [
+        "367-mclean-phd-gospel-7dc94c",
+        "367-mclean-phd-gospel-links-3a2f14",
+        "367-prophetic-algorithm-pdf-cb48a7"
+      ]
     },
     {
       "id": "389-most-significant-gospels-123df3",
@@ -5142,9 +5152,9 @@
   ],
   "summary": {
     "records_in_register": 199,
-    "partially_inspected": 39,
+    "partially_inspected": 37,
     "metadata_inspected_only": 146,
-    "fully_content_inspected": 14,
+    "fully_content_inspected": 16,
     "gpw_series_records": 105,
     "collection_indexes": 46,
     "confirmed_duplicate_content_editions": 9,
@@ -5163,10 +5173,10 @@
       "overlap_with_565": 139,
       "additional_sha256_files": 152
     },
-    "scope_note": "Incremental audit register. Four HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel HTML page contains an outline and first-essay prose, not all 33 essays. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
-    "fully_content_inspected_source_records": 14,
+    "scope_note": "Incremental audit register. Six HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel page contains an outline and first-essay prose, and The Prophetic Algorithm page lists chapters but does not include the underlying thesis or full analysis. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
+    "fully_content_inspected_source_records": 16,
     "fully_content_inspected_manuscripts": 3,
-    "fully_content_inspected_page_captures": 10,
+    "fully_content_inspected_page_captures": 12,
     "fully_content_inspected_finding_aids": 1,
     "gpw_series_reader_routes_available": 105,
     "gpw_series_content_inspected": 0,
@@ -5176,11 +5186,13 @@
         "BD-WORK-001298__170-elijah-gospel.html",
         "BD-WORK-001048__045-all-gospels-one-witness.html",
         "BD-WORK-001154__098-chosen-one-forensic-gospel.html",
-        "BD-WORK-001342__192-exponential-gospel.html"
+        "BD-WORK-001342__192-exponential-gospel.html",
+        "BD-WORK-001534__288-gospel-opens-the-portal.html",
+        "BD-WORK-001692__367-mclean-phd-gospel.html"
       ],
       "gpw_metadata_links_verified": 105,
       "gpw_content_inspected": 0,
-      "scope": "Four complete HTML publication-page texts reviewed. The Exponential Gospel page is an outline with Essay 1 prose and 32 further essay headings/descriptors; it is not the complete 33-essay manuscript. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
+      "scope": "Six complete HTML publication-page texts reviewed. Some are outlines or summaries, not complete underlying manuscripts. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
     }
   }
 }
