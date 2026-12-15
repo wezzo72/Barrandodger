@@ -8,7 +8,7 @@
     "path_records": 1943,
     "unique_git_blob_hashes": 955,
     "paths_participating_in_duplicate_groups": 1488,
-    "extra_duplicate_paths": 2626,
+    "extra_duplicate_paths": 988,
     "small_file_candidates": 334,
     "likely_lfs_pdf_pointers": 158,
     "formats": {
@@ -97,7 +97,7 @@
         "total_files": 4
       }
     },
-    "scope_note": "Path-level discovery across repositories. Git blob SHA-1 identifies byte-identical file copies; this does not deduplicate different formats or prove unique work titles. Small files and LFS pointer files are flagged for inspection, not automatically counted as stubs."
+    "scope_note": "Path-level discovery across 19 repositories. Git blob SHA-1 identifies byte-identical file copies; this does not deduplicate different formats or prove unique work titles. There are 988 paths beyond one representative per unique Git blob hash. 158 131-byte PDFs are flagged as likely Git LFS pointers based on inspection of one representative pointer; each requires individual verification. Small files are flagged for inspection, not automatically counted as stubs."
   },
   "items": [
     {
