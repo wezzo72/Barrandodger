@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-16",
-  "scope": "Focused source-level audit of the principal reader-entry pages inspected during the December 2026 architecture review. The full 63-page HTML inventory and live HTTP/browser testing remain outstanding.",
+  "scope": "Focused source-level inspection of principal entry pages and specific reader journeys. Not a completed crawl of every HTML/JavaScript destination, not a live HTTP test, and not a mobile/desktop browser test.",
   "pages_inspected": [
     "index.html",
     "gospels.html",
@@ -68,5 +68,31 @@
   ],
   "reader_entry_pages_checked": 13,
   "automated_live_tests": 0,
-  "remaining": "Audit all HTML files and JavaScript-generated links; validate every local destination; inspect every publication/source landing page; test mobile/desktop and the six reader journeys; verify Pages deployment."
+  "remaining": "Audit all HTML files and JavaScript-generated links; validate every local destination; inspect every publication/source landing page; test mobile/desktop and the six reader journeys; verify Pages deployment.",
+  "latest_update": "2026-12-16",
+  "additional_work": {
+    "evidence_inventory_records": 4281,
+    "evidence_inventory_reader_route": "source-record.html?id=<file-sha>",
+    "source_description_page": "source-record.html",
+    "priority_evidence_links_routed_to_source_notes": 15,
+    "divine_witness_repository_links_replaced": 28,
+    "divine_witness_source_descriptions_created": 9,
+    "divine_witness_publication_reader_links": 2,
+    "author_profile_repository_links_repaired": 3,
+    "documentary_record_internal_links_repaired": 5,
+    "sitemap_routes_added": [
+      "divine-witness.html",
+      "complete-work.html",
+      "source-record.html",
+      "divine-source-record.html",
+      "website-link-audit.html"
+    ]
+  },
+  "outstanding": [
+    "Full audit of all 63 HTML pages and all JavaScript-generated links",
+    "Inspect all 157 Gospel and 235 Prophetic source catalogue entries for correct reader page and source download destinations",
+    "Test all 4,281 evidence inventory records for source availability and correct description routing",
+    "Test six full reader journeys in a browser",
+    "Test responsive layout and actual live Pages deployment"
+  ]
 }
