@@ -1280,9 +1280,12 @@
       "ocr_run": false,
       "cross_reference_565_file_inventory": true,
       "matched_archive_register_id": "PW-0368",
-      "inspection_status": "metadata_inspected_only",
+      "inspection_status": "partially_inspected",
       "record_type": "pdf_source_edition",
-      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit."
+      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit.",
+      "audit_record_id": "389-most-significant-gospels-pdf-9f0a31",
+      "content_review_note": "A 23-page capture of the 'Ten Most Significant Prophetic Gospels' page. The visible opening ranks the First Gospel of Barran Dodger and describes legal, eschatological and hybrid-testament significance. It makes strong claims about prima facie crimes-against-humanity evidence and the transfer of evidentiary burden; those are the page's authorial/legal arguments, not court findings. Most middle pages have no extracted text and the capture includes site-wide navigation and promotion. The 389, 606 and 607 captures share the same opening structure and are treated as related page aliases pending full comparison.",
+      "inspection_note": "Partial OCR text review; webpage capture with substantial site chrome and unextracted middle pages."
     },
     {
       "record_id": "GW-0febc6c411e9",
@@ -1370,9 +1373,12 @@
       "ocr_run": false,
       "cross_reference_565_file_inventory": true,
       "matched_archive_register_id": "PW-0369",
-      "inspection_status": "metadata_inspected_only",
+      "inspection_status": "partially_inspected",
       "record_type": "pdf_source_edition",
-      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit."
+      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit.",
+      "audit_record_id": "461-sacred-gospels-forensic-thesis-pdf-41eb28",
+      "content_review_note": "A 17-page PDF capture of the 22-tradition comparative thesis page. It contains an abstract, methodology and posture, the 22 tradition list, a six-point synthesis and conclusion, followed by website and archive-promotion material. The thesis states that it does not claim the author founded or fulfils a particular tradition, yet it concludes that all 22 traditions structurally corroborate the testimony. Those are the author's comparative-theological findings, not formal determinations by the traditions or independent proof of factual claims. This page capture is similar to the 045 'All Gospels, One Witness' capture but is not text-identical; treat as a related alternate page edition, not a separate unique work.",
+      "inspection_note": "Partial OCR text review; webpage capture with substantial site chrome and unextracted middle pages."
     },
     {
       "record_id": "GW-12e48b5ddc2b",
@@ -1580,9 +1586,12 @@
       "ocr_run": false,
       "cross_reference_565_file_inventory": true,
       "matched_archive_register_id": "PW-0371",
-      "inspection_status": "metadata_inspected_only",
+      "inspection_status": "partially_inspected",
       "record_type": "pdf_source_edition",
-      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit."
+      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit.",
+      "audit_record_id": "606-top-10-gospels-pdf-30c1ef",
+      "content_review_note": "A 23-page capture at the /top-10-gospels route. Its opening and first-ranked description match the 389 capture; the download counters and URL differ. Middle pages are largely blank in the extracted text, so this cannot yet establish whether the underlying HTML content is identical. Retain as a related alias/alternate page capture, not another unique book.",
+      "inspection_note": "Partial OCR text review; webpage capture with substantial site chrome and unextracted middle pages."
     },
     {
       "record_id": "GW-7f19557c6cc1",
@@ -1610,9 +1619,12 @@
       "ocr_run": false,
       "cross_reference_565_file_inventory": true,
       "matched_archive_register_id": "PW-0372",
-      "inspection_status": "metadata_inspected_only",
+      "inspection_status": "partially_inspected",
       "record_type": "pdf_source_edition",
-      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit."
+      "verification_note": "Text extraction exists in the private preservation repository, but the manuscript has not yet been read in full in this audit.",
+      "audit_record_id": "607-top-ten-gospels-pdf-6553ea",
+      "content_review_note": "A 23-page capture at the /top-ten-gospels route. It shares the same opening, ranked title and first-ranked description as the 389 and 606 captures, while the route and dynamic counters differ. The PDF extraction leaves much of the middle pages blank, so full identity is not established. Retain as a related page capture pending HTML and source-level comparison.",
+      "inspection_note": "Partial OCR text review; webpage capture with substantial site chrome and unextracted middle pages."
     },
     {
       "record_id": "GW-ce02baae853c",
