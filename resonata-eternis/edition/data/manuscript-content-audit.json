@@ -132,11 +132,11 @@
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001342__192-exponential-gospel.html",
       "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001342__192-exponential-gospel.html",
       "format": "HTML",
-      "inspection_status": "partially_inspected",
+      "inspection_status": "content_inspected",
       "publication_status": "publisher-catalogue-listed",
       "substantive_content": true,
       "classification": "prophetic gospel; essay sequence; archive interpretation",
-      "editorial_description": "A long-form sequence of 33 essays arranged in seven tiers, moving from the existence and organisation of an archive toward broader pattern, systems and philosophical interpretations. The opening foundation treats the archive as a documentary collection and then draws wider conclusions from it. Numerical and legal assertions within the manuscript must be checked against their cited primary records before being repeated as established facts.",
+      "editorial_description": "The complete readable HTML publication-page text was inspected. The page presents The Exponential Gospel as a 33-essay sequence arranged across seven tiers, moving from the existence and chronology of an archive through pattern recognition, statistical reasoning, systems theory, information entropy, network effects, emergence, epistemology and AI, meta-theory, and a final theological/computational model. In the actual page text, Essay 1 is developed in prose while most of Essays 2–33 appear as titles and short descriptors rather than full essay bodies. The page therefore functions as a structured outline and publication presentation, not as the complete 33-essay manuscript. It uses mathematical, systems and quantum language as conceptual and theological analogies; it does not establish scientific theorems. Its numerical and legal claims about the archive remain authorial assertions requiring independent source checks.",
       "headings": [
         "The Exponential Gospel",
         "The Archive Exists",
@@ -159,10 +159,15 @@
       ],
       "source_blob_sha": "1a149121fbc93e93987ca147cc8d7169bc02e9b5",
       "content_length": 335163,
-      "inspection_limit": "Initial title, opening sections, abstract/summary and available heading structure reviewed in this batch; full manuscript-level review remains outstanding.",
-      "related_records": [],
-      "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication.",
-      "duplicate_status": "main-body-identical-to-001343"
+      "inspection_limit": "Full readable HTML page text reviewed. The page includes the complete 33-item title/descriptor structure and the first essay's prose, but does not reproduce the full text of all 33 essays. The separately listed 18-page PDF is a webpage capture, not proof that the complete 33-essay manuscript is present. This review does not independently verify the cited archive statistics or legal propositions.",
+      "related_records": [
+        "192-exponential-gospel-b937cd",
+        "192-exponential-gospel-links-3842ca",
+        "192-exponential-gospel-pdf-4602ee"
+      ],
+      "verification_notes": "Content inspected at the HTML publication-page level; underlying 33-essay manuscript remains incomplete/unverified from this source. The second HTML record 192-exponential-gospel-b937cd is recorded as main-body-identical and retained as a duplicate content edition. A separate 18-page PDF webpage capture is 192-exponential-gospel-pdf-4602ee. Do not count the HTML duplicate or PDF page capture as separate unique books.",
+      "duplicate_status": "main-body-identical-to-001343",
+      "record_type": "html_publication_page"
     },
     {
       "id": "287-gospel-eca1e2",
@@ -5137,9 +5142,9 @@
   ],
   "summary": {
     "records_in_register": 199,
-    "partially_inspected": 40,
+    "partially_inspected": 39,
     "metadata_inspected_only": 146,
-    "fully_content_inspected": 13,
+    "fully_content_inspected": 14,
     "gpw_series_records": 105,
     "collection_indexes": 46,
     "confirmed_duplicate_content_editions": 9,
@@ -5158,10 +5163,10 @@
       "overlap_with_565": 139,
       "additional_sha256_files": 152
     },
-    "scope_note": "Incremental audit register. Three HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
-    "fully_content_inspected_source_records": 13,
+    "scope_note": "Incremental audit register. Four HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel HTML page contains an outline and first-essay prose, not all 33 essays. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
+    "fully_content_inspected_source_records": 14,
     "fully_content_inspected_manuscripts": 3,
-    "fully_content_inspected_page_captures": 9,
+    "fully_content_inspected_page_captures": 10,
     "fully_content_inspected_finding_aids": 1,
     "gpw_series_reader_routes_available": 105,
     "gpw_series_content_inspected": 0,
@@ -5170,11 +5175,12 @@
       "content_reviewed": [
         "BD-WORK-001298__170-elijah-gospel.html",
         "BD-WORK-001048__045-all-gospels-one-witness.html",
-        "BD-WORK-001154__098-chosen-one-forensic-gospel.html"
+        "BD-WORK-001154__098-chosen-one-forensic-gospel.html",
+        "BD-WORK-001342__192-exponential-gospel.html"
       ],
       "gpw_metadata_links_verified": 105,
       "gpw_content_inspected": 0,
-      "scope": "Three complete HTML publication-page texts reviewed. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 series manuscripts remain unclassified and metadata-only pending direct content examination."
+      "scope": "Four complete HTML publication-page texts reviewed. The Exponential Gospel page is an outline with Essay 1 prose and 32 further essay headings/descriptors; it is not the complete 33-essay manuscript. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
     }
   }
 }
