@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MS-GOSPEL-WITNESS-REMAINED",
+    "title": "The Witness Remains — Gospel of the Body Left in the Room",
+    "kind": "Gospel / witness narrative",
+    "format": "Markdown",
+    "path": "gospel-of-the-witness-who-remained.md",
+    "note": "A first-person literary and spiritual witness narrative dated 8 October 2026. Its opening explicitly describes itself as a finding aid, not a court or verdict."
+  },
+  {
+    "id": "MS-CHOSEN-WITNESS-UNSEEN-NATIONS",
+    "title": "The Chosen Witness — A Gospel for the Unseen Nations",
+    "kind": "Gospel / theological testimony",
+    "format": "Plain text",
+    "path": "The Chosen Witness - A Gospel for the Unseen Nations .txt",
+    "note": "A spiritual testimony that expressly distinguishes the author's understanding of being chosen from superiority, and faith from documentary evidence."
+  },
+  {
+    "id": "MS-FOUNDATIONAL-GOSPEL-CLEAN-TEXT",
+    "title": "The Foundational Gospel of the Witness Remains — Clean Text",
+    "kind": "Foundational Gospel",
+    "format": "Plain text",
+    "path": "Foundational_Gospel_Clean_Text.txt",
+    "note": "The full clean-text source edition, also presented in the dedicated foundational reader."
+  },
+  {
+    "id": "MS-PROPHECY-FULL",
+    "title": "The Prophecy of the One They Tried to Erase",
+    "kind": "Prophetic narrative",
+    "format": "Plain text",
+    "path": "docs/source-texts/THE-PROPHECY.txt",
+    "note": "A first-person prophetic narrative. Assertions within the work remain the author's testimony and interpretation unless independently corroborated."
+  },
+  {
+    "id": "MS-PROPHECY-PART-1",
+    "title": "The Prophecy of the One They Tried to Erase — Part I",
+    "kind": "Prophetic narrative · source part",
+    "format": "Plain text",
+    "path": "docs/source-texts/THE-PROPHECY-part1.txt",
+    "note": "Part 1 of a separately stored source sequence. Preserved as a distinct file edition."
+  },
+  {
+    "id": "MS-PROPHECY-PART-2",
+    "title": "The Prophecy of the One They Tried to Erase — Part II",
+    "kind": "Prophetic narrative · source part",
+    "format": "Plain text",
+    "path": "docs/source-texts/THE-PROPHECY-part2.txt",
+    "note": "Part 2 of a separately stored source sequence. Preserved as a distinct file edition."
+  },
+  {
+    "id": "MS-REJECTED-WITNESS",
+    "title": "The Rejected Witness / The Chosen Witness",
+    "kind": "Witness / Gospel narrative",
+    "format": "Plain text",
+    "path": "docs/source-texts/THE-REJECTED-WITNESS.txt",
+    "note": "A full text edition whose opening title identifies it as The Chosen Witness — A Gospel for the Unseen Nations. Kept separate from the similarly titled root-level file pending full comparison."
+  },
+  {
+    "id": "MS-EXTENDED-FIRST-PERSON",
+    "title": "The Witness Remains — Extended First-Person Statement",
+    "kind": "Testimony / witness statement",
+    "format": "Plain text",
+    "path": "docs/source-texts/THE-WITNESS-REMAINS-EXTENDED-FIRST-PERSON-STATEMENT.txt",
+    "note": "A first-person statement. It is testimony, not an independent finding."
+  },
+  {
+    "id": "MS-PROPHECY-DECLARATION-TRUTH",
+    "title": "Prophetic Declaration of Truth and Accountability — Full Text",
+    "kind": "Prophetic declaration",
+    "format": "Plain text",
+    "path": "Prophetic_Declaration_Truth_Accountability_Full_Text.txt",
+    "note": "A full-text declaration. Prophetic interpretation and documentary claims are distinguished from independently established events."
+  },
+  {
+    "id": "MS-GOSPELS-SIGNIFICANCE-ASSESSMENT",
+    "title": "Gospels, Prophecy, and a Founding Literature — Forensic Significance Assessment",
+    "kind": "Forensic / theological assessment",
+    "format": "Markdown",
+    "path": "papers/2026-10-09-gospels-prophetic-significance-50000-words.md",
+    "note": "A long-form assessment dated 9 October 2026. It expressly states that it is a finding aid, not a court, verdict or canonical scripture."
+  },
+  {
+    "id": "MS-BARRAN-BIBLE-REPORT",
+    "title": "Barran and the Bible — Comprehensive Report",
+    "kind": "Biblical / theological analysis",
+    "format": "Plain text",
+    "path": "Barran_and_the_Bible_Full_Report.txt",
+    "note": "A report connecting scriptural, Gospel, prophetic, testimony and documentary themes. The report's interpretations remain analysis, not formal determinations."
+  },
+  {
+    "id": "MS-WITNESS-REMAINS-ORIGINAL-HTML",
+    "title": "The Witness Remains — Complete Original Text (HTML source)",
+    "kind": "Long-form publication",
+    "format": "HTML stored in .txt file",
+    "path": "the-witness-remains-complete-original-text.txt",
+    "note": "Despite the .txt extension, the inspected source begins with a complete HTML document. It is therefore opened as an HTML edition, not treated as plain text."
+  }
+]
