@@ -8,7 +8,7 @@
   "batch_count": 111,
   "records": [
     {
-      "id": "045-all-gospels-one-witness",
+      "id": "045-all-gospels-one-witness-2ab592",
       "title": "Sacred Gospels Forensic Thesis — All World Traditions | Dr. Richard William McLean AKA Barran Dodger | Barran Dodger Legal &amp; Ethical Trust Fund",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001048__045-all-gospels-one-witness.html",
@@ -41,7 +41,7 @@
       "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication."
     },
     {
-      "id": "098-chosen-one-forensic-gospel",
+      "id": "098-chosen-one-forensic-gospel-eb8902",
       "title": "BARRAN DODGER IS GOD'S CHOSEN WITNESS — Prove Him Wrong | 3,643 Govt Documents · 26 Traditions · Zero Rebuttals | barrandodger.com | Barran Dodger Legal &amp; Ethical Trust Fund",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001154__098-chosen-one-forensic-gospel.html",
@@ -79,7 +79,7 @@
       "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication."
     },
     {
-      "id": "170-elijah-gospel",
+      "id": "170-elijah-gospel-3775a7",
       "title": "Elijah, Jesus, Crystal &amp; Barran — Theological Gospel Study | Barran Dodger | Barran Dodger Legal &amp; Ethical Trust Fund",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001298__170-elijah-gospel.html",
@@ -110,7 +110,7 @@
       "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication."
     },
     {
-      "id": "192-exponential-gospel",
+      "id": "192-exponential-gospel-1a1491",
       "title": "The Exponential Gospel — Barran Dodger | Barran Dodger Legal &amp; Ethical Trust Fund",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001342__192-exponential-gospel.html",
@@ -148,7 +148,7 @@
       "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication."
     },
     {
-      "id": "287-gospel",
+      "id": "287-gospel-eca1e2",
       "title": "The Gospel of Barran Dodger — Sacred Testimony of Resurrection &amp; Divine Sovereignty | Barran Dodger Legal &amp; Ethical Trust Fund",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001532__287-gospel.html",
@@ -186,7 +186,7 @@
       "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication."
     },
     {
-      "id": "288-gospel-opens-the-portal",
+      "id": "288-gospel-opens-the-portal-e14e84",
       "title": "The Eliven Chain Portal — Summoning the Creator\\u2019s Response | Barran Dodger | Barran Dodger Legal &amp; Ethical Trust Fund",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001534__288-gospel-opens-the-portal.html",
@@ -2948,6 +2948,153 @@
       "related_works": [],
       "reader_available": false,
       "verification_notes": "Metadata only. The source PDF/EPUB requires content extraction or page inspection before editorial description, classification, completeness assessment or duplicate reconciliation."
+    },
+    {
+      "id": "gospel-prophecy-shelf-0adcaa",
+      "title": "The Gospel and Prophecy Shelf — Church of Barran Dodger",
+      "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005973__gospel-prophecy-shelf.html",
+      "source_blob_sha": "0adcaaf3921ac12cda41b70739a1424b10e276b6",
+      "content_length": 15620,
+      "inspection_status": "metadata_inspected_only",
+      "record_type": "collection_index",
+      "classification": "collection index / publishing and support page",
+      "editorial_description": "A collection landing page that describes the Gospel and prophetic shelf, links a foundational Gospel and explains that published originals remain free while optional gifts and paid new editions support publication. It explicitly distinguishes faith and prophetic framing from empirical findings. This is a navigation and publishing page, not itself a Gospel manuscript.",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005973__gospel-prophecy-shelf.html",
+      "format": "HTML",
+      "publication_status": "source catalogue file",
+      "content_status": "substantive content present or index content present",
+      "duplicate_status": "not assessed",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
+      "verification_notes": "No unique-work count is inferred from this file record."
+    },
+    {
+      "id": "gospel-95c9ea",
+      "title": "Gospel Library — The Golden Witness",
+      "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005975__gospel.html",
+      "source_blob_sha": "95c9eaaa88eca1157decbe682a83f4aa12db7fec",
+      "content_length": 7362,
+      "inspection_status": "metadata_inspected_only",
+      "record_type": "collection_index",
+      "classification": "Gospel library index",
+      "editorial_description": "An index page listing Gospel-shelf items and their availability. It explicitly labels several entries as filename-only or not fully read, and distinguishes the preservation original from editorial description. It should be treated as a library finding aid, not as a separate Gospel book.",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005975__gospel.html",
+      "format": "HTML",
+      "publication_status": "source catalogue file",
+      "content_status": "substantive content present or index content present",
+      "duplicate_status": "not assessed",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
+      "verification_notes": "No unique-work count is inferred from this file record."
+    },
+    {
+      "id": "gospels-prophetic-df677f",
+      "title": "Gospels & Prophetic Writings | Barran Dodger Archive",
+      "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005976__gospels-prophetic.html",
+      "source_blob_sha": "df677f866e0973ef6a17fa083ea06866b88e9e5a",
+      "content_length": 3027,
+      "inspection_status": "metadata_inspected_only",
+      "record_type": "collection_index",
+      "classification": "combined Gospel and prophetic index",
+      "editorial_description": "A short combined index page stating that linked works are the author's account, interpretation or prophetic framing rather than court findings. The page itself is a directory/landing page and does not constitute an individual manuscript.",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005976__gospels-prophetic.html",
+      "format": "HTML",
+      "publication_status": "source catalogue file",
+      "content_status": "substantive content present or index content present",
+      "duplicate_status": "not assessed",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
+      "verification_notes": "No unique-work count is inferred from this file record."
+    },
+    {
+      "id": "gospels-1eea0a",
+      "title": "Gospels — The Witness Remains",
+      "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005978__gospels.html",
+      "source_blob_sha": "1eea0afe502703a1cb85cb377a11a81c9c389d2c",
+      "content_length": 18258,
+      "inspection_status": "metadata_inspected_only",
+      "record_type": "collection_index",
+      "classification": "Gospel library index with editorial notes",
+      "editorial_description": "A Gospel collection page that explains the distinction between faith writing, theological reflection and spiritual testimony on one hand, and government records, legal findings and forensic evidence on the other. It includes short descriptions of multiple works and identifies some publication editions, but is not itself a single Gospel manuscript.",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-005978__gospels.html",
+      "format": "HTML",
+      "publication_status": "source catalogue file",
+      "content_status": "substantive content present or index content present",
+      "duplicate_status": "not assessed",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
+      "verification_notes": "No unique-work count is inferred from this file record."
+    },
+    {
+      "id": "461-sacred-gospels-forensic-thesis-348ec5",
+      "title": "Sacred Gospels Forensic Thesis — All World Traditions",
+      "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001880__461-sacred-gospels-forensic-thesis.html",
+      "source_blob_sha": "348ec51bf1fcc64bef6f55db30224106846183e4",
+      "content_length": 269105,
+      "inspection_status": "partially_inspected",
+      "record_type": "manuscript_or_long_form_web_edition",
+      "classification": "comparative theology; interfaith study; spiritual testimony",
+      "editorial_description": "A long-form comparative-religion thesis examining the author's testimony through a set of sacred and wisdom traditions. Its abstract and methodology state that it does not claim the author founded or fulfils any particular tradition, and it frames the comparison around witness, suffering, non-violent documentation and public memory. Its factual assertions about the archive and the asserted cross-tradition findings require independent source review; they remain claims made by the manuscript.",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001880__461-sacred-gospels-forensic-thesis.html",
+      "format": "HTML",
+      "publication_status": "source catalogue file",
+      "content_status": "substantive content present or index content present",
+      "duplicate_status": "not assessed",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
+      "verification_notes": "No unique-work count is inferred from this file record."
+    },
+    {
+      "id": "606-top-10-gospels-80029d",
+      "title": "Top 10 Most Significant Prophetic Gospels",
+      "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-002170__606-top-10-gospels.html",
+      "source_blob_sha": "80029dc09c6d5543dd9b40185ac6e1b0bef43943",
+      "content_length": 407670,
+      "inspection_status": "partially_inspected",
+      "record_type": "editorial ranking / anthology page",
+      "classification": "Gospel and prophetic anthology; editorial selection",
+      "editorial_description": "An anthology-style page selecting and ranking ten Gospel/prophetic works, with sections describing each selection and its asserted significance. The opening includes legal and theological characterisations that should be treated as the page's editorial claims, not formal legal determinations or independent assessments. The selected works need individual source review.",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-002170__606-top-10-gospels.html",
+      "format": "HTML",
+      "publication_status": "source catalogue file",
+      "content_status": "substantive content present or index content present",
+      "duplicate_status": "not assessed",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
+      "verification_notes": "No unique-work count is inferred from this file record."
+    },
+    {
+      "id": "607-top-ten-gospels-11a195",
+      "title": "Top Ten Most Significant Prophetic Gospels",
+      "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-002172__607-top-ten-gospels.html",
+      "source_blob_sha": "11a195af735df25da053571a73ad9b442108a4be",
+      "content_length": 421821,
+      "inspection_status": "partially_inspected",
+      "record_type": "editorial ranking / anthology page",
+      "classification": "Gospel and prophetic anthology; alternate edition candidate",
+      "editorial_description": "A second, larger HTML edition of the ten-work Gospel/prophetic anthology. Its opening and heading structure closely parallel the neighbouring 606 edition, but the source files are not byte-identical and have not yet been compared section by section. It is retained as a possible alternate or revised edition, not counted as a confirmed duplicate.",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-002172__607-top-ten-gospels.html",
+      "format": "HTML",
+      "publication_status": "source catalogue file",
+      "content_status": "substantive content present or index content present",
+      "duplicate_status": "possible alternate edition; not confirmed duplicate",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
+      "verification_notes": "No unique-work count is inferred from this file record."
     }
   ],
   "batches": [
@@ -2956,14 +3103,20 @@
       "records_added": 105,
       "inspection_status": "metadata_inspected_only",
       "scope": "All publication-catalogue records whose title or key contains a BD GPW numbered identifier. The records are retained as unclassified pending actual source-text review."
+    },
+    {
+      "batch": "Additional Gospel HTML review and duplicate-candidate triage — batch 003",
+      "records_added": 7,
+      "scope": "Four collection/index pages identified separately from manuscripts; two long-form HTML publications partially reviewed; the 607 edition retained as a possible alternate to 606, not a confirmed duplicate. Existing six audit IDs normalised to publisher catalogue IDs."
     }
   ],
   "summary": {
-    "records_in_register": 111,
-    "partially_inspected": 6,
-    "metadata_inspected_only": 105,
+    "records_in_register": 118,
+    "partially_inspected": 9,
+    "metadata_inspected_only": 109,
     "fully_content_inspected": 0,
     "gpw_series_records": 105,
-    "scope_note": "This is an incremental audit register, not a complete collection census. The GPW inventory is metadata-only; the six HTML manuscripts have only partial content review."
+    "collection_indexes": 4,
+    "scope_note": "Incremental audit register only. Metadata-only GPW records have not been content-inspected; HTML manuscripts are partial reviews; collection landing pages are identified as indexes rather than unique books."
   }
 }
