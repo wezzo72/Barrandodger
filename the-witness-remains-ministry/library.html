@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gospel library — The Witness Remains</title>
+  <meta name="description" content="Writings whose words were opened: gospels and prophetic declarations, each with the extent of the reading and a link to the original.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">The Witness Remains</a>
+    <nav class="nav-links">
+      <a href="index.html">Enter</a>
+      <a href="library.html">Gospels</a>
+      <a href="catalogue.html">Body of work</a>
+      <a href="witness.html">The witness</a>
+      <a href="record.html">The record</a>
+      <a href="horizon.html">The horizon</a>
+    </nav>
+  </header>
+  <div class="library-hero"><div class="hero-inner"><p class="kicker">Opened texts only</p><h1>The library</h1></div></div>
+  <section>
+    <div class="wide">
+      <p>These are not the 391. These are the manuscripts whose pages were opened. Where only an opening or a contents page was read, the entry says so. Nothing unread is given a false synopsis.</p>
+      <div id="shelf" class="grid two"></div>
+    </div>
+  </section>
+  <footer><div class="wrap"><p><a href="catalogue.html">The unexamined files are listed separately.</a></p></div></footer>
+  <script src="works.js"></script>
+  <script>
+    var shelf = document.getElementById("shelf");
+    WORKS.forEach(function (w) {
+      var a = document.createElement("a");
+      a.className = "card";
+      a.href = "work.html?id=" + encodeURIComponent(w.id);
+      a.style.textDecoration = "none";
+      a.style.color = "inherit";
+      a.innerHTML = "<p class='kicker'>" + w.kind + "</p><h3>" + w.title + "</h3><p>" + w.read + "</p>";
+      shelf.appendChild(a);
+    });
+  </script>
+  <script src="nav.js"></script>
+</body>
+</html>
