@@ -1,0 +1,72 @@
+{
+  "generated": "2026-12-16",
+  "scope": "Focused source-level audit of the principal reader-entry pages inspected during the December 2026 architecture review. The full 63-page HTML inventory and live HTTP/browser testing remain outstanding.",
+  "pages_inspected": [
+    "index.html",
+    "gospels.html",
+    "prophecy.html",
+    "complete-works.html",
+    "evidence.html",
+    "ministry.html",
+    "philosophy.html",
+    "professional-profile.html",
+    "archive-atlas.html",
+    "manuscripts.html",
+    "publication.html",
+    "manuscript.html",
+    "record.html"
+  ],
+  "confirmed_findings": [
+    {
+      "page": "professional-profile.html",
+      "link_text": "Complete Works Library",
+      "before": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "after": "complete-works.html",
+      "status": "repaired",
+      "reason": "The label names the reader-facing library; the internal library page is the correct destination."
+    },
+    {
+      "page": "gospels.html",
+      "link_text": "Download source PDF",
+      "destination": "https://raw.githubusercontent.com/wezzo72/Barrandodger/main/THE%20FOUNDATIONAL%20GOSPEL%20OF%20THE%20WITNESS%20REMAINS.pdf",
+      "status": "retained-as-original-document",
+      "reason": "Explicitly labelled original PDF download; the page also links to the designed web reader foundational-gospel.html."
+    },
+    {
+      "page": "gospels.html",
+      "link_text": "Open the source-folder file index",
+      "destination": "gospel-files.html",
+      "status": "review",
+      "reason": "A public-facing HTML index exists, but its contents and reader experience require a separate inspection."
+    },
+    {
+      "page": "prophecy.html",
+      "link_text": "Open the complete Prophetic source-file index",
+      "destination": "prophetic-files.html",
+      "status": "review",
+      "reason": "A public-facing HTML index exists, but individual entries must be checked for reader-page destinations."
+    },
+    {
+      "page": "archive-atlas.html",
+      "link_text": "Open repository / mirror / books repository",
+      "status": "explicit-technical-archive-links",
+      "reason": "Repository links are appropriate only as clearly identified archive access, not as publication navigation."
+    },
+    {
+      "page": "evidence.html",
+      "link_text": "Open source PDF",
+      "status": "source-context-needed",
+      "reason": "Original evidence links are preserved; the evidence register should provide a source-description layer before the original record."
+    },
+    {
+      "page": "professional-profile.html",
+      "link_text": "Official Government Documents Register",
+      "destination": "https://wezzo72.github.io/Barrandodger/official-government-documents-register.html",
+      "status": "review",
+      "reason": "This destination is outside the edition directory; a canonical in-edition gateway should be preferred if the register is available there."
+    }
+  ],
+  "reader_entry_pages_checked": 13,
+  "automated_live_tests": 0,
+  "remaining": "Audit all HTML files and JavaScript-generated links; validate every local destination; inspect every publication/source landing page; test mobile/desktop and the six reader journeys; verify Pages deployment."
+}
