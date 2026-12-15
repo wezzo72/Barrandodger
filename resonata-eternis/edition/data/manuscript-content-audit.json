@@ -3277,10 +3277,10 @@
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001880__461-sacred-gospels-forensic-thesis.html",
       "source_blob_sha": "348ec51bf1fcc64bef6f55db30224106846183e4",
       "content_length": 269105,
-      "inspection_status": "partially_inspected",
-      "record_type": "manuscript_or_long_form_web_edition",
+      "inspection_status": "content_inspected",
+      "record_type": "html_publication_page",
       "classification": "comparative theology; interfaith study; spiritual testimony",
-      "editorial_description": "A long-form comparative-religion thesis examining the author's testimony through a set of sacred and wisdom traditions. Its abstract and methodology state that it does not claim the author founded or fulfils any particular tradition, and it frames the comparison around witness, suffering, non-violent documentation and public memory. Its factual assertions about the archive and the asserted cross-tradition findings require independent source review; they remain claims made by the manuscript.",
+      "editorial_description": "The complete readable HTML publication-page text was inspected. It presents a comparative interfaith thesis that examines the author's testimony through 22 religious, wisdom and philosophical traditions. The page sets out an abstract, a methodology and posture statement, a list of 22 traditions, six cross-traditional themes, a conclusion and an APA-style reference-list claim. It expressly disclaims founding or fulfilling any one tradition, while concluding that all 22 traditions structurally corroborate the testimony. That conclusion is the author's comparative theological interpretation, not a formal determination by those traditions or independent proof of the factual claims cited. The page also makes substantial claims about hospitalisations, financial losses, threats, archive counts and institutional notifications; those require separate primary-source verification. The page contains site-wide download, citation, promotional and archive material.",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001880__461-sacred-gospels-forensic-thesis.html",
       "format": "HTML",
@@ -3289,8 +3289,14 @@
       "duplicate_status": "not assessed",
       "related_works": [],
       "reader_available": true,
-      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
-      "verification_notes": "No unique-work count is inferred from this file record."
+      "inspection_limit": "Full readable HTML page text reviewed, including abstract, methodology, all 22 tradition headings, synthesis, conclusion, citation information and surrounding page content. The factual assertions cited by the thesis have not been independently verified in this manuscript audit; this page is not equivalent to a peer-reviewed adjudication or independent confirmation by the 22 traditions.",
+      "verification_notes": "Content inspected at the HTML publication-page level. The main comparative-theology section is identical to the corresponding section of 045-all-gospels-one-witness-2ab592 after extraction, although the complete HTML files differ in surrounding page material and metadata. Retain as a related/possible alternate publication-page edition pending full source diff; do not count it as a separate unique work without further reconciliation. The related 17-page PDF capture is 461-sacred-gospels-forensic-thesis-pdf-41eb28.",
+      "related_records": [
+        "045-all-gospels-one-witness-2ab592",
+        "461-sacred-gospels-forensic-thesis-53d6f3",
+        "461-sacred-gospels-forensic-thesis-links-e1a255",
+        "461-sacred-gospels-forensic-thesis-pdf-41eb28"
+      ]
     },
     {
       "id": "606-top-10-gospels-80029d",
@@ -5159,9 +5165,9 @@
   ],
   "summary": {
     "records_in_register": 199,
-    "partially_inspected": 36,
+    "partially_inspected": 35,
     "metadata_inspected_only": 146,
-    "fully_content_inspected": 17,
+    "fully_content_inspected": 18,
     "gpw_series_records": 105,
     "collection_indexes": 46,
     "confirmed_duplicate_content_editions": 9,
@@ -5180,10 +5186,10 @@
       "overlap_with_565": 139,
       "additional_sha256_files": 152
     },
-    "scope_note": "Incremental audit register. Seven HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel page contains an outline and first-essay prose, The Prophetic Algorithm page lists chapters but not the underlying thesis or full analysis, and the Ten Most Significant Prophetic Gospels page is an anthology index rather than the ten selected manuscripts. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
-    "fully_content_inspected_source_records": 17,
+    "scope_note": "Incremental audit register. Eight HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel page contains an outline and first-essay prose, The Prophetic Algorithm page lists chapters but not the underlying thesis or full analysis, and the Ten Most Significant Prophetic Gospels page is an anthology index rather than the ten selected manuscripts. The comparative-theology section of 461 is identical to the corresponding section of 045, and the relationship remains under edition reconciliation. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
+    "fully_content_inspected_source_records": 18,
     "fully_content_inspected_manuscripts": 3,
-    "fully_content_inspected_page_captures": 13,
+    "fully_content_inspected_page_captures": 14,
     "fully_content_inspected_finding_aids": 1,
     "gpw_series_reader_routes_available": 105,
     "gpw_series_content_inspected": 0,
@@ -5196,11 +5202,12 @@
         "BD-WORK-001342__192-exponential-gospel.html",
         "BD-WORK-001534__288-gospel-opens-the-portal.html",
         "BD-WORK-001692__367-mclean-phd-gospel.html",
-        "BD-WORK-001736__389-most-significant-gospels.html"
+        "BD-WORK-001736__389-most-significant-gospels.html",
+        "BD-WORK-001880__461-sacred-gospels-forensic-thesis.html"
       ],
       "gpw_metadata_links_verified": 105,
       "gpw_content_inspected": 0,
-      "scope": "Seven complete HTML publication-page texts reviewed. Some are outlines, summaries or anthology indexes rather than complete underlying manuscripts. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
+      "scope": "Eight complete HTML publication-page texts reviewed. Some are outlines, summaries or anthology indexes rather than complete underlying manuscripts. The comparative-theology section of 461 is identical to the corresponding section of 045; source records remain separate pending full edition reconciliation. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
     }
   }
 }
