@@ -343,6 +343,25 @@
         "That a court or tribunal has made findings on the asserted breaches."
       ],
       "evidence_class": "C for the author's submission; legal propositions require current statutory verification; no H determination established."
+    },
+    {
+      "id": "INS-005",
+      "title": "Independent Examination — named source notes",
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/examination-sources.html",
+      "status": "Fully inspected — source-note descriptions, not underlying originals",
+      "source_type": "Secondary finding aid",
+      "inspection_note": "Inspected the named source-note descriptions for Comcare, Werribee Mercy, Commonwealth Ombudsman, PM&C, Federal Court PID, NSW Police, NSW Trustee & Guardian, NDIS plan, Anglicare and accommodation request. The page itself repeatedly identifies limits and says several original PDFs were not re-read.",
+      "supports": [
+        "The site's existing source notes explicitly distinguish complaints from upheld findings, administrative PID assessments from court judgments, requests from approvals, and assessments from findings of fault.",
+        "The source gateway records that the Werribee Mercy automated notice is not the underlying medical report.",
+        "The source notes state that the PM&C decision must be read with its request, search scope, reasons and later review history."
+      ],
+      "does_not_establish": [
+        "The contents or correctness of underlying PDFs that were not re-read.",
+        "Any final merits outcome beyond what the individual primary documents establish."
+      ],
+      "evidence_class": "Finding-aid metadata/description; secondary to the original records."
     }
   ],
   "preliminary_findings": [
