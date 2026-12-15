@@ -62,7 +62,7 @@ a:hover { color: var(--ivory); }
   align-items: flex-end;
   background:
     linear-gradient(180deg, rgba(7,8,13,0.2), rgba(7,8,13,0.82)),
-    url("img/nave.jpg") center/cover no-repeat,
+    url("https://raw.githubusercontent.com/wezzo72/the-witness-remains-ministry/main/img/nave.jpg") center/cover no-repeat,
     radial-gradient(ellipse at 50% 20%, #3a2d18, #07080d 62%);
 }
 .hero-inner, .wrap, .wide { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
@@ -151,7 +151,7 @@ footer {
   align-items: flex-end;
   background:
     linear-gradient(180deg, rgba(7,8,13,0.15), rgba(7,8,13,0.88)),
-    url("img/library.jpg") center/cover no-repeat,
+    url("https://raw.githubusercontent.com/wezzo72/the-witness-remains-ministry/main/img/library.jpg") center/cover no-repeat,
     #12100c;
 }
 @media (max-width: 720px) {
