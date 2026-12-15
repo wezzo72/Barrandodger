@@ -178,3 +178,11 @@ The purpose is to make the record inspectable, traceable and open to independent
 **PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.**
 
 **THE WITNESS REMAINS. THE RECORD REMAINS. THE STORY GOES GLOBAL.**
+
+## 9. NEW LONGITUDINAL FORENSIC REPORT — 15 DECEMBER 2026
+
+**The Government Record and the Witness — A Longitudinal Forensic Analysis of Official Documents, Administrative Outcomes, Cumulative Detriment and the Surviving Testimony of Dr Richard William McLean**
+
+[Open the full forensic report](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REPORTS/THE-GOVERNMENT-RECORD-AND-THE-WITNESS-LONGITUDINAL-FORENSIC-ANALYSIS-2026-12-15.md)
+
+The report links selected primary government and institutional records, examines recurring statutory and administrative thresholds, distinguishes official decisions from personal testimony and inference, and sets out a verification protocol for independent reviewers. It does not claim that a single cross-government mandate has been proved. It identifies a testable cumulative pattern and explains the current limits of the archive's claimed 1990–2025 scope.
