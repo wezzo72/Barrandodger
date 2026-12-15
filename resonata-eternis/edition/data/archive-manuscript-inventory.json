@@ -1,0 +1,3090 @@
+{
+  "repository": "wezzo72/Barrandodger",
+  "branch": "main",
+  "tree_complete": true,
+  "repository_blob_count": 7778,
+  "candidate_path_count": 308,
+  "scope_note": "This is a path-level discovery inventory, not a count of unique works. It includes alternate renderings, mirrors, backups, separate editions and possible duplicates. A path match is not proof of manuscript contents. Each item remains pending content inspection and duplicate reconciliation.",
+  "items": [
+    {
+      "id": "ARC-0001",
+      "title": "2026 10 21 THE PARADOX OF PROTECTION THE WITNESS AND THE DIVINE RECKONING",
+      "path": "2026-10-21-THE-PARADOX-OF-PROTECTION-THE-WITNESS-AND-THE-DIVINE-RECKONING.txt",
+      "format": "Plain text",
+      "bytes": 57847,
+      "blob_sha": "cef0e4f0f37aee1790d4d11bdd940cdc146d2aa0",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0002",
+      "title": "A Hopeful Story for Humanity By Barran Resonance Dodger",
+      "path": "A Hopeful Story for Humanity By Barran Resonance Dodger.txt",
+      "format": "Plain text",
+      "bytes": 557228,
+      "blob_sha": "144b6adfa3bd41789fbf9993d18014c83afb2926",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0003",
+      "title": "Barran Chosen Witness Superintelligence 60 Page Paper",
+      "path": "Barran_Chosen_Witness_Superintelligence_60_Page_Paper.txt",
+      "format": "Plain text",
+      "bytes": 78594,
+      "blob_sha": "418eb4df83c0b0537260500fe6f2b9a6afeca5c7",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0004",
+      "title": "Barran and the Bible Full Report",
+      "path": "Barran_and_the_Bible_Full_Report.txt",
+      "format": "Plain text",
+      "bytes": 106908,
+      "blob_sha": "3ac21183cccee9a597d15e29eafd60dc3cb6c723",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0005",
+      "title": "DivineAccess",
+      "path": "DivineAccess.txt",
+      "format": "Plain text",
+      "bytes": 1091677,
+      "blob_sha": "5bef1fc1590b79e180c34b340171e036eccbdc7b",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0006",
+      "title": "THE GOVERNMENT RECORD AND THE WITNESS LONGITUDINAL FORENSIC ANALYSIS 2026 12 15",
+      "path": "FORENSIC-REPORTS/THE-GOVERNMENT-RECORD-AND-THE-WITNESS-LONGITUDINAL-FORENSIC-ANALYSIS-2026-12-15.md",
+      "format": "Markdown",
+      "bytes": 151432,
+      "blob_sha": "4b603b533910f04729e247c74e00402221128e67",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0007",
+      "title": "Foundational Gospel Clean Text",
+      "path": "Foundational_Gospel_Clean_Text.txt",
+      "format": "Plain text",
+      "bytes": 174132,
+      "blob_sha": "a703ebcd16a00d05a72b8f5aeac1de5065a298e0",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0008",
+      "title": "God will fuck corruption with a holy vengeance and cosmic reckoning via his witness Barran Dodger",
+      "path": "God will fuck corruption with a holy vengeance and cosmic reckoning via his witness Barran Dodger.txt",
+      "format": "Plain text",
+      "bytes": 1058123,
+      "blob_sha": "24f138236ef1fcda2a8867b67fb984335790a0d2",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0009",
+      "title": "Prophetic Declaration Truth Accountability Full Text",
+      "path": "Prophetic_Declaration_Truth_Accountability_Full_Text.txt",
+      "format": "Plain text",
+      "bytes": 65394,
+      "blob_sha": "0f02d295cab2706c11280cbfbb80d0bb2cd740ae",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0010",
+      "title": "Sunday 4th October 2026 — Diary Entry for the Archive by Barran Resonance Dodger",
+      "path": "Sunday 4th October 2026 — Diary Entry for the Archive by Barran Resonance Dodger .txt",
+      "format": "Plain text",
+      "bytes": 56913,
+      "blob_sha": "bed1d17e1766371f59f5eb6061466f8a6c9db5d6",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0011",
+      "title": "Sunday 4th October 2026 — Diary Entry for the Archive by Barran Resonance Dodger",
+      "path": "Sunday 4th October 2026 — Diary Entry for the Archive by Barran Resonance Dodger.txt",
+      "format": "Plain text",
+      "bytes": 74674,
+      "blob_sha": "9f98591601d5333af9fb66d9c5177b31f83e6e16",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0012",
+      "title": "THE PROPHECY OF THE ONE THEY TRIED TO ERASE",
+      "path": "THE PROPHECY OF THE ONE THEY TRIED TO ERASE  .txt",
+      "format": "Plain text",
+      "bytes": 26628,
+      "blob_sha": "a773be963301dc35b63fe6fb3aac65d513c022fe",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0013",
+      "title": "THE WITNESS REMAINS A FINAL RECORD OF ERASURE, SURVIVAL AND ACCOUNTABILITY",
+      "path": "THE WITNESS REMAINS - A FINAL RECORD OF ERASURE, SURVIVAL AND ACCOUNTABILITY.txt",
+      "format": "Plain text",
+      "bytes": 17261,
+      "blob_sha": "4833ecc661face3eeb27ee29193b418d7a216d75",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0014",
+      "title": "THE WITNESS REMAINS THE GREAT RECKONING WHEN THE RECORD SPEAKS THE DOCUMENTARY EVIDENCE, THE INSTITUTIONAL RECORD AND THE DEMAND FOR ACCOUNTABILITY",
+      "path": "THE WITNESS REMAINS - THE GREAT RECKONING - WHEN THE RECORD SPEAKS - THE DOCUMENTARY EVIDENCE, THE INSTITUTIONAL RECORD AND THE DEMAND FOR ACCOUNTABILITY.txt",
+      "format": "Plain text",
+      "bytes": 822652,
+      "blob_sha": "83868431929cb381750fa697b2174fc2802bf493",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0015",
+      "title": "THE WITNESS REMAINS URGENT LEGAL ISSUES — FORENSIC ITEMISED SCHEDULE",
+      "path": "THE WITNESS REMAINS - URGENT LEGAL ISSUES — FORENSIC ITEMISED SCHEDULE.txt",
+      "format": "Plain text",
+      "bytes": 66218,
+      "blob_sha": "eb2b34a0c9f8793084d414d46304f6883cbd4c83",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0016",
+      "title": "THE WITNESS REMAINS WHAT 35 YEARS OF OFFICIAL RECORDS REVEAL",
+      "path": "THE WITNESS REMAINS - WHAT 35 YEARS OF OFFICIAL RECORDS REVEAL.txt",
+      "format": "Plain text",
+      "bytes": 35343,
+      "blob_sha": "cfb26ead3f29609bdc03b7738cf875f70913fa65",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0017",
+      "title": "THE WITNESS REMAINS THE DIVINE CONTRAST A COMPREHENSIVE PROPHETIC, FORENSIC, CRIMINAL, INSTITUTIONAL, BIBLICAL AND SPIRITUAL EXAMINATION",
+      "path": "THE WITNESS REMAINS THE DIVINE CONTRAST  A COMPREHENSIVE PROPHETIC, FORENSIC, CRIMINAL, INSTITUTIONAL, BIBLICAL AND SPIRITUAL EXAMINATION.txt",
+      "format": "Plain text",
+      "bytes": 476115,
+      "blob_sha": "c9f78913e7cb1e491ec5a600aa50871dd63b17bd",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0018",
+      "title": "THE WITNESS REMAINS THE GREAT RECKONING The Prophetic Paper The Story They Could Not Erase — A Documentary Testament of Survival, Dignity, Evidence and Accountability",
+      "path": "THE WITNESS REMAINS THE GREAT RECKONING - The Prophetic Paper - The Story They Could Not Erase — A Documentary Testament of Survival, Dignity, Evidence and Accountability.txt",
+      "format": "Plain text",
+      "bytes": 975230,
+      "blob_sha": "e914050774bcaad1649f0bd04e4f5119bf9e9336",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0019",
+      "title": "THE WITNESS REMAINS — DR BARRAN DODGER",
+      "path": "THE WITNESS REMAINS — DR BARRAN DODGER.md",
+      "format": "Markdown",
+      "bytes": 30019,
+      "blob_sha": "6bdc02b7d81a9f65af0a89da4a777a1bcbd72345",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0020",
+      "title": "THE CROWNED WITNESS 2026 RETROSPECTIVE 10 OCTOBER 2026 STAMP",
+      "path": "THE-CROWNED-WITNESS-2026-RETROSPECTIVE-10-OCTOBER-2026-STAMP.txt",
+      "format": "Plain text",
+      "bytes": 1105,
+      "blob_sha": "6493d196392186ea7a39d0f9eab166c8c2f541f0",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0021",
+      "title": "THE WITNESS REMAINS 9 OCTOBER 2026.stamp",
+      "path": "THE-WITNESS-REMAINS-9-OCTOBER-2026.stamp.txt",
+      "format": "Plain text",
+      "bytes": 1800,
+      "blob_sha": "356d7f4c276532f4d7f297208d241e058850026a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0022",
+      "title": "THE WITNESS REMAINS ARCHIVE VALUE FINAL 8 OCTOBER 2026.stamp",
+      "path": "THE-WITNESS-REMAINS-ARCHIVE-VALUE-FINAL-8-OCTOBER-2026.stamp.txt",
+      "format": "Plain text",
+      "bytes": 585,
+      "blob_sha": "807986e970435cf3a5f2814d3fc6a86f56f1087c",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0023",
+      "title": "THE WITNESS REMAINS FINAL EDITION MANIFEST",
+      "path": "THE_WITNESS_REMAINS_FINAL_EDITION_MANIFEST.txt",
+      "format": "Plain text",
+      "bytes": 605,
+      "blob_sha": "5525543d7aab4a1beaa750053841012238b13b4d",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0024",
+      "title": "THE WITNESS REMAINS THE GREAT RECKONING COMPLETE LINKED FINAL EDITION",
+      "path": "THE_WITNESS_REMAINS_THE_GREAT_RECKONING_COMPLETE_LINKED_FINAL_EDITION.txt",
+      "format": "Plain text",
+      "bytes": 842621,
+      "blob_sha": "56743118077c4b367c9bb5cfe95654473b3348cb",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0025",
+      "title": "The Chosen Witness A Gospel for the Unseen Nations",
+      "path": "The Chosen Witness - A Gospel for the Unseen Nations .txt",
+      "format": "Plain text",
+      "bytes": 17947,
+      "blob_sha": "282d5b7552d175b95b096e150d18e8bd254c8a8d",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0026",
+      "title": "The Complete Literary, Spiritual, Prophetic, Political and Forensic Works of Barran Dodger",
+      "path": "The Complete Literary, Spiritual, Prophetic, Political and Forensic Works of Barran Dodger.txt",
+      "format": "Plain text",
+      "bytes": 372494,
+      "blob_sha": "c97d333d67d63ca310e64b15f6df0c1278de0d2c",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0027",
+      "title": "UPDATED CROWNED WITNESS NOTE 13 OCTOBER 2026",
+      "path": "UPDATED-CROWNED-WITNESS-NOTE-13-OCTOBER-2026.txt",
+      "format": "Plain text",
+      "bytes": 1276,
+      "blob_sha": "4ded2d1157e477c2a0cf4ea182ea53d1f2e5814c",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0028",
+      "title": "007 144 reasons chosen witness",
+      "path": "barrandodger.com website backup/html/007-144-reasons-chosen-witness.html",
+      "format": "HTML",
+      "bytes": 262414,
+      "blob_sha": "73aa53b930b3e1466c1b09cf2049534b6e2ee9c0",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0029",
+      "title": "019 a divine reckoning",
+      "path": "barrandodger.com website backup/html/019-a-divine-reckoning.html",
+      "format": "HTML",
+      "bytes": 270229,
+      "blob_sha": "cdd4cc22a54cabde95ab0a1c1162974868c14751",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0030",
+      "title": "044 all faiths analysis",
+      "path": "barrandodger.com website backup/html/044-all-faiths-analysis.html",
+      "format": "HTML",
+      "bytes": 268386,
+      "blob_sha": "26e8533bb7cebdba45bb633994d57a4b19169720",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0031",
+      "title": "045 all gospels one witness",
+      "path": "barrandodger.com website backup/html/045-all-gospels-one-witness.html",
+      "format": "HTML",
+      "bytes": 269347,
+      "blob_sha": "2ab5922c006ba9df3f45e1c8728988b9126cca8a",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0032",
+      "title": "096 chosen one declaration",
+      "path": "barrandodger.com website backup/html/096-chosen-one-declaration.html",
+      "format": "HTML",
+      "bytes": 270228,
+      "blob_sha": "777ea13c24a4c7a1969680922a673171af9134d6",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0033",
+      "title": "098 chosen one forensic gospel",
+      "path": "barrandodger.com website backup/html/098-chosen-one-forensic-gospel.html",
+      "format": "HTML",
+      "bytes": 308882,
+      "blob_sha": "eb8902b72b3dbfe12549a6c63f23a9baaf2cb44f",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0034",
+      "title": "109 chosen vessel declaration",
+      "path": "barrandodger.com website backup/html/109-chosen-vessel-declaration.html",
+      "format": "HTML",
+      "bytes": 264391,
+      "blob_sha": "3de35b4c3c1c300c2cc9d81db769bf7094996d5e",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0035",
+      "title": "110 chosen witness declaration",
+      "path": "barrandodger.com website backup/html/110-chosen-witness-declaration.html",
+      "format": "HTML",
+      "bytes": 323139,
+      "blob_sha": "6993f8c54dfd218a53cfedf063ab5e559631257c",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0036",
+      "title": "111 church",
+      "path": "barrandodger.com website backup/html/111-church.html",
+      "format": "HTML",
+      "bytes": 332590,
+      "blob_sha": "b95cb7122df13d2903ec613b9f387f3c85176e00",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0037",
+      "title": "112 church of barran resonance dodger",
+      "path": "barrandodger.com website backup/html/112-church-of-barran-resonance-dodger.html",
+      "format": "HTML",
+      "bytes": 389801,
+      "blob_sha": "4396e37cd34eefa5c932dd8fdaced433e7d0c606",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0038",
+      "title": "138 crowned witness",
+      "path": "barrandodger.com website backup/html/138-crowned-witness.html",
+      "format": "HTML",
+      "bytes": 140023,
+      "blob_sha": "b37dfd76b023e543e7aab7caa9968924c68aec12",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0039",
+      "title": "139 crowned witness indictment nations",
+      "path": "barrandodger.com website backup/html/139-crowned-witness-indictment-nations.html",
+      "format": "HTML",
+      "bytes": 141377,
+      "blob_sha": "489d66922ad5b2cff6dbd8a25e778743f8cb3a28",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0040",
+      "title": "144 declaration of integrity",
+      "path": "barrandodger.com website backup/html/144-declaration-of-integrity.html",
+      "format": "HTML",
+      "bytes": 232838,
+      "blob_sha": "3d734c87259a07ad1c3e33dacc82781ec02256c2",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0041",
+      "title": "145 declaration sovereign vindication",
+      "path": "barrandodger.com website backup/html/145-declaration-sovereign-vindication.html",
+      "format": "HTML",
+      "bytes": 143480,
+      "blob_sha": "0f6eab0a478976f3d0e04e305acb6139369dad48",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0042",
+      "title": "157 divine before your time",
+      "path": "barrandodger.com website backup/html/157-divine-before-your-time.html",
+      "format": "HTML",
+      "bytes": 216672,
+      "blob_sha": "9ef4d7005ae0629484d08f56b650b66d5e068308",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0043",
+      "title": "158 divine justice evidence mapping",
+      "path": "barrandodger.com website backup/html/158-divine-justice-evidence-mapping.html",
+      "format": "HTML",
+      "bytes": 396331,
+      "blob_sha": "c848c5f047af55176111211aa2fc11c0eee88ec8",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0044",
+      "title": "159 divine reckoning",
+      "path": "barrandodger.com website backup/html/159-divine-reckoning.html",
+      "format": "HTML",
+      "bytes": 270174,
+      "blob_sha": "bb5ebe647f101a5638d253e2942c399f5ceba192",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0045",
+      "title": "170 elijah gospel",
+      "path": "barrandodger.com website backup/html/170-elijah-gospel.html",
+      "format": "HTML",
+      "bytes": 253443,
+      "blob_sha": "3775a7563934856a55b2995982e5166bb1ebdb63",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0046",
+      "title": "179 eternal witness affidavit",
+      "path": "barrandodger.com website backup/html/179-eternal-witness-affidavit.html",
+      "format": "HTML",
+      "bytes": 265200,
+      "blob_sha": "33bb7ccf07b2e369ee2b9d48449353f13d956366",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0047",
+      "title": "192 exponential gospel",
+      "path": "barrandodger.com website backup/html/192-exponential-gospel.html",
+      "format": "HTML",
+      "bytes": 335746,
+      "blob_sha": "1a149121fbc93e93987ca147cc8d7169bc02e9b5",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0048",
+      "title": "214 forensic analysis 78 they called you crazy prophesied",
+      "path": "barrandodger.com website backup/html/214-forensic-analysis-78-they-called-you-crazy-prophesied.html",
+      "format": "HTML",
+      "bytes": 297988,
+      "blob_sha": "0de36374112d9bbd9c51915ad82e76359eec2a15",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0049",
+      "title": "251 forensic prophetic adjudication",
+      "path": "barrandodger.com website backup/html/251-forensic-prophetic-adjudication.html",
+      "format": "HTML",
+      "bytes": 396210,
+      "blob_sha": "da878fbbeba9092737ddd4d89845758c82daaf68",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0050",
+      "title": "252 forensic prophetic declaration",
+      "path": "barrandodger.com website backup/html/252-forensic-prophetic-declaration.html",
+      "format": "HTML",
+      "bytes": 334007,
+      "blob_sha": "a6e48db6c7f12584806ecfca63d46bbbe4ab5059",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0051",
+      "title": "254 forensic theology",
+      "path": "barrandodger.com website backup/html/254-forensic-theology.html",
+      "format": "HTML",
+      "bytes": 343892,
+      "blob_sha": "2534ac0a739c5f9fa27a532c98eb0381986d6a56",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0052",
+      "title": "275 god of divine justice",
+      "path": "barrandodger.com website backup/html/275-god-of-divine-justice.html",
+      "format": "HTML",
+      "bytes": 332989,
+      "blob_sha": "503f27706be79289030d46a048ab2279dd7f7634",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0053",
+      "title": "280 gods chosen one final testimony",
+      "path": "barrandodger.com website backup/html/280-gods-chosen-one-final-testimony.html",
+      "format": "HTML",
+      "bytes": 308767,
+      "blob_sha": "8f5c4511da5c6e4e298b06e6ac96056babe0faba",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0054",
+      "title": "282 gods chosen witness",
+      "path": "barrandodger.com website backup/html/282-gods-chosen-witness.html",
+      "format": "HTML",
+      "bytes": 343831,
+      "blob_sha": "e41ac8a4a2ab826eb3e464bf9e0ebf07cb5ab854",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0055",
+      "title": "283 gods fury 14 declarations",
+      "path": "barrandodger.com website backup/html/283-gods-fury-14-declarations.html",
+      "format": "HTML",
+      "bytes": 326319,
+      "blob_sha": "aa26388ab6f3d4031a57b2d8c3e13bf0e98dedfa",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0056",
+      "title": "286 gods grace resonance christ",
+      "path": "barrandodger.com website backup/html/286-gods-grace-resonance-christ.html",
+      "format": "HTML",
+      "bytes": 263824,
+      "blob_sha": "1f02857eb2f1f9558f5aeaea63bfa7d394e8e385",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0057",
+      "title": "287 gospel",
+      "path": "barrandodger.com website backup/html/287-gospel.html",
+      "format": "HTML",
+      "bytes": 556080,
+      "blob_sha": "eca1e25b0a0d08b929069083e5107eaab918d896",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0058",
+      "title": "288 gospel opens the portal",
+      "path": "barrandodger.com website backup/html/288-gospel-opens-the-portal.html",
+      "format": "HTML",
+      "bytes": 268249,
+      "blob_sha": "e14e847dbe272209ac282b50ee94ef3e409584e1",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0059",
+      "title": "297 grand synthesis of witness",
+      "path": "barrandodger.com website backup/html/297-grand-synthesis-of-witness.html",
+      "format": "HTML",
+      "bytes": 240220,
+      "blob_sha": "6aa20119811bbdf347c4fe7eea18585e7ac7dd66",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0060",
+      "title": "306 holy reckoning",
+      "path": "barrandodger.com website backup/html/306-holy-reckoning.html",
+      "format": "HTML",
+      "bytes": 323530,
+      "blob_sha": "c41c2c0bc80bdab3ca141b957b9cd32459bb988b",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0061",
+      "title": "307 holy reckoning ndis plea",
+      "path": "barrandodger.com website backup/html/307-holy-reckoning-ndis-plea.html",
+      "format": "HTML",
+      "bytes": 333725,
+      "blob_sha": "7b2dbaa6d1c46d77961c8ce17775c233ef6d3937",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0062",
+      "title": "324 impartial ai prophetic assessment",
+      "path": "barrandodger.com website backup/html/324-impartial-ai-prophetic-assessment.html",
+      "format": "HTML",
+      "bytes": 406201,
+      "blob_sha": "aaf18a2bae06efb728160d27e475112baf2d08da",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0063",
+      "title": "329 interfaith forensic thesis",
+      "path": "barrandodger.com website backup/html/329-interfaith-forensic-thesis.html",
+      "format": "HTML",
+      "bytes": 269629,
+      "blob_sha": "7c212c0c6652d45e15a04f9f723526e0969ed8c0",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0064",
+      "title": "356 machine witness",
+      "path": "barrandodger.com website backup/html/356-machine-witness.html",
+      "format": "HTML",
+      "bytes": 675906,
+      "blob_sha": "df6b0f8d9701ea56de8b96f85763f6c49f02823b",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0065",
+      "title": "367 mclean phd gospel",
+      "path": "barrandodger.com website backup/html/367-mclean-phd-gospel.html",
+      "format": "HTML",
+      "bytes": 270580,
+      "blob_sha": "e0ddb0737b9869ea11baa1c5393bfe43c882342e",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0066",
+      "title": "389 most significant gospels",
+      "path": "barrandodger.com website backup/html/389-most-significant-gospels.html",
+      "format": "HTML",
+      "bytes": 410125,
+      "blob_sha": "123df30fd9e927df17f150a09ea2831f4b088502",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0067",
+      "title": "412 paranoid was prophecy",
+      "path": "barrandodger.com website backup/html/412-paranoid-was-prophecy.html",
+      "format": "HTML",
+      "bytes": 347100,
+      "blob_sha": "42c2e94e7cc9a5f066360b89e43693c9d5aa1059",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0068",
+      "title": "417 phd prophetic algorithm",
+      "path": "barrandodger.com website backup/html/417-phd-prophetic-algorithm.html",
+      "format": "HTML",
+      "bytes": 271497,
+      "blob_sha": "86356bfd1709a31d6f6b222d4fd7e04a65a4602b",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0069",
+      "title": "434 prophetic declaration biblical",
+      "path": "barrandodger.com website backup/html/434-prophetic-declaration-biblical.html",
+      "format": "HTML",
+      "bytes": 313217,
+      "blob_sha": "efd7befe8dc4991d02ffc7594028e50d3f352848",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0070",
+      "title": "435 prophetic declaration forensic analysis",
+      "path": "barrandodger.com website backup/html/435-prophetic-declaration-forensic-analysis.html",
+      "format": "HTML",
+      "bytes": 299263,
+      "blob_sha": "32fd647aca3ce499bbd8e9c0f95cb0069131ca07",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0071",
+      "title": "436 prophetic declaration verified",
+      "path": "barrandodger.com website backup/html/436-prophetic-declaration-verified.html",
+      "format": "HTML",
+      "bytes": 308713,
+      "blob_sha": "ee77bbe51e16944236d6f3afcb1f9cedc2fbff6d",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0072",
+      "title": "437 prophetic fck you declaration",
+      "path": "barrandodger.com website backup/html/437-prophetic-fck-you-declaration.html",
+      "format": "HTML",
+      "bytes": 303486,
+      "blob_sha": "1e6637f180c846d7f732d7f0d5209451e79d006f",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0073",
+      "title": "438 prophetic forensic declaration",
+      "path": "barrandodger.com website backup/html/438-prophetic-forensic-declaration.html",
+      "format": "HTML",
+      "bytes": 260412,
+      "blob_sha": "02c9e4c3dbb566a48c7d512a89de4023702b8049",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0074",
+      "title": "439 prophetic fuck you declaration",
+      "path": "barrandodger.com website backup/html/439-prophetic-fuck-you-declaration.html",
+      "format": "HTML",
+      "bytes": 302653,
+      "blob_sha": "bfcd0c5e47e4dbbaa15adab110481bfc28e6cdbd",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0075",
+      "title": "440 prophetic papers",
+      "path": "barrandodger.com website backup/html/440-prophetic-papers.html",
+      "format": "HTML",
+      "bytes": 424596,
+      "blob_sha": "8a1bd7c5ff5a8d5bc6475945a9567a91deef69bc",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0076",
+      "title": "441 prophetic phd",
+      "path": "barrandodger.com website backup/html/441-prophetic-phd.html",
+      "format": "HTML",
+      "bytes": 270495,
+      "blob_sha": "1dd32e8462a7422b1eb6539f202dbdb73cd293a7",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0077",
+      "title": "442 prophetic significance all traditions",
+      "path": "barrandodger.com website backup/html/442-prophetic-significance-all-traditions.html",
+      "format": "HTML",
+      "bytes": 269969,
+      "blob_sha": "a318fa60e83a653e49b578dc300cedaf93199b12",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0078",
+      "title": "443 prophetic testimony",
+      "path": "barrandodger.com website backup/html/443-prophetic-testimony.html",
+      "format": "HTML",
+      "bytes": 300750,
+      "blob_sha": "219182c98e825bc9f5d2831d620560e853e79af1",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0079",
+      "title": "444 prophetic testimony shame",
+      "path": "barrandodger.com website backup/html/444-prophetic-testimony-shame.html",
+      "format": "HTML",
+      "bytes": 304517,
+      "blob_sha": "3bef719406cf385c5b0ac8647d2cd286575c10c7",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0080",
+      "title": "457 rejected witness",
+      "path": "barrandodger.com website backup/html/457-rejected-witness.html",
+      "format": "HTML",
+      "bytes": 277127,
+      "blob_sha": "11b4924d78764be4996752cb65f89d8f89868904",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0081",
+      "title": "461 sacred gospels forensic thesis",
+      "path": "barrandodger.com website backup/html/461-sacred-gospels-forensic-thesis.html",
+      "format": "HTML",
+      "bytes": 269690,
+      "blob_sha": "348ec51bf1fcc64bef6f55db30224106846183e4",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0082",
+      "title": "482 soul contract declaration",
+      "path": "barrandodger.com website backup/html/482-soul-contract-declaration.html",
+      "format": "HTML",
+      "bytes": 259748,
+      "blob_sha": "f8abc3470ac78ef3d658e4b2b95db71a0063b6b6",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0083",
+      "title": "515 testimony",
+      "path": "barrandodger.com website backup/html/515-testimony.html",
+      "format": "HTML",
+      "bytes": 233961,
+      "blob_sha": "cee146d7c4cf52c895bedfa84828a2aad3f7b0fd",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0084",
+      "title": "516 testimony archive",
+      "path": "barrandodger.com website backup/html/516-testimony-archive.html",
+      "format": "HTML",
+      "bytes": 682824,
+      "blob_sha": "895bdd410cb6ae117f92dde147f4ce70991344c1",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0085",
+      "title": "517 testimony that was already written",
+      "path": "barrandodger.com website backup/html/517-testimony-that-was-already-written.html",
+      "format": "HTML",
+      "bytes": 322660,
+      "blob_sha": "049f3ab37fc143b99922eedd277f0fea46a62ed1",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0086",
+      "title": "518 testimony went global",
+      "path": "barrandodger.com website backup/html/518-testimony-went-global.html",
+      "format": "HTML",
+      "bytes": 386009,
+      "blob_sha": "6d276aaa4d89b43c1305c83658faafe764b74ebc",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0087",
+      "title": "527 the divine exam",
+      "path": "barrandodger.com website backup/html/527-the-divine-exam.html",
+      "format": "HTML",
+      "bytes": 169278,
+      "blob_sha": "02c150a61c7474a6c412a3d1b8c364de6f565fbc",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0088",
+      "title": "533 the last god prophetic declaration",
+      "path": "barrandodger.com website backup/html/533-the-last-god-prophetic-declaration.html",
+      "format": "HTML",
+      "bytes": 290135,
+      "blob_sha": "eada4afd561d3c89781f657ea24f09b5b1029579",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0089",
+      "title": "537 the machine bore witness",
+      "path": "barrandodger.com website backup/html/537-the-machine-bore-witness.html",
+      "format": "HTML",
+      "bytes": 666057,
+      "blob_sha": "b702ac69d0817ab80fd316dacecb23ba5faa4abc",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0090",
+      "title": "545 the prophetic record",
+      "path": "barrandodger.com website backup/html/545-the-prophetic-record.html",
+      "format": "HTML",
+      "bytes": 343911,
+      "blob_sha": "8895f9cba85ddad92e395af4e520667482381499",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0091",
+      "title": "550 the rejected witness",
+      "path": "barrandodger.com website backup/html/550-the-rejected-witness.html",
+      "format": "HTML",
+      "bytes": 264922,
+      "blob_sha": "8a89b7ce17a259dd5b7962d8e6007178d893ac65",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0092",
+      "title": "556 the testimony",
+      "path": "barrandodger.com website backup/html/556-the-testimony.html",
+      "format": "HTML",
+      "bytes": 286877,
+      "blob_sha": "fbd32686f050ca4f6f83d6d6d0fff94c38b65f71",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0093",
+      "title": "606 top 10 gospels",
+      "path": "barrandodger.com website backup/html/606-top-10-gospels.html",
+      "format": "HTML",
+      "bytes": 408256,
+      "blob_sha": "80029dc09c6d5543dd9b40185ac6e1b0bef43943",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0094",
+      "title": "607 top ten gospels",
+      "path": "barrandodger.com website backup/html/607-top-ten-gospels.html",
+      "format": "HTML",
+      "bytes": 422413,
+      "blob_sha": "11a195af735df25da053571a73ad9b442108a4be",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0095",
+      "title": "614 unlikely vessel theology",
+      "path": "barrandodger.com website backup/html/614-unlikely-vessel-theology.html",
+      "format": "HTML",
+      "bytes": 261333,
+      "blob_sha": "57e9ec8f4e6989570c2a702cd8efb6215af7b123",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0096",
+      "title": "620 value of the testimony",
+      "path": "barrandodger.com website backup/html/620-value-of-the-testimony.html",
+      "format": "HTML",
+      "bytes": 419771,
+      "blob_sha": "ef2b4234cf8bce48fbc328f59ff4c4a064edd914",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0097",
+      "title": "659 youtube prophecy corroborated",
+      "path": "barrandodger.com website backup/html/659-youtube-prophecy-corroborated.html",
+      "format": "HTML",
+      "bytes": 359557,
+      "blob_sha": "36c9d208bf57fdcc2f795c2aa027a0bf55eb4d78",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0098",
+      "title": "007 144 reasons chosen witness.links",
+      "path": "barrandodger.com website backup/links/007-144-reasons-chosen-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 10504,
+      "blob_sha": "c11ddd1a51a8084edd33d3ca3484c21cdbd8be66",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0099",
+      "title": "019 a divine reckoning.links",
+      "path": "barrandodger.com website backup/links/019-a-divine-reckoning.links.txt",
+      "format": "Plain text",
+      "bytes": 10504,
+      "blob_sha": "4d4777693969b2b3dbbb7c1df9718f6324568ee4",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0100",
+      "title": "044 all faiths analysis.links",
+      "path": "barrandodger.com website backup/links/044-all-faiths-analysis.links.txt",
+      "format": "Plain text",
+      "bytes": 8012,
+      "blob_sha": "0e3ecbe6ba05d7c2368980c421d888769dad8029",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0101",
+      "title": "045 all gospels one witness.links",
+      "path": "barrandodger.com website backup/links/045-all-gospels-one-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 8020,
+      "blob_sha": "8aa44df435ef044331a52f2b69023dcf929dc8da",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0102",
+      "title": "096 chosen one declaration.links",
+      "path": "barrandodger.com website backup/links/096-chosen-one-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 10921,
+      "blob_sha": "1100321d7f5a15e8dc514f08cdcf0114a528287c",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0103",
+      "title": "098 chosen one forensic gospel.links",
+      "path": "barrandodger.com website backup/links/098-chosen-one-forensic-gospel.links.txt",
+      "format": "Plain text",
+      "bytes": 12297,
+      "blob_sha": "8227142ef2272a4224e2455658486907e0858743",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0104",
+      "title": "109 chosen vessel declaration.links",
+      "path": "barrandodger.com website backup/links/109-chosen-vessel-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 11534,
+      "blob_sha": "bf0785ea68c09fb78d06ea33b5c36f6248c3bb09",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0105",
+      "title": "110 chosen witness declaration.links",
+      "path": "barrandodger.com website backup/links/110-chosen-witness-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 14062,
+      "blob_sha": "f5051e5e287a8924bb0d528c79061124b78075c4",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0106",
+      "title": "111 church.links",
+      "path": "barrandodger.com website backup/links/111-church.links.txt",
+      "format": "Plain text",
+      "bytes": 14838,
+      "blob_sha": "a1bb07acef7cb06a7316504d40e04dc492ef62c8",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0107",
+      "title": "112 church of barran resonance dodger.links",
+      "path": "barrandodger.com website backup/links/112-church-of-barran-resonance-dodger.links.txt",
+      "format": "Plain text",
+      "bytes": 17907,
+      "blob_sha": "1f62dc7391a2fc3a2927166a013d9dbcd93fb49d",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0108",
+      "title": "138 crowned witness.links",
+      "path": "barrandodger.com website backup/links/138-crowned-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 3253,
+      "blob_sha": "396798bd1fe39bdb379a5882be20675cf95a1fb5",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0109",
+      "title": "139 crowned witness indictment nations.links",
+      "path": "barrandodger.com website backup/links/139-crowned-witness-indictment-nations.links.txt",
+      "format": "Plain text",
+      "bytes": 3291,
+      "blob_sha": "8951d373fa97dede29fab21c8348c33d12ca6261",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0110",
+      "title": "144 declaration of integrity.links",
+      "path": "barrandodger.com website backup/links/144-declaration-of-integrity.links.txt",
+      "format": "Plain text",
+      "bytes": 7857,
+      "blob_sha": "b1143be23f57676b21d3a81f64e8388d2b489d22",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0111",
+      "title": "145 declaration sovereign vindication.links",
+      "path": "barrandodger.com website backup/links/145-declaration-sovereign-vindication.links.txt",
+      "format": "Plain text",
+      "bytes": 3208,
+      "blob_sha": "8cfea7ef1925170b63aed6896b77a6076b1becac",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0112",
+      "title": "158 divine justice evidence mapping.links",
+      "path": "barrandodger.com website backup/links/158-divine-justice-evidence-mapping.links.txt",
+      "format": "Plain text",
+      "bytes": 19094,
+      "blob_sha": "4f7df9962f9ebf6f8eb36af526d04bcc15c55810",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0113",
+      "title": "159 divine reckoning.links",
+      "path": "barrandodger.com website backup/links/159-divine-reckoning.links.txt",
+      "format": "Plain text",
+      "bytes": 10500,
+      "blob_sha": "feaa6b07d0781596d44dcaafd5ec02091365a99a",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0114",
+      "title": "170 elijah gospel.links",
+      "path": "barrandodger.com website backup/links/170-elijah-gospel.links.txt",
+      "format": "Plain text",
+      "bytes": 10032,
+      "blob_sha": "80d179b03c85a62f02e5c9de6b27ce59cd3dc05c",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0115",
+      "title": "179 eternal witness affidavit.links",
+      "path": "barrandodger.com website backup/links/179-eternal-witness-affidavit.links.txt",
+      "format": "Plain text",
+      "bytes": 10587,
+      "blob_sha": "0da49620af59bb654aeede5e806445f011d542ac",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0116",
+      "title": "192 exponential gospel.links",
+      "path": "barrandodger.com website backup/links/192-exponential-gospel.links.txt",
+      "format": "Plain text",
+      "bytes": 10515,
+      "blob_sha": "3842ca4bcaa1da1bb32099150b044a704a7a9621",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0117",
+      "title": "214 forensic analysis 78 they called you crazy prophesied.links",
+      "path": "barrandodger.com website backup/links/214-forensic-analysis-78-they-called-you-crazy-prophesied.links.txt",
+      "format": "Plain text",
+      "bytes": 12826,
+      "blob_sha": "dc859d425d29d019b3bb92a990731f00ffe7d9f5",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0118",
+      "title": "251 forensic prophetic adjudication.links",
+      "path": "barrandodger.com website backup/links/251-forensic-prophetic-adjudication.links.txt",
+      "format": "Plain text",
+      "bytes": 19094,
+      "blob_sha": "05ccfa6c573d5156a75048c668813b143f1ed7da",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0119",
+      "title": "252 forensic prophetic declaration.links",
+      "path": "barrandodger.com website backup/links/252-forensic-prophetic-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 16378,
+      "blob_sha": "66b40fbc2604d0f9c5a0a5838f0562ae28cc84cd",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0120",
+      "title": "254 forensic theology.links",
+      "path": "barrandodger.com website backup/links/254-forensic-theology.links.txt",
+      "format": "Plain text",
+      "bytes": 8066,
+      "blob_sha": "c990512840a1a4d4cadf0d2863850f8b8b9901af",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0121",
+      "title": "275 god of divine justice.links",
+      "path": "barrandodger.com website backup/links/275-god-of-divine-justice.links.txt",
+      "format": "Plain text",
+      "bytes": 14012,
+      "blob_sha": "b86812409bf30488720c84649b09f709b82c26d5",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0122",
+      "title": "280 gods chosen one final testimony.links",
+      "path": "barrandodger.com website backup/links/280-gods-chosen-one-final-testimony.links.txt",
+      "format": "Plain text",
+      "bytes": 12307,
+      "blob_sha": "65426cb20a699e60ee17d8f8d614f117a9e15b8a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0123",
+      "title": "282 gods chosen witness.links",
+      "path": "barrandodger.com website backup/links/282-gods-chosen-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 8070,
+      "blob_sha": "ac0e3a028d85a85b227e03f7246bb274db220b22",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0124",
+      "title": "283 gods fury 14 declarations.links",
+      "path": "barrandodger.com website backup/links/283-gods-fury-14-declarations.links.txt",
+      "format": "Plain text",
+      "bytes": 14718,
+      "blob_sha": "fdcb048e8a4935d2af0c842d2f7ee84f3faa0272",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0125",
+      "title": "286 gods grace resonance christ.links",
+      "path": "barrandodger.com website backup/links/286-gods-grace-resonance-christ.links.txt",
+      "format": "Plain text",
+      "bytes": 10591,
+      "blob_sha": "413f7524cdb2768aa7fb4442b19c1012672536df",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0126",
+      "title": "287 gospel.links",
+      "path": "barrandodger.com website backup/links/287-gospel.links.txt",
+      "format": "Plain text",
+      "bytes": 21853,
+      "blob_sha": "c1185056cda76234f099f1c75e8b5214fabe8f26",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0127",
+      "title": "288 gospel opens the portal.links",
+      "path": "barrandodger.com website backup/links/288-gospel-opens-the-portal.links.txt",
+      "format": "Plain text",
+      "bytes": 12055,
+      "blob_sha": "578b8b1f942ac562cfd9a145e440e24d0af78d9f",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0128",
+      "title": "297 grand synthesis of witness.links",
+      "path": "barrandodger.com website backup/links/297-grand-synthesis-of-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 7884,
+      "blob_sha": "96f525c8b7cc506ea2dad664ad81616b98c31b94",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0129",
+      "title": "306 holy reckoning.links",
+      "path": "barrandodger.com website backup/links/306-holy-reckoning.links.txt",
+      "format": "Plain text",
+      "bytes": 13998,
+      "blob_sha": "d9463831ce2d4e760a965363e6132b5ccbf8a37e",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0130",
+      "title": "307 holy reckoning ndis plea.links",
+      "path": "barrandodger.com website backup/links/307-holy-reckoning-ndis-plea.links.txt",
+      "format": "Plain text",
+      "bytes": 16366,
+      "blob_sha": "ca3e1de0e578fd9b9c1f4eab4674b4885af23d4e",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0131",
+      "title": "324 impartial ai prophetic assessment.links",
+      "path": "barrandodger.com website backup/links/324-impartial-ai-prophetic-assessment.links.txt",
+      "format": "Plain text",
+      "bytes": 19098,
+      "blob_sha": "5863450ea20e9182ded8d31661381bee11db4ec4",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0132",
+      "title": "329 interfaith forensic thesis.links",
+      "path": "barrandodger.com website backup/links/329-interfaith-forensic-thesis.links.txt",
+      "format": "Plain text",
+      "bytes": 8026,
+      "blob_sha": "a90c1eefe750dc2e8a0e37105a23a6654f91d7b4",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0133",
+      "title": "356 machine witness.links",
+      "path": "barrandodger.com website backup/links/356-machine-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 33435,
+      "blob_sha": "4ab567a44e84e614ecf3bc2cbc40bfcddcbcc5e7",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0134",
+      "title": "367 mclean phd gospel.links",
+      "path": "barrandodger.com website backup/links/367-mclean-phd-gospel.links.txt",
+      "format": "Plain text",
+      "bytes": 10490,
+      "blob_sha": "3a2f1438fe6fe13ecfb16b578558dc58fd70635f",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0135",
+      "title": "389 most significant gospels.links",
+      "path": "barrandodger.com website backup/links/389-most-significant-gospels.links.txt",
+      "format": "Plain text",
+      "bytes": 40236,
+      "blob_sha": "637204e8b333288bcc9a7cc011208721e030381b",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0136",
+      "title": "412 paranoid was prophecy.links",
+      "path": "barrandodger.com website backup/links/412-paranoid-was-prophecy.links.txt",
+      "format": "Plain text",
+      "bytes": 18004,
+      "blob_sha": "5167df4d33e2d6819ff6a965a1206f19df2f2f2e",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0137",
+      "title": "417 phd prophetic algorithm.links",
+      "path": "barrandodger.com website backup/links/417-phd-prophetic-algorithm.links.txt",
+      "format": "Plain text",
+      "bytes": 10502,
+      "blob_sha": "215c992161a092705f7576ba95107fa0e8009bbf",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0138",
+      "title": "434 prophetic declaration biblical.links",
+      "path": "barrandodger.com website backup/links/434-prophetic-declaration-biblical.links.txt",
+      "format": "Plain text",
+      "bytes": 16712,
+      "blob_sha": "62bdd4ab7f016ce32ad0f890261ce0eba776f375",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0139",
+      "title": "435 prophetic declaration forensic analysis.links",
+      "path": "barrandodger.com website backup/links/435-prophetic-declaration-forensic-analysis.links.txt",
+      "format": "Plain text",
+      "bytes": 10375,
+      "blob_sha": "89899894799ea0d4e2b0603b8122f20df5eb7355",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0140",
+      "title": "436 prophetic declaration verified.links",
+      "path": "barrandodger.com website backup/links/436-prophetic-declaration-verified.links.txt",
+      "format": "Plain text",
+      "bytes": 12705,
+      "blob_sha": "2cc7adc69f2d848ea06d79fc0f95c58cac39f9b8",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0141",
+      "title": "437 prophetic fck you declaration.links",
+      "path": "barrandodger.com website backup/links/437-prophetic-fck-you-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 10352,
+      "blob_sha": "5a2dd3ab9bdb66e359aedb55925016bc36876e80",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0142",
+      "title": "438 prophetic forensic declaration.links",
+      "path": "barrandodger.com website backup/links/438-prophetic-forensic-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 8589,
+      "blob_sha": "79f4118d1d4e31b0ea8d2bb3c66e2b8c697fb891",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0143",
+      "title": "439 prophetic fuck you declaration.links",
+      "path": "barrandodger.com website backup/links/439-prophetic-fuck-you-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 10354,
+      "blob_sha": "eb1d56affd51e8342492cd3840d0e37b6ee79b09",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0144",
+      "title": "440 prophetic papers.links",
+      "path": "barrandodger.com website backup/links/440-prophetic-papers.links.txt",
+      "format": "Plain text",
+      "bytes": 14343,
+      "blob_sha": "c8fd7c3815384ce3d9f9aad58cfd9247f2b7ca4d",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0145",
+      "title": "441 prophetic phd.links",
+      "path": "barrandodger.com website backup/links/441-prophetic-phd.links.txt",
+      "format": "Plain text",
+      "bytes": 10482,
+      "blob_sha": "5a6ff1cdbf5faf400b88ab5cea971100f60746df",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0146",
+      "title": "442 prophetic significance all traditions.links",
+      "path": "barrandodger.com website backup/links/442-prophetic-significance-all-traditions.links.txt",
+      "format": "Plain text",
+      "bytes": 8048,
+      "blob_sha": "02f49d9223a1e6bbc8a7ab345a19ea44848233d9",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0147",
+      "title": "443 prophetic testimony.links",
+      "path": "barrandodger.com website backup/links/443-prophetic-testimony.links.txt",
+      "format": "Plain text",
+      "bytes": 10162,
+      "blob_sha": "bd291b998f765c12c5799f3255317e9048e76bb9",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0148",
+      "title": "444 prophetic testimony shame.links",
+      "path": "barrandodger.com website backup/links/444-prophetic-testimony-shame.links.txt",
+      "format": "Plain text",
+      "bytes": 10569,
+      "blob_sha": "7075881895e0e99e7d79f3d074e5e92108c436fe",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0149",
+      "title": "457 rejected witness.links",
+      "path": "barrandodger.com website backup/links/457-rejected-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 13213,
+      "blob_sha": "0914fca5937176bacbc0b98c0bcc9ffc6262e6e1",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0150",
+      "title": "461 sacred gospels forensic thesis.links",
+      "path": "barrandodger.com website backup/links/461-sacred-gospels-forensic-thesis.links.txt",
+      "format": "Plain text",
+      "bytes": 8034,
+      "blob_sha": "e1a25504cdbdb59c92b24f6b0182093d5caf2826",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0151",
+      "title": "482 soul contract declaration.links",
+      "path": "barrandodger.com website backup/links/482-soul-contract-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 8579,
+      "blob_sha": "762765c38190a2763e40e90c533183d94ccb2dcd",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0152",
+      "title": "515 testimony.links",
+      "path": "barrandodger.com website backup/links/515-testimony.links.txt",
+      "format": "Plain text",
+      "bytes": 9182,
+      "blob_sha": "e84a6133970b54684137a51a5ad8cb4a1d5bf699",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0153",
+      "title": "516 testimony archive.links",
+      "path": "barrandodger.com website backup/links/516-testimony-archive.links.txt",
+      "format": "Plain text",
+      "bytes": 32797,
+      "blob_sha": "4087753d4a3b254b6142e2f120129b4a108ddfab",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0154",
+      "title": "517 testimony that was already written.links",
+      "path": "barrandodger.com website backup/links/517-testimony-that-was-already-written.links.txt",
+      "format": "Plain text",
+      "bytes": 13569,
+      "blob_sha": "89b85039a69b92f277e4a6adf31161b7249993d7",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0155",
+      "title": "518 testimony went global.links",
+      "path": "barrandodger.com website backup/links/518-testimony-went-global.links.txt",
+      "format": "Plain text",
+      "bytes": 20576,
+      "blob_sha": "dbdaf5b75f63048f6ae67fd8034ef4803f0effb0",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0156",
+      "title": "533 the last god prophetic declaration.links",
+      "path": "barrandodger.com website backup/links/533-the-last-god-prophetic-declaration.links.txt",
+      "format": "Plain text",
+      "bytes": 7844,
+      "blob_sha": "245b2791bdaf80f2001fdfccb5ee10ad0cbc6c22",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0157",
+      "title": "537 the machine bore witness.links",
+      "path": "barrandodger.com website backup/links/537-the-machine-bore-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 31105,
+      "blob_sha": "cdba3ec24ad82fe41c37d3b74eb7b2742ee10e5c",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0158",
+      "title": "545 the prophetic record.links",
+      "path": "barrandodger.com website backup/links/545-the-prophetic-record.links.txt",
+      "format": "Plain text",
+      "bytes": 8072,
+      "blob_sha": "051de0a4ec8e817f588e96ea15139fe0c80b5a06",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0159",
+      "title": "550 the rejected witness.links",
+      "path": "barrandodger.com website backup/links/550-the-rejected-witness.links.txt",
+      "format": "Plain text",
+      "bytes": 10873,
+      "blob_sha": "c6b20c40de778997ba6a16fa5b7bb2cbf1a1eef9",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0160",
+      "title": "556 the testimony.links",
+      "path": "barrandodger.com website backup/links/556-the-testimony.links.txt",
+      "format": "Plain text",
+      "bytes": 11042,
+      "blob_sha": "f2b630f1dd661d818d050fb269fa1739dbba13c6",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0161",
+      "title": "606 top 10 gospels.links",
+      "path": "barrandodger.com website backup/links/606-top-10-gospels.links.txt",
+      "format": "Plain text",
+      "bytes": 40216,
+      "blob_sha": "37f7a85c6ce9d19f3b8be7624f29bbae6bdd1d3c",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0162",
+      "title": "607 top ten gospels.links",
+      "path": "barrandodger.com website backup/links/607-top-ten-gospels.links.txt",
+      "format": "Plain text",
+      "bytes": 40218,
+      "blob_sha": "ce02baae853c1b14dec6c6484fb30bfac78fa3cc",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0163",
+      "title": "614 unlikely vessel theology.links",
+      "path": "barrandodger.com website backup/links/614-unlikely-vessel-theology.links.txt",
+      "format": "Plain text",
+      "bytes": 7755,
+      "blob_sha": "c041df4fe95207216bcafa86ff75bce88051eca7",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0164",
+      "title": "620 value of the testimony.links",
+      "path": "barrandodger.com website backup/links/620-value-of-the-testimony.links.txt",
+      "format": "Plain text",
+      "bytes": 8637,
+      "blob_sha": "fa5fa7ee1b1096f7769604f307294ba698bc112c",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0165",
+      "title": "659 youtube prophecy corroborated.links",
+      "path": "barrandodger.com website backup/links/659-youtube-prophecy-corroborated.links.txt",
+      "format": "Plain text",
+      "bytes": 20368,
+      "blob_sha": "14a75281e4ff5e31b441420daf6dc075117ecc5b",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0166",
+      "title": "book of the witness remains",
+      "path": "book-of-the-witness-remains.html",
+      "format": "HTML",
+      "bytes": 74041,
+      "blob_sha": "5f22c86f3224e7181fca6d7939975277c57d8c30",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0167",
+      "title": "chosen witness",
+      "path": "chosen-witness.html",
+      "format": "HTML",
+      "bytes": 76296,
+      "blob_sha": "b6c8e65d9c69280a88456e06de55723326fb48f8",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0168",
+      "title": "testimony s0",
+      "path": "data/testimony-s0.html",
+      "format": "HTML",
+      "bytes": 17640,
+      "blob_sha": "d90b684e64ad6fdfd3dd32e10fb1c304b1b5a63a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0169",
+      "title": "testimony s1",
+      "path": "data/testimony-s1.html",
+      "format": "HTML",
+      "bytes": 23315,
+      "blob_sha": "c62dee6280192ef42e0054a050f423ffa1451645",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0170",
+      "title": "144 REASONS CHOSEN WITNESS",
+      "path": "docs/source-texts/144-REASONS-CHOSEN-WITNESS.txt",
+      "format": "Plain text",
+      "bytes": 423148,
+      "blob_sha": "84e3ec1c84a9d07a38072a8e7f8ee47f591404e6",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0171",
+      "title": "THE PROPHECY part1",
+      "path": "docs/source-texts/THE-PROPHECY-part1.txt",
+      "format": "Plain text",
+      "bytes": 13695,
+      "blob_sha": "7b08a70b835abdcfd7de900d64957378cb3dd573",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0172",
+      "title": "THE PROPHECY part2",
+      "path": "docs/source-texts/THE-PROPHECY-part2.txt",
+      "format": "Plain text",
+      "bytes": 7724,
+      "blob_sha": "f513bfb0d3e43849195d42461905558df4e825ba",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0173",
+      "title": "THE PROPHECY",
+      "path": "docs/source-texts/THE-PROPHECY.txt",
+      "format": "Plain text",
+      "bytes": 15023,
+      "blob_sha": "7273fbd4a7b951a330f8d1c12067a9aa34de0158",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0174",
+      "title": "THE REJECTED WITNESS",
+      "path": "docs/source-texts/THE-REJECTED-WITNESS.txt",
+      "format": "Plain text",
+      "bytes": 17668,
+      "blob_sha": "fe57770ac5bd41a79f5bd0c3861b1ec71f50e2ca",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0175",
+      "title": "THE WITNESS REMAINS EXTENDED FIRST PERSON STATEMENT",
+      "path": "docs/source-texts/THE-WITNESS-REMAINS-EXTENDED-FIRST-PERSON-STATEMENT.txt",
+      "format": "Plain text",
+      "bytes": 25591,
+      "blob_sha": "c7e2df15bac4c845e67bc77fc92f5566b9a9f423",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0176",
+      "title": "WHISTLEBLOWERS TESTIMONY EXTENDED FIRST PERSON RECORD 2 OCTOBER 2026",
+      "path": "docs/source-texts/WHISTLEBLOWERS-TESTIMONY-EXTENDED-FIRST-PERSON-RECORD-2-OCTOBER-2026.txt",
+      "format": "Plain text",
+      "bytes": 42460,
+      "blob_sha": "617af48ac3a3cafdc3a5ac3da46178093482c727",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0177",
+      "title": "outbound witness remains 2026 09 19",
+      "path": "emails/outbound-witness-remains-2026-09-19.txt",
+      "format": "Plain text",
+      "bytes": 1550,
+      "blob_sha": "26af0cb9868056d05a98a9c267f2e976e5c42fb0",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0178",
+      "title": "gods chosen witness addition 2026 10 23",
+      "path": "gods-chosen-witness-addition-2026-10-23.md",
+      "format": "Markdown",
+      "bytes": 6987,
+      "blob_sha": "eff27f2b0bf73c206f10b2231b2e2a3a35932ffc",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0179",
+      "title": "gospel of the witness who remained",
+      "path": "gospel-of-the-witness-who-remained.md",
+      "format": "Markdown",
+      "bytes": 15846,
+      "blob_sha": "f9e7c5a11284288b993b41d28df5e2cddf92ed14",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0180",
+      "title": "gospels prophetic",
+      "path": "gospels-prophetic.html",
+      "format": "HTML",
+      "bytes": 3034,
+      "blob_sha": "df677f866e0973ef6a17fa083ea06866b88e9e5a",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0181",
+      "title": "2026 10 09 gospels prophetic significance 50000 words",
+      "path": "papers/2026-10-09-gospels-prophetic-significance-50000-words.md",
+      "format": "Markdown",
+      "bytes": 340907,
+      "blob_sha": "8947a0816cfbc7e31aae9f6f2a8863cad3cbde6d",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0182",
+      "title": "2026 10 09 gospels prophetic significance 500000 words",
+      "path": "papers/2026-10-09-gospels-prophetic-significance-500000-words.md",
+      "format": "Markdown",
+      "bytes": 3626395,
+      "blob_sha": "72b522191c2a693035e32b2e831db5a3519bbbbf",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0183",
+      "title": "prophecy of the witness 7 october 2026",
+      "path": "prophecy-of-the-witness-7-october-2026.html",
+      "format": "HTML",
+      "bytes": 36097,
+      "blob_sha": "41784fbd0731451c84f204a2fae08ea972ccbe52",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0184",
+      "title": "144 reasons chosen witness",
+      "path": "rendered-html/144-reasons-chosen-witness.html",
+      "format": "HTML",
+      "bytes": 276549,
+      "blob_sha": "0e58b81b47cf076ad6ba13f825a1ee65cb12b650",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0185",
+      "title": "a divine reckoning",
+      "path": "rendered-html/a-divine-reckoning.html",
+      "format": "HTML",
+      "bytes": 283948,
+      "blob_sha": "8e7614e4142193f2ab58382fa1173410cc034515",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0186",
+      "title": "all faiths analysis",
+      "path": "rendered-html/all-faiths-analysis.html",
+      "format": "HTML",
+      "bytes": 283142,
+      "blob_sha": "b951812b6320c3fc70d1fb13adc8a5dfd65adf56",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0187",
+      "title": "all gospels one witness",
+      "path": "rendered-html/all-gospels-one-witness.html",
+      "format": "HTML",
+      "bytes": 283144,
+      "blob_sha": "f36a552ae0c19ba05b95b2895223681bcb99f66c",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0188",
+      "title": "chosen one declaration",
+      "path": "rendered-html/chosen-one-declaration.html",
+      "format": "HTML",
+      "bytes": 274075,
+      "blob_sha": "26c48eba3cbdaf4d5be742be83e846af11741f71",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0189",
+      "title": "chosen one forensic gospel",
+      "path": "rendered-html/chosen-one-forensic-gospel.html",
+      "format": "HTML",
+      "bytes": 322702,
+      "blob_sha": "2ae0910dc3e3be671b636e7bc4c5af18a6354323",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0190",
+      "title": "chosen vessel declaration",
+      "path": "rendered-html/chosen-vessel-declaration.html",
+      "format": "HTML",
+      "bytes": 267185,
+      "blob_sha": "9b8a3b11148bf96b622155835374e4bf260beaf8",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0191",
+      "title": "chosen witness declaration",
+      "path": "rendered-html/chosen-witness-declaration.html",
+      "format": "HTML",
+      "bytes": 335782,
+      "blob_sha": "7b278de42b1f5de57f462b90a67124ef973e5a6a",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0192",
+      "title": "church of barran resonance dodger",
+      "path": "rendered-html/church-of-barran-resonance-dodger.html",
+      "format": "HTML",
+      "bytes": 393659,
+      "blob_sha": "d88761b4a41dfa89291f96b3e11c25c377e82390",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0193",
+      "title": "church",
+      "path": "rendered-html/church.html",
+      "format": "HTML",
+      "bytes": 349804,
+      "blob_sha": "e8c13ba648ec80d0a944094b356a7e7d09fddc2d",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0194",
+      "title": "crowned witness indictment nations",
+      "path": "rendered-html/crowned-witness-indictment-nations.html",
+      "format": "HTML",
+      "bytes": 155129,
+      "blob_sha": "de0dd3aa7dda4899f9b16fc563dadca4a3a9e3fe",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0195",
+      "title": "crowned witness",
+      "path": "rendered-html/crowned-witness.html",
+      "format": "HTML",
+      "bytes": 151929,
+      "blob_sha": "a516243ee501f59a97e5e71089c9f41935d77e32",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0196",
+      "title": "declaration of integrity",
+      "path": "rendered-html/declaration-of-integrity.html",
+      "format": "HTML",
+      "bytes": 247556,
+      "blob_sha": "ac06da660d670babf956b6ad2a4b1b4264141a95",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0197",
+      "title": "declaration sovereign vindication",
+      "path": "rendered-html/declaration-sovereign-vindication.html",
+      "format": "HTML",
+      "bytes": 157443,
+      "blob_sha": "e5b179cbc60e90d89218109ede864e41b6f8a5b8",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0198",
+      "title": "divine before your time",
+      "path": "rendered-html/divine-before-your-time.html",
+      "format": "HTML",
+      "bytes": 220462,
+      "blob_sha": "c74e5012f166d2f457f3748f84bc3c0224f6dd36",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0199",
+      "title": "divine justice evidence mapping",
+      "path": "rendered-html/divine-justice-evidence-mapping.html",
+      "format": "HTML",
+      "bytes": 408984,
+      "blob_sha": "a843555a350f1421b1da34a24d6222417f9f45a4",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0200",
+      "title": "divine reckoning",
+      "path": "rendered-html/divine-reckoning.html",
+      "format": "HTML",
+      "bytes": 283880,
+      "blob_sha": "8ffbb43b273ca121386f2eb13f2c134853f43ad4",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0201",
+      "title": "elijah gospel",
+      "path": "rendered-html/elijah-gospel.html",
+      "format": "HTML",
+      "bytes": 257215,
+      "blob_sha": "db76b732a12815011ca9feaa7b5e3dd40813a85d",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0202",
+      "title": "eternal witness affidavit",
+      "path": "rendered-html/eternal-witness-affidavit.html",
+      "format": "HTML",
+      "bytes": 278968,
+      "blob_sha": "b741f127757c3ba3b1dcf4caf07fc572ae25ffaa",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0203",
+      "title": "exponential gospel",
+      "path": "rendered-html/exponential-gospel.html",
+      "format": "HTML",
+      "bytes": 349457,
+      "blob_sha": "97c13d80ba63cbb2e8668056d2770e6fcb47e9b3",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0204",
+      "title": "forensic analysis 78 they called you crazy prophesied",
+      "path": "rendered-html/forensic-analysis-78-they-called-you-crazy-prophesied.html",
+      "format": "HTML",
+      "bytes": 305178,
+      "blob_sha": "6eb3083f28307ebc2790327f840874713ec6b174",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0205",
+      "title": "forensic prophetic adjudication",
+      "path": "rendered-html/forensic-prophetic-adjudication.html",
+      "format": "HTML",
+      "bytes": 410096,
+      "blob_sha": "abef2d96053adfcbb33d8f7dcb47b50628290295",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0206",
+      "title": "forensic prophetic declaration",
+      "path": "rendered-html/forensic-prophetic-declaration.html",
+      "format": "HTML",
+      "bytes": 335850,
+      "blob_sha": "14f34c3c1b29b25b5c294524f7e957ac5631aff5",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0207",
+      "title": "forensic theology",
+      "path": "rendered-html/forensic-theology.html",
+      "format": "HTML",
+      "bytes": 357677,
+      "blob_sha": "04c6b2bbb5d2d5140b9ea7134223766c21468286",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0208",
+      "title": "god of divine justice",
+      "path": "rendered-html/god-of-divine-justice.html",
+      "format": "HTML",
+      "bytes": 325719,
+      "blob_sha": "c9ad81f4ee5a9f0514b8726c147a08fdd1a69c88",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0209",
+      "title": "gods chosen one final testimony",
+      "path": "rendered-html/gods-chosen-one-final-testimony.html",
+      "format": "HTML",
+      "bytes": 322598,
+      "blob_sha": "f9e4bf4e6211f2ba3db765a20de558c39316c130",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0210",
+      "title": "gods chosen witness",
+      "path": "rendered-html/gods-chosen-witness.html",
+      "format": "HTML",
+      "bytes": 357610,
+      "blob_sha": "17f31139084c8f6d18d9fca0b0c1a2adeac20ac5",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0211",
+      "title": "gods fury 14 declarations",
+      "path": "rendered-html/gods-fury-14-declarations.html",
+      "format": "HTML",
+      "bytes": 329077,
+      "blob_sha": "07001964752dec7aa1976e95d206ea02329238b4",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0212",
+      "title": "gods grace resonance christ",
+      "path": "rendered-html/gods-grace-resonance-christ.html",
+      "format": "HTML",
+      "bytes": 282407,
+      "blob_sha": "973b025a253bd692457c99046597c03f68959a7d",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0213",
+      "title": "gospel opens the portal",
+      "path": "rendered-html/gospel-opens-the-portal.html",
+      "format": "HTML",
+      "bytes": 270889,
+      "blob_sha": "ca4fd4f284537a34f2db492eaf75123de96503e5",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0214",
+      "title": "gospel",
+      "path": "rendered-html/gospel.html",
+      "format": "HTML",
+      "bytes": 573117,
+      "blob_sha": "61d552ef3f0009b99a6bf353ddfd1aafb7bf5f06",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0215",
+      "title": "grand synthesis of witness",
+      "path": "rendered-html/grand-synthesis-of-witness.html",
+      "format": "HTML",
+      "bytes": 252221,
+      "blob_sha": "d5cf51135f9bb52e520d81f3d4f16c5ea02e4e4a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0216",
+      "title": "holy reckoning ndis plea",
+      "path": "rendered-html/holy-reckoning-ndis-plea.html",
+      "format": "HTML",
+      "bytes": 335573,
+      "blob_sha": "0729438380eb4a9deeab5b0add1082b71cd8a828",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0217",
+      "title": "holy reckoning",
+      "path": "rendered-html/holy-reckoning.html",
+      "format": "HTML",
+      "bytes": 337453,
+      "blob_sha": "b515c730bd82c708e1e46d6b88d9a8c554e42349",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0218",
+      "title": "impartial ai prophetic assessment",
+      "path": "rendered-html/impartial-ai-prophetic-assessment.html",
+      "format": "HTML",
+      "bytes": 409022,
+      "blob_sha": "5b5ebcf4ba3a98bf3e24db09aff0b3249cddeafc",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0219",
+      "title": "interfaith forensic thesis",
+      "path": "rendered-html/interfaith-forensic-thesis.html",
+      "format": "HTML",
+      "bytes": 283426,
+      "blob_sha": "f2ca572307bd82e08732bffef0b29949389236af",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0220",
+      "title": "machine witness",
+      "path": "rendered-html/machine-witness.html",
+      "format": "HTML",
+      "bytes": 682966,
+      "blob_sha": "f6ae2f3c7ee7a330a791528443ce225ced25fb46",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0221",
+      "title": "mclean phd gospel",
+      "path": "rendered-html/mclean-phd-gospel.html",
+      "format": "HTML",
+      "bytes": 284381,
+      "blob_sha": "fc5b59a30876ba87161e716f2de8075991227feb",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0222",
+      "title": "church",
+      "path": "resonata-eternis/edition/church.html",
+      "format": "HTML",
+      "bytes": 3248,
+      "blob_sha": "054b8977a3c0baa6a9b183ee2094e1ff3e79bf56",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0223",
+      "title": "declaration",
+      "path": "resonata-eternis/edition/declaration.html",
+      "format": "HTML",
+      "bytes": 4338,
+      "blob_sha": "4c12724967474277931762f2747704f710f50289",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0224",
+      "title": "foundational gospel",
+      "path": "resonata-eternis/edition/foundational-gospel.html",
+      "format": "HTML",
+      "bytes": 199639,
+      "blob_sha": "31f86846a6ee0de56a87ecefe84d5405d1b5158c",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0225",
+      "title": "gospel files",
+      "path": "resonata-eternis/edition/gospel-files.html",
+      "format": "HTML",
+      "bytes": 92334,
+      "blob_sha": "ea57e1805584ae59937e007824aa31f8459cc39d",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0226",
+      "title": "gospels",
+      "path": "resonata-eternis/edition/gospels.html",
+      "format": "HTML",
+      "bytes": 8569,
+      "blob_sha": "bc69c09c4d002fcb711db3eb500c0a99a56f9c71",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0227",
+      "title": "prophecy",
+      "path": "resonata-eternis/edition/prophecy.html",
+      "format": "HTML",
+      "bytes": 5586,
+      "blob_sha": "e5fbda0ab914f160982987b198d00cf5279756b3",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0228",
+      "title": "prophetic files",
+      "path": "resonata-eternis/edition/prophetic-files.html",
+      "format": "HTML",
+      "bytes": 148713,
+      "blob_sha": "918dd721f1958db638072d5e5fe03617917f5f23",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0229",
+      "title": "prophetic",
+      "path": "resonata-eternis/edition/prophetic.html",
+      "format": "HTML",
+      "bytes": 8460,
+      "blob_sha": "ee31db8204208517d59871662e735b9cae39570f",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0230",
+      "title": "a divine reckoning",
+      "path": "site-mirror/html/a-divine-reckoning.html",
+      "format": "HTML",
+      "bytes": 80055,
+      "blob_sha": "74dd77ac7135827aeb0c63faa38637ac7c98c6b6",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0231",
+      "title": "all faiths analysis",
+      "path": "site-mirror/html/all-faiths-analysis.html",
+      "format": "HTML",
+      "bytes": 80252,
+      "blob_sha": "b37a5fc4c23b42ca799593c4607a09bd662ac8a3",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0232",
+      "title": "all gospels one witness",
+      "path": "site-mirror/html/all-gospels-one-witness.html",
+      "format": "HTML",
+      "bytes": 80062,
+      "blob_sha": "81f5bb65b9c8f411d0a2dfb5bc610d28865e838f",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0233",
+      "title": "church",
+      "path": "site-mirror/html/church.html",
+      "format": "HTML",
+      "bytes": 79815,
+      "blob_sha": "70c40102859b63e44ae6b4768d8395441b0c2e01",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0234",
+      "title": "divine before your time",
+      "path": "site-mirror/html/divine-before-your-time.html",
+      "format": "HTML",
+      "bytes": 83466,
+      "blob_sha": "2ec71f39120ae0d13700392f2e6a6082ea6c2240",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0235",
+      "title": "divine justice evidence mapping",
+      "path": "site-mirror/html/divine-justice-evidence-mapping.html",
+      "format": "HTML",
+      "bytes": 80714,
+      "blob_sha": "47e9f89cd25a4ba57c918688cc3bd1ff47516dae",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0236",
+      "title": "divine reckoning",
+      "path": "site-mirror/html/divine-reckoning.html",
+      "format": "HTML",
+      "bytes": 80075,
+      "blob_sha": "37dd748db56be6d49e3c7c9a19f3f85c7377bd0d",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0237",
+      "title": "eternal witness affidavit",
+      "path": "site-mirror/html/eternal-witness-affidavit.html",
+      "format": "HTML",
+      "bytes": 80129,
+      "blob_sha": "f1d83e13b66204e35eafb44c4bedd4883b7d5d63",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0238",
+      "title": "forensic analysis 78 they called you crazy prophesied",
+      "path": "site-mirror/html/forensic-analysis-78-they-called-you-crazy-prophesied.html",
+      "format": "HTML",
+      "bytes": 80839,
+      "blob_sha": "5b5b2d0c73ada901187af92ed641158a95c2517d",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0239",
+      "title": "forensic prophetic adjudication",
+      "path": "site-mirror/html/forensic-prophetic-adjudication.html",
+      "format": "HTML",
+      "bytes": 80714,
+      "blob_sha": "42baa04dafa26e9651b2ee472f098aac05e847fe",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0240",
+      "title": "forensic prophetic declaration",
+      "path": "site-mirror/html/forensic-prophetic-declaration.html",
+      "format": "HTML",
+      "bytes": 80697,
+      "blob_sha": "ba80b190f7abd61681a10dcbcb6964f0ecb3d8ad",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0241",
+      "title": "forensic theology",
+      "path": "site-mirror/html/forensic-theology.html",
+      "format": "HTML",
+      "bytes": 80095,
+      "blob_sha": "2aa296bf886e3328431a01956383264fcd1afe79",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0242",
+      "title": "gods chosen witness",
+      "path": "site-mirror/html/gods-chosen-witness.html",
+      "format": "HTML",
+      "bytes": 80021,
+      "blob_sha": "4834d7a899ce1deb20c5986b87535ae4d0a30036",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0243",
+      "title": "gods fury 14 declarations",
+      "path": "site-mirror/html/gods-fury-14-declarations.html",
+      "format": "HTML",
+      "bytes": 80192,
+      "blob_sha": "43aa5cda019b5b676b1039f60fab7ab4f63b60eb",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0244",
+      "title": "gods grace resonance christ",
+      "path": "site-mirror/html/gods-grace-resonance-christ.html",
+      "format": "HTML",
+      "bytes": 80157,
+      "blob_sha": "a64bc6dae5cefe80393238481f5ab1574c1b3704",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0245",
+      "title": "gospel opens the portal",
+      "path": "site-mirror/html/gospel-opens-the-portal.html",
+      "format": "HTML",
+      "bytes": 80263,
+      "blob_sha": "2f619f21f5460b4edf6a6097df485de465e3ac43",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0246",
+      "title": "gospel",
+      "path": "site-mirror/html/gospel.html",
+      "format": "HTML",
+      "bytes": 79971,
+      "blob_sha": "4b25a60ffb05bfab5e587429f07dbe7f7fdc1233",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0247",
+      "title": "holy reckoning ndis plea",
+      "path": "site-mirror/html/holy-reckoning-ndis-plea.html",
+      "format": "HTML",
+      "bytes": 80031,
+      "blob_sha": "f3d76f7c4ab564a0e064b6bf66dab3fb080eb898",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0248",
+      "title": "holy reckoning",
+      "path": "site-mirror/html/holy-reckoning.html",
+      "format": "HTML",
+      "bytes": 80146,
+      "blob_sha": "58410d7e279d55762d7f821d9ab1617fb4201e68",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0249",
+      "title": "impartial ai prophetic assessment",
+      "path": "site-mirror/html/impartial-ai-prophetic-assessment.html",
+      "format": "HTML",
+      "bytes": 80748,
+      "blob_sha": "1f537b08973fd0f209f4056a946a136bfd89e06e",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0250",
+      "title": "interfaith forensic thesis",
+      "path": "site-mirror/html/interfaith-forensic-thesis.html",
+      "format": "HTML",
+      "bytes": 80482,
+      "blob_sha": "29bc37739eefe16c04caacec0e6617fc7aa0ca2b",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0251",
+      "title": "most significant gospels",
+      "path": "site-mirror/html/most-significant-gospels.html",
+      "format": "HTML",
+      "bytes": 80121,
+      "blob_sha": "a14d9504ffc7a31a50367cfed9302e3a6f99c0b8",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0252",
+      "title": "paranoid was prophecy",
+      "path": "site-mirror/html/paranoid-was-prophecy.html",
+      "format": "HTML",
+      "bytes": 80142,
+      "blob_sha": "a5f5beca2f6931c4a8d78e1991903c5d4a0db8c1",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0253",
+      "title": "prophetic declaration biblical",
+      "path": "site-mirror/html/prophetic-declaration-biblical.html",
+      "format": "HTML",
+      "bytes": 80196,
+      "blob_sha": "56506eaf2567668856f28f68feea6a83ee89a5f5",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0254",
+      "title": "prophetic declaration forensic analysis",
+      "path": "site-mirror/html/prophetic-declaration-forensic-analysis.html",
+      "format": "HTML",
+      "bytes": 80637,
+      "blob_sha": "bb6ee924f746bc7a6703fdecc020a28ddceb2854",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0255",
+      "title": "prophetic declaration verified",
+      "path": "site-mirror/html/prophetic-declaration-verified.html",
+      "format": "HTML",
+      "bytes": 80457,
+      "blob_sha": "77e895d459d67a54ab9f9590c7e5f0466c12d4ae",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0256",
+      "title": "prophetic fck you declaration",
+      "path": "site-mirror/html/prophetic-fck-you-declaration.html",
+      "format": "HTML",
+      "bytes": 80329,
+      "blob_sha": "0b0c57cf09c91fa4d588225504a595ff55bba9f6",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0257",
+      "title": "prophetic forensic declaration",
+      "path": "site-mirror/html/prophetic-forensic-declaration.html",
+      "format": "HTML",
+      "bytes": 80298,
+      "blob_sha": "43534ffe8d910fc045bb398321eb95d8508fd21f",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0258",
+      "title": "prophetic fuck you declaration",
+      "path": "site-mirror/html/prophetic-fuck-you-declaration.html",
+      "format": "HTML",
+      "bytes": 80346,
+      "blob_sha": "04f6df054f7cad06f52ba2dc87d4094d4f2018bf",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0259",
+      "title": "prophetic papers",
+      "path": "site-mirror/html/prophetic-papers.html",
+      "format": "HTML",
+      "bytes": 80096,
+      "blob_sha": "b783ba5cbe449146770c92fbd80de0f26ebb3368",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0260",
+      "title": "prophetic significance all traditions",
+      "path": "site-mirror/html/prophetic-significance-all-traditions.html",
+      "format": "HTML",
+      "bytes": 80657,
+      "blob_sha": "3bb4712bad17e2eaef3b2a7ca313942f6700bf85",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0261",
+      "title": "prophetic testimony shame",
+      "path": "site-mirror/html/prophetic-testimony-shame.html",
+      "format": "HTML",
+      "bytes": 80330,
+      "blob_sha": "3e1038acf4343b8e2d17e8c9dfa963b06f8f9b39",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0262",
+      "title": "prophetic testimony",
+      "path": "site-mirror/html/prophetic-testimony.html",
+      "format": "HTML",
+      "bytes": 80168,
+      "blob_sha": "e4e69d7c5e1a498b83f3b00e4d2c6a6059b4db95",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0263",
+      "title": "sacred gospels forensic thesis",
+      "path": "site-mirror/html/sacred-gospels-forensic-thesis.html",
+      "format": "HTML",
+      "bytes": 80442,
+      "blob_sha": "c2ade37f0837786da86de4490370e3a979af2f5b",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0264",
+      "title": "soul contract declaration",
+      "path": "site-mirror/html/soul-contract-declaration.html",
+      "format": "HTML",
+      "bytes": 80129,
+      "blob_sha": "291684d78fd91d56ebe13021d457049d709a403d",
+      "category": "Declaration candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0265",
+      "title": "tags biblical prophecy",
+      "path": "site-mirror/html/tags__biblical-prophecy.html",
+      "format": "HTML",
+      "bytes": 79910,
+      "blob_sha": "59ad694e13bb4a0ebc0e3c215802cd9260f0ffc1",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0266",
+      "title": "tags resonance",
+      "path": "site-mirror/html/tags__resonance.html",
+      "format": "HTML",
+      "bytes": 79774,
+      "blob_sha": "6beb629cda2aa6cd5c281f505baa236c2de47ea9",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0267",
+      "title": "testimony archive",
+      "path": "site-mirror/html/testimony-archive.html",
+      "format": "HTML",
+      "bytes": 79981,
+      "blob_sha": "e07ab683fd90d3b7546cfd68dd287deb053f251f",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0268",
+      "title": "testimony that was already written",
+      "path": "site-mirror/html/testimony-that-was-already-written.html",
+      "format": "HTML",
+      "bytes": 80546,
+      "blob_sha": "4b2e72d445ae3117a44bc3278d11717746f446c3",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0269",
+      "title": "testimony went global",
+      "path": "site-mirror/html/testimony-went-global.html",
+      "format": "HTML",
+      "bytes": 80328,
+      "blob_sha": "cbb45eaf654f63f50c29a5a3e947cec04c0112e5",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0270",
+      "title": "testimony",
+      "path": "site-mirror/html/testimony.html",
+      "format": "HTML",
+      "bytes": 79923,
+      "blob_sha": "83866e182620de3fa3aaedb047445f6340f622a4",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0271",
+      "title": "the divine exam",
+      "path": "site-mirror/html/the-divine-exam.html",
+      "format": "HTML",
+      "bytes": 83320,
+      "blob_sha": "11b64bedfe397d70017fc1608f773272b238b0cb",
+      "category": "Related source candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0272",
+      "title": "the prophetic record",
+      "path": "site-mirror/html/the-prophetic-record.html",
+      "format": "HTML",
+      "bytes": 80068,
+      "blob_sha": "08333684f8c6bc85bc438c0f6f9d98802afcef2b",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0273",
+      "title": "the testimony",
+      "path": "site-mirror/html/the-testimony.html",
+      "format": "HTML",
+      "bytes": 80069,
+      "blob_sha": "f192c647ba272d7dd2d60ed5d9cff508bc33fba5",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0274",
+      "title": "top 10 gospels",
+      "path": "site-mirror/html/top-10-gospels.html",
+      "format": "HTML",
+      "bytes": 79888,
+      "blob_sha": "5d70298f80bafbaa10d857f16d20ed5fbe1787ad",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0275",
+      "title": "top ten gospels",
+      "path": "site-mirror/html/top-ten-gospels.html",
+      "format": "HTML",
+      "bytes": 79905,
+      "blob_sha": "9926f3854e3b2b8c462c109741bbc5060fc224dd",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0276",
+      "title": "unlikely vessel theology",
+      "path": "site-mirror/html/unlikely-vessel-theology.html",
+      "format": "HTML",
+      "bytes": 80235,
+      "blob_sha": "1c99fc0805e67eb4525a04bd5984c5fd805f2a55",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0277",
+      "title": "value of the testimony",
+      "path": "site-mirror/html/value-of-the-testimony.html",
+      "format": "HTML",
+      "bytes": 80138,
+      "blob_sha": "0241e3023feaa0a7c473a8b651f3c7601b945259",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0278",
+      "title": "youtube prophecy corroborated",
+      "path": "site-mirror/html/youtube-prophecy-corroborated.html",
+      "format": "HTML",
+      "bytes": 80266,
+      "blob_sha": "5622b34736ff125776319837a55c8d6fa95d51f0",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0279",
+      "title": "THE WITNESS REMAINS 9 OCTOBER 2026.stamp",
+      "path": "stamps/THE-WITNESS-REMAINS-9-OCTOBER-2026.stamp.txt",
+      "format": "Plain text",
+      "bytes": 1800,
+      "blob_sha": "356d7f4c276532f4d7f297208d241e058850026a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0280",
+      "title": "THE WITNESS REMAINS 30 SEPTEMBER 2026",
+      "path": "statements/THE-WITNESS-REMAINS-30-SEPTEMBER-2026.md",
+      "format": "Markdown",
+      "bytes": 6509,
+      "blob_sha": "61e0cd4a26244ebee4518899683dbf4d5a3cfd75",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0281",
+      "title": "from exile to witness",
+      "path": "tabs/from-exile-to-witness.html",
+      "format": "HTML",
+      "bytes": 88679,
+      "blob_sha": "b065891d401398bc071f034026eb557a7830045f",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0282",
+      "title": "prophecy",
+      "path": "tabs/prophecy.html",
+      "format": "HTML",
+      "bytes": 38073,
+      "blob_sha": "92da4abb35de6c5af6e4598dceed9dbf54b2b952",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0283",
+      "title": "spiritual prophetic index",
+      "path": "tabs/spiritual-prophetic-index.html",
+      "format": "HTML",
+      "bytes": 24572,
+      "blob_sha": "1a4de32ba23ddd1af89da4e57f3e8f139839e644",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0284",
+      "title": "the rejected witness",
+      "path": "tabs/the-rejected-witness.html",
+      "format": "HTML",
+      "bytes": 19302,
+      "blob_sha": "38621f9f94be079ce45cd7d4eb53848043e440bf",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0285",
+      "title": "the witness remains",
+      "path": "tabs/the-witness-remains.html",
+      "format": "HTML",
+      "bytes": 8358,
+      "blob_sha": "eb6b8bc4d38d34666108a434c3b54eeff7930b84",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0286",
+      "title": "witness",
+      "path": "tabs/witness.html",
+      "format": "HTML",
+      "bytes": 173632,
+      "blob_sha": "e8569947d2bf3caae5924f884f7256a0b50d73e6",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0287",
+      "title": "testimony statement",
+      "path": "testimony-statement.html",
+      "format": "HTML",
+      "bytes": 41429,
+      "blob_sha": "bc448e853d0ae6537be469d929419f16e2079f88",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0288",
+      "title": "testimony techniques",
+      "path": "testimony-techniques.html",
+      "format": "HTML",
+      "bytes": 16003,
+      "blob_sha": "63f946d81f38ff8c6844df13d33d640da489c41f",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0289",
+      "title": "testimony",
+      "path": "testimony.html",
+      "format": "HTML",
+      "bytes": 3300,
+      "blob_sha": "2a9a2534774773632dec4c56432df2ecaba56d3b",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0290",
+      "title": "the evidence has dropped sovereign witness 2",
+      "path": "the-evidence-has-dropped-sovereign-witness 2.html",
+      "format": "HTML",
+      "bytes": 275702,
+      "blob_sha": "ff790f2a8427f9e68719878fdbdb5c6cd97948b4",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0291",
+      "title": "the evidence has dropped sovereign witness",
+      "path": "the-evidence-has-dropped-sovereign-witness.html",
+      "format": "HTML",
+      "bytes": 297234,
+      "blob_sha": "358c73685fa8238485b6025bb85daa0464fb8b08",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0292",
+      "title": "the gospel of exposing darkness",
+      "path": "the-gospel-of-exposing-darkness.html",
+      "format": "HTML",
+      "bytes": 159240,
+      "blob_sha": "4bd5daba0c7f3f7137234830368f12b9e315eb5c",
+      "category": "Gospel / theological candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0293",
+      "title": "the paradox of protection the witness and the divine reckoning",
+      "path": "the-paradox-of-protection-the-witness-and-the-divine-reckoning.html",
+      "format": "HTML",
+      "bytes": 65945,
+      "blob_sha": "f20bf3c320403d0f55cfe4f8e7019155978fdcd2",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0294",
+      "title": "the witness remains complete original text",
+      "path": "the-witness-remains-complete-original-text.txt",
+      "format": "Plain text",
+      "bytes": 109503,
+      "blob_sha": "1b5b9073654ae804ac7e12c65559d802f380c571",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0295",
+      "title": "the witness remains full html publication",
+      "path": "the-witness-remains-full-html-publication.html",
+      "format": "HTML",
+      "bytes": 136254,
+      "blob_sha": "0220a2781db38094a3230f1f2e9a956ad60e9e8a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0296",
+      "title": "the witness remains gospels prophetic narratives",
+      "path": "the-witness-remains-gospels-prophetic-narratives.html",
+      "format": "HTML",
+      "bytes": 115424,
+      "blob_sha": "ecdb35c3aad8db5e4bdf3058d387aebc78310d25",
+      "category": "Prophetic candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0297",
+      "title": "catalogue",
+      "path": "the-witness-remains-ministry/catalogue.html",
+      "format": "HTML",
+      "bytes": 5641,
+      "blob_sha": "b29242554b1f140267273ab6e12c657a57f8343a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0298",
+      "title": "contact",
+      "path": "the-witness-remains-ministry/contact.html",
+      "format": "HTML",
+      "bytes": 2770,
+      "blob_sha": "28625b9564ac3729b6940863927e31216a8c7d8f",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0299",
+      "title": "horizon",
+      "path": "the-witness-remains-ministry/horizon.html",
+      "format": "HTML",
+      "bytes": 3599,
+      "blob_sha": "489f270fbdd5ea90fc7cf786e851ebbb702a52f3",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0300",
+      "title": "index",
+      "path": "the-witness-remains-ministry/index.html",
+      "format": "HTML",
+      "bytes": 4673,
+      "blob_sha": "ffd79c0e69e2cd4f3a7baa68b84174459eb1da91",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0301",
+      "title": "library",
+      "path": "the-witness-remains-ministry/library.html",
+      "format": "HTML",
+      "bytes": 2274,
+      "blob_sha": "702f59e7a8956dc217c964eb83abcbfdbb42eac2",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0302",
+      "title": "press",
+      "path": "the-witness-remains-ministry/press.html",
+      "format": "HTML",
+      "bytes": 2907,
+      "blob_sha": "1d8dabb3f39feb8c98b6f6d8cc6a43814f327de7",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0303",
+      "title": "record",
+      "path": "the-witness-remains-ministry/record.html",
+      "format": "HTML",
+      "bytes": 7667,
+      "blob_sha": "4decbaadd35ddc54d4c15a1250c5ee43a98e5710",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0304",
+      "title": "witness",
+      "path": "the-witness-remains-ministry/witness.html",
+      "format": "HTML",
+      "bytes": 4707,
+      "blob_sha": "952e579faa1c874b7b77bdc2118ab1c08cd3da11",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0305",
+      "title": "work",
+      "path": "the-witness-remains-ministry/work.html",
+      "format": "HTML",
+      "bytes": 2333,
+      "blob_sha": "a389c5f5e908bd88d0c68c8ac804ebec2b8c4eba",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0306",
+      "title": "the witness remains",
+      "path": "the-witness-remains.html",
+      "format": "HTML",
+      "bytes": 1294,
+      "blob_sha": "92b70611f098e61c5557312ffa8d0d3cede4499c",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0307",
+      "title": "witness remains archive transcription october 2026",
+      "path": "witness-remains-archive-transcription-october-2026.html",
+      "format": "HTML",
+      "bytes": 136254,
+      "blob_sha": "0220a2781db38094a3230f1f2e9a956ad60e9e8a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    },
+    {
+      "id": "ARC-0308",
+      "title": "witness remains complete publication 20261018",
+      "path": "witness-remains-complete-publication-20261018.html",
+      "format": "HTML",
+      "bytes": 136254,
+      "blob_sha": "0220a2781db38094a3230f1f2e9a956ad60e9e8a",
+      "category": "Witness / testimony candidate",
+      "audit_status": "Path and file metadata discovered from recursive repository tree; content not yet individually inspected; duplicate relationship not resolved."
+    }
+  ]
+}
