@@ -9660,3 +9660,16 @@ Begin forwarded message:
 - Inventory attachments separately and verify actual file preservation before describing them as archived.
 
 **Coverage conclusion:** the four quarterly searches were completed through every continuation token returned by Gmail in this run. They identify 108 distinct institutional/public-service candidate threads in the returned 2025 search results. This does not mean all 2025 correspondence was found, because screening is heuristic and Gmail search/filtering limitations remain.
+
+
+## Observed response-status examples in the preserved sample
+
+The following classifications are limited to the complete Gmail threads retrieved for this batch:
+
+- **AFCA — CRM:00805000001589 (`195821e305f1178c`): substantive procedural response.** AFCA wrote on 10 March 2025 that the material then held was insufficient to lodge a complaint and directed the sender to its complaint process and the financial firm's internal dispute-resolution pathway. The sender replied on 13 March and sent a further follow-up on 15 May. A delivery failure for one copied recipient (Amnesty International's legal address) is recorded separately. The AFCA message is not a merits determination and does not establish that AFCA investigated or rejected the underlying financial dispute.
+- **Administrative Review Tribunal — matter 2024/7082 (`194cf622471888d4`): substantive procedural enquiry followed by sender responses.** A Tribunal Officer asked whether the scheduled Legal Aid meeting had occurred and whether representation might be available before the matter was relisted. The sender replied and followed up. Delivery failures to an incorrectly addressed ICAC domain are separate from the Tribunal exchange. The thread does not itself establish the eventual listing outcome.
+- **NCAT — “Your Message Has Been Received” (`19575cff4f1487e7`): acknowledgement only.** The incoming message is a receipt acknowledgement; the sender replied. No merits determination is established by this thread.
+- **AFCA — case 10-25-8479 (`19563ad69f3c3f6f`): case-reference/receipt communication and sender follow-up.** A case reference appears in the incoming subject, followed by a sent response. This is not, by itself, a substantive resolution.
+- **NSW Trustee and Guardian — compensation information request (`19563e1d7ab402cb`): substantive information request followed by multiple sender replies.** The thread shows an incoming request for information and four sent responses on 5 March. No subsequent substantive incoming response is visible in the retrieved thread; classify as “follow-up outstanding in this thread”, not as proof of agency-wide non-response.
+
+No “unanswered” label is assigned merely because a sampled conversation contains no reply. Cross-thread matching by reference number, subject, recipient and date is still required before a request can be classified as unanswered or unresolved across the mailbox.
