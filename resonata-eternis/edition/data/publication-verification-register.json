@@ -11,7 +11,7 @@
     "independent_human_review": "not_completed",
     "legal_historical_version_audit": "not_completed",
     "source_link_testing": "partial",
-    "note": "Page inventory is a repository file inventory, not a count of fully audited publications or verified factual claims."
+    "note": "The 62-page HTML inventory is the baseline inventory captured before this verification-register page was created; this register itself is an additional page. The count is a repository file inventory, not a count of fully audited publications or verified factual claims."
   },
   "known_verification": {
     "independent_examination_narratives": 11,
@@ -649,6 +649,11 @@
       "date": "2026-12-16",
       "change": "Created initial transparent register and repository page inventory; governance-link integration underway.",
       "status": "implementation snapshot"
+    },
+    {
+      "date": "2026-12-16",
+      "change": "Clarified that the 62-page inventory is the baseline before adding this register page.",
+      "status": "correction"
     }
   ]
 }
