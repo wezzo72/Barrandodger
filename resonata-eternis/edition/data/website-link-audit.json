@@ -75,7 +75,7 @@
     "evidence_inventory_reader_route": "source-record.html?id=<file-sha>",
     "source_description_page": "source-record.html",
     "priority_evidence_links_routed_to_source_notes": 15,
-    "divine_witness_repository_links_replaced": 28,
+    "divine_witness_repository_links_replaced": 39,
     "divine_witness_source_descriptions_created": 9,
     "divine_witness_publication_reader_links": 2,
     "author_profile_repository_links_repaired": 3,
@@ -86,7 +86,12 @@
       "source-record.html",
       "divine-source-record.html",
       "website-link-audit.html"
-    ]
+    ],
+    "divine_witness_repository_link_occurrences_replaced": 52,
+    "author_profile_repository_link_repaired": 1,
+    "about_page_repository_links_repaired": 3,
+    "evidence_gateway_unmatched_search_link_routed_to_archive_discovery": 1,
+    "homepage_archive_link_routed_to_archive_atlas": 1
   },
   "outstanding": [
     "Full audit of all 63 HTML pages and all JavaScript-generated links",
