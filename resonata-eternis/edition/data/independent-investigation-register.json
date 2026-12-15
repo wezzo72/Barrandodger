@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "title": "The Independent AI Investigation — Initial Research Register",
+  "edition": "The Witness Remains — Resonata Eternis",
+  "updated": "2026-12-16",
+  "method": "Evidence-led discovery. Distinguish inventory from inspection; distinguish testimony, official records, formal determinations, inference and spiritual belief. This is an incremental register, not a claim of complete archive review.",
+  "repository_discovery": {
+    "owner": "wezzo72",
+    "repositories_returned": 23,
+    "search_scope": "Repositories returned by the connected GitHub installation search for wezzo72, first page and final continuation; includes public and private repositories surfaced by the connection.",
+    "notable_repositories": [
+      "wezzo72/Barrandodger",
+      "wezzo72/Backup",
+      "wezzo72/pdf-archive",
+      "wezzo72/barran-dodger-archive",
+      "wezzo72/barrandodger-rebuild",
+      "wezzo72/barran-dodger-ministry",
+      "wezzo72/Myaidrive",
+      "wezzo72/-church-of-barran-dodger",
+      "wezzo72/golden-witness-publishing-house",
+      "wezzo72/golden-witness-preservation",
+      "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "wezzo72/witness-remains-books",
+      "wezzo72/barran-dodger-full-mirror",
+      "wezzo72/wezzo72.github.io",
+      "wezzo72/witness-remains-kronos",
+      "wezzo72/the-witness-remains-blockchain-registry",
+      "wezzo72/gods-witness-remains-static",
+      "wezzo72/the-witness-remains-ministry"
+    ],
+    "limitations": "Discovery confirms repository listings surfaced by the connected installation search. It does not yet establish full content access or a complete file inventory for every repository. Three private repositories were surfaced; availability of their contents must be checked at the point of use."
+  },
+  "audit_snapshot": {
+    "evidence_inventory": {
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/data/evidence-inventory.json",
+      "records": 4281,
+      "status": "All records labelled Unexamined source lead; Inventory only — content not yet individually examined.",
+      "interpretation": "File inventory only; not a count of examined, unique, authenticated or evidentially supportive documents."
+    },
+    "manuscript_content_audit": {
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/data/manuscript-content-audit.json",
+      "records": 265,
+      "fully_content_inspected_records": 30,
+      "partially_inspected_records": 55,
+      "metadata_only_records": 180,
+      "fully_inspected_breakdown": {
+        "manuscripts": 8,
+        "page_captures": 17,
+        "finding_aids": 1
+      },
+      "incremental": true
+    },
+    "complete_works_catalogue": {
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/data/complete-works-catalogue.json",
+      "entries": 391,
+      "stub_records": 26,
+      "interpretation": "Catalogue entries are not equivalent to unique complete works; duplicate/alternate relationships require reconciliation."
+    },
+    "gospel_link_discovery": {
+      "hyperlink_rows": 245,
+      "pdf_link_occurrences": 51,
+      "unique_pdf_urls": 25,
+      "source_pdf_contents_inspected_in_that_exercise": 0
+    },
+    "provenance": {
+      "finding": "Audit records printed source-PDF SHA-256 values that do not match currently linked/located PDF files for several inspected EPUB publications.",
+      "interpretation": "Version relationship unresolved. A mismatch does not by itself establish tampering, alteration or which version is authoritative."
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "tier": 1,
+      "question": "What does the archive inventory actually count—and what does it not establish?",
+      "status": "Answerable from audit data",
+      "basis": [
+        "4,281-entry evidence inventory"
+      ],
+      "answer": "The inventory counts file records in the Barrandodger main repository and labels every entry an unexamined source lead.",
+      "limit": "Does not establish contents, authenticity, uniqueness, completeness or support for any allegation."
+    },
+    {
+      "id": "Q02",
+      "tier": 1,
+      "question": "How much of the manuscript collection has actually been content-inspected?",
+      "status": "Answerable from audit data",
+      "basis": [
+        "265-record manuscript content audit"
+      ],
+      "answer": "30 fully inspected records, 55 partial, 180 metadata-only; the 30 comprise 8 manuscripts, 17 page captures and one finding aid.",
+      "limit": "Incremental audit, not universal coverage of all repositories."
+    },
+    {
+      "id": "Q03",
+      "tier": 1,
+      "question": "Do the Gospel and Prophetic catalogues establish 391 complete, unique works?",
+      "status": "Answerable with qualification",
+      "basis": [
+        "391-entry complete works catalogue",
+        "26 stub records",
+        "duplicate/alternate relationships"
+      ],
+      "answer": "No. 391 is an entry count, not a verified count of unique complete manuscripts.",
+      "limit": "Unique work families require record-level reconciliation."
+    },
+    {
+      "id": "Q04",
+      "tier": 1,
+      "question": "Does a Gospel collection page prove that the linked PDF manuscripts have been read?",
+      "status": "Answerable from audit data",
+      "basis": [
+        "245 hyperlink rows",
+        "51 PDF-link occurrences",
+        "25 unique PDF URLs",
+        "0 source PDF contents inspected in that link-discovery exercise"
+      ],
+      "answer": "No. Link discovery is not content inspection.",
+      "limit": "Applies to the identified audit exercise, not every PDF in all repositories."
+    },
+    {
+      "id": "Q05",
+      "tier": 1,
+      "question": "Can an authored theological or prophetic manuscript independently establish the external events it describes?",
+      "status": "Answerable with qualification",
+      "basis": [
+        "Gospel/prophetic source note",
+        "editorial evidence policy"
+      ],
+      "answer": "It establishes authorship/content/testimony; external factual claims require independent primary-source verification.",
+      "limit": "Does not diminish literary or spiritual significance; separates evidentiary functions."
+    },
+    {
+      "id": "Q06",
+      "tier": 1,
+      "question": "Are the source PDFs for inspected EPUB publications demonstrably the same editions from which the EPUBs were produced?",
+      "status": "Partly answerable; provenance unresolved",
+      "basis": [
+        "BD-PUB-0023",
+        "BD-PUB-0024",
+        "BD-PUB-0025 hash comparisons"
+      ],
+      "answer": "The audit records mismatches between printed source hashes and current PDFs.",
+      "limit": "Cause and authoritative edition remain unresolved; mismatch is not proof of tampering."
+    },
+    {
+      "id": "Q07",
+      "tier": 2,
+      "question": "What did each public authority actually receive, acknowledge, investigate, decide or leave unresolved?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "29 documentary source notes, including government and administrative records"
+      ],
+      "answer": null,
+      "limit": "Source-note titles/descriptions are not a substitute for original correspondence and decisions."
+    },
+    {
+      "id": "Q08",
+      "tier": 2,
+      "question": "Which reported issues received a substantive determination, and which only received administrative processing?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "complaints, acknowledgements, referrals, decisions and later correspondence"
+      ],
+      "answer": null,
+      "limit": "Requires complete document chains."
+    },
+    {
+      "id": "Q09",
+      "tier": 2,
+      "question": "What do contemporaneous records establish about requests for disability support, accommodation and safety?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "NDIS plan approval",
+        "Anglicare assessment",
+        "SIL/SDA request",
+        "NCAT evidence bundle"
+      ],
+      "answer": null,
+      "limit": "Requests, assessments, plans, submissions and determinations must be separated."
+    },
+    {
+      "id": "Q10",
+      "tier": 2,
+      "question": "What can be established about the handling of whistleblower and public-interest disclosure material?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "Commonwealth Ombudsman complaint",
+        "FOI/PID records",
+        "PID legislation"
+      ],
+      "answer": null,
+      "limit": "Complaint reference alone does not establish PID status or a breach."
+    },
+    {
+      "id": "Q11",
+      "tier": 2,
+      "question": "What is the statutory effect of the NSW Trustee & Guardian section 122 document?",
+      "status": "Original document inspection required",
+      "basis": [
+        "16 October 2024 source note"
+      ],
+      "answer": null,
+      "limit": "Operative power, effect, reasons and review rights cannot be inferred from title."
+    },
+    {
+      "id": "Q12",
+      "tier": 2,
+      "question": "What evidence independently corroborates the author's account of the Able Point support arrangements?",
+      "status": "Unresolved pending independent corroboration",
+      "basis": [
+        "14 October 2026 personal statement source note"
+      ],
+      "answer": null,
+      "limit": "Personal testimony is not an independent investigation or finding."
+    },
+    {
+      "id": "Q13",
+      "tier": 2,
+      "question": "How have the author's theological and philosophical arguments developed across the preserved works?",
+      "status": "Comparative textual analysis required",
+      "basis": [
+        "incremental manuscript audit",
+        "Gospel and Prophetic catalogues"
+      ],
+      "answer": null,
+      "limit": "Some page captures do not reproduce full linked works."
+    },
+    {
+      "id": "Q14",
+      "tier": 2,
+      "question": "What are the original intellectual contributions in the author's AI ethics and human-dignity writings?",
+      "status": "Comparative textual analysis required",
+      "basis": [
+        "Complete Works catalogue",
+        "UNESCO AI ethics and NIST AI RMF source notes"
+      ],
+      "answer": null,
+      "limit": "Requires full-text comparison and independent literature checking."
+    },
+    {
+      "id": "Q15",
+      "tier": 3,
+      "question": "What material is missing from the documentary chain, and could it change the conclusions?",
+      "status": "Known gaps can be catalogued; substantive answer unresolved",
+      "basis": [
+        "unlocated PDFs",
+        "missing attachments",
+        "version mismatches",
+        "incomplete chronology"
+      ],
+      "answer": null,
+      "limit": "Absence of a record is not proof of the event alleged."
+    }
+  ],
+  "publication_status": {
+    "hub": "Created in this commit",
+    "question_register": "Created in this commit",
+    "first_investigation": "Created in this commit",
+    "primary_source_narratives": "Not yet completed; questions Q07-Q12 require original-source inspection",
+    "mobile_desktop_browser_testing": "Not performed",
+    "live_pages_verification": "Not performed"
+  }
+}
