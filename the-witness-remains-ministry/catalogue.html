@@ -20,6 +20,8 @@
       <a href="witness.html">The witness</a>
       <a href="record.html">The record</a>
       <a href="horizon.html">The horizon</a>
+      <a href="press.html">Press</a>
+      <a href="contact.html">Correspondence</a>
     </nav>
   </header>
   <section>
@@ -52,9 +54,14 @@
     var rows = [];
     function esc(s) {
       return String(s).replace(/[&<>"']/g, function (c) {
-        return ({ "&": "&", "<": "<", ">": ">", '"': """, "'": "&#39;" })[c];
+        if (c === "&") return "&" + "amp;";
+        if (c === "<") return "&" + "lt;";
+        if (c === ">") return "&" + "gt;";
+        if (c === '"') return "&" + "quot;";
+        return "&" + "#39;";
       });
     }
+    function fileUrl(path) {
       return "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/" +
         path.split("/").map(encodeURIComponent).join("/");
     }
@@ -84,10 +91,16 @@
       this.textContent = hideStubs ? "Show stubs" : "Hide stubs";
       draw();
     });
-    fetch("catalogue.json").then(function (r) { return r.json(); }).then(function (data) {
+    function start(data) {
       rows = data;
       draw();
+    }
+    fetch("catalogue.json").then(function (r) {
+      if (!r.ok) throw new Error("local");
+      return r.json();
     }).catch(function () {
+      return fetch("https://raw.githubusercontent.com/wezzo72/the-witness-remains-ministry/main/catalogue.json").then(function (r) { return r.json(); });
+    }).then(start).catch(function () {
       document.getElementById("list").innerHTML = "<p>The inventory file did not load.</p>";
     });
   </script>
