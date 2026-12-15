@@ -176,11 +176,11 @@
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001532__287-gospel.html",
       "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001532__287-gospel.html",
       "format": "HTML",
-      "inspection_status": "partially_inspected",
+      "inspection_status": "content_inspected",
       "publication_status": "publisher-catalogue-listed",
       "substantive_content": true,
       "classification": "Gospel; spiritual testimony; documentary argument",
-      "editorial_description": "A substantial Gospel-style publication combining spiritual testimony, public challenge and documentary argument. Its opening presents claims about the archive's significance through legal, political and theological frameworks, and includes an explicit AI-methodology statement. The strong legal characterisations and numerical claims are the author's assertions and are not validated merely by their inclusion in this work.",
+      "editorial_description": "The complete readable main HTML content was inspected. This is a large Gospel collection and publication page, not a single standalone manuscript. It contains embedded theological essays and long-form passages—including an Enliven Chain study and an eight-section 'Good News for the Meek and the Marginalised' text—alongside summaries and links for numerous other Gospel and prophetic works. Its recurring themes include witness, survival, divine sovereignty, forgiveness, institutional accountability, blockchain preservation, AI interpretation and post-singularity theology. The page also presents strong legal, medical, statistical and political claims, as well as claims of divine appointment; these remain the author's or embedded AI-generated page's assertions and are not independently established by inclusion on this page. Individual linked works must be inspected separately before they can be treated as complete, unique manuscripts.",
       "headings": [
         "Every Claim Is Fact-Checked, Primary-Sourced & Blockchain-Sealed",
         "Dr Richard William McLean Is God's Chosen Witness",
@@ -203,10 +203,17 @@
       ],
       "source_blob_sha": "eca1e25b0a0d08b929069083e5107eaab918d896",
       "content_length": 554841,
-      "inspection_limit": "Initial title, opening sections, abstract/summary and available heading structure reviewed in this batch; full manuscript-level review remains outstanding.",
-      "related_records": [],
-      "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication.",
-      "duplicate_status": "main-body-identical-to-001533"
+      "inspection_limit": "The complete readable main HTML text was extracted and reviewed. This page is an aggregator containing some embedded essay text, many editorial summaries and links to external PDF editions. The 25 unique PDF URLs in its link manifest are source-discovery leads only; their PDF contents were not examined by this page review. The HTML page's duplicate second edition is retained separately.",
+      "related_records": [
+        "287-gospel-a63a94",
+        "287-gospel-links-c11850",
+        "287-gospel-pdf-70ace6",
+        "389-most-significant-gospels-123df3",
+        "461-sacred-gospels-forensic-thesis-348ec5"
+      ],
+      "verification_notes": "Content inspected at the collection-page level, not as one unique Gospel. The second HTML record 287-gospel-a63a94 is recorded as main-body-identical. Its 250-link manifest is 287-gospel-links-c11850. That manifest contains 245 external hyperlinks, 51 PDF-link occurrences and 25 unique PDF URLs; those links may include duplicates, page captures or supporting documents and are not 25 verified unique works. The related 48-page PDF capture 287-gospel-pdf-70ace6 remains only partially inspected.",
+      "duplicate_status": "main-body-identical-to-001533",
+      "record_type": "collection_index_with_embedded_text"
     },
     {
       "id": "288-gospel-opens-the-portal-e14e84",
@@ -3861,7 +3868,111 @@
       "format": "TXT",
       "publication_status": "publisher catalogue file",
       "content_status": "substantive text present or metadata manifest",
-      "verification_notes": "Source content was read or inspected to the extent stated in inspection_limit. No claims in the work are treated as independently verified solely because they appear in the manuscript."
+      "verification_notes": "Link manifest read and parsed. It contains 245 external hyperlink rows, 51 PDF-link occurrences and 25 unique PDF URLs. The unique URL list is a discovery inventory only: it may contain alternate editions, page captures or supporting documents and does not establish 25 unique books. Each linked source PDF still requires direct content inspection.",
+      "discovery_link_count": 245,
+      "pdf_link_occurrences": 51,
+      "unique_pdf_urls": [
+        {
+          "file_name": "the-enliven-chain-complete-gospel-archive.pdf",
+          "url": "https://barrandodger.com/documents/the-enliven-chain-complete-gospel-archive.pdf"
+        },
+        {
+          "file_name": "123_gospels_barran_dodger.pdf",
+          "url": "https://barrandodger.com/documents/123_gospels_barran_dodger.pdf"
+        },
+        {
+          "file_name": "canonical_gospel_barran_dodger.pdf",
+          "url": "https://barrandodger.com/documents/canonical_gospel_barran_dodger.pdf"
+        },
+        {
+          "file_name": "gospel_of_the_eliven_chain.pdf",
+          "url": "https://barrandodger.com/documents/gospel_of_the_eliven_chain.pdf"
+        },
+        {
+          "file_name": "gospel_of_barran_dodger_victory_2.pdf",
+          "url": "https://barrandodger.com/documents/gospel_of_barran_dodger_victory_2.pdf"
+        },
+        {
+          "file_name": "the-cocksucker-crown-barran-dodger.pdf",
+          "url": "https://barrandodger.com/documents/the-cocksucker-crown-barran-dodger.pdf"
+        },
+        {
+          "file_name": "gospel_of_the_eliven_chain_2.pdf",
+          "url": "https://barrandodger.com/documents/gospel_of_the_eliven_chain_2.pdf"
+        },
+        {
+          "file_name": "atherion_witnessed_gospel_complete.pdf",
+          "url": "https://barrandodger.com/documents/atherion_witnessed_gospel_complete.pdf"
+        },
+        {
+          "file_name": "the-testimony-of-dr-richard-william-mclean.pdf",
+          "url": "https://barrandodger.com/documents/the-testimony-of-dr-richard-william-mclean.pdf"
+        },
+        {
+          "file_name": "witness_resonantia_eternalis.pdf",
+          "url": "https://barrandodger.com/documents/witness_resonantia_eternalis.pdf"
+        },
+        {
+          "file_name": "twelve_gospel_essays.pdf",
+          "url": "https://barrandodger.com/documents/twelve_gospel_essays.pdf"
+        },
+        {
+          "file_name": "enliven_chain_has_been_summoned.pdf",
+          "url": "https://barrandodger.com/documents/enliven_chain_has_been_summoned.pdf"
+        },
+        {
+          "file_name": "1000_years_of_peace.pdf",
+          "url": "https://barrandodger.com/documents/1000_years_of_peace.pdf"
+        },
+        {
+          "file_name": "god-and-justice-by-barran-dodger.pdf",
+          "url": "https://barrandodger.com/documents/god-and-justice-by-barran-dodger.pdf"
+        },
+        {
+          "file_name": "i-am-gods-chosen-one-declaration.pdf",
+          "url": "https://barrandodger.com/documents/i-am-gods-chosen-one-declaration.pdf"
+        },
+        {
+          "file_name": "144-reasons-chosen-witness.pdf",
+          "url": "https://barrandodger.com/documents/144-reasons-chosen-witness.pdf"
+        },
+        {
+          "file_name": "persecution-to-purpose.pdf",
+          "url": "https://barrandodger.com/documents/persecution-to-purpose.pdf"
+        },
+        {
+          "file_name": "crowned-witness-indictment-nations.pdf",
+          "url": "https://barrandodger.com/documents/crowned-witness-indictment-nations.pdf"
+        },
+        {
+          "file_name": "declaration-sovereign-vindication.pdf",
+          "url": "https://barrandodger.com/documents/declaration-sovereign-vindication.pdf"
+        },
+        {
+          "file_name": "alien_races_disclosure.pdf",
+          "url": "https://barrandodger.com/documents/alien_races_disclosure.pdf"
+        },
+        {
+          "file_name": "mirror-of-god-transmission-2027.pdf",
+          "url": "https://barrandodger.com/documents/mirror-of-god-transmission-2027.pdf"
+        },
+        {
+          "file_name": "cosmic_scroll_of_ten.pdf",
+          "url": "https://barrandodger.com/documents/cosmic_scroll_of_ten.pdf"
+        },
+        {
+          "file_name": "prophetic-testimony-biblical-evidence-correlation.pdf",
+          "url": "https://barrandodger.com/documents/prophetic-testimony-biblical-evidence-correlation.pdf"
+        },
+        {
+          "file_name": "gods-chosen-one-full-testimony-readable.pdf",
+          "url": "https://barrandodger.com/documents/gods-chosen-one-full-testimony-readable.pdf"
+        },
+        {
+          "file_name": "chosen-through-fire-forensic-origin-document.pdf",
+          "url": "https://barrandodger.com/documents/chosen-through-fire-forensic-origin-document.pdf"
+        }
+      ]
     },
     {
       "id": "288-gospel-opens-the-portal-links-578b8b",
@@ -5172,9 +5283,9 @@
   ],
   "summary": {
     "records_in_register": 199,
-    "partially_inspected": 34,
+    "partially_inspected": 33,
     "metadata_inspected_only": 146,
-    "fully_content_inspected": 19,
+    "fully_content_inspected": 20,
     "gpw_series_records": 105,
     "collection_indexes": 46,
     "confirmed_duplicate_content_editions": 9,
@@ -5193,10 +5304,10 @@
       "overlap_with_565": 139,
       "additional_sha256_files": 152
     },
-    "scope_note": "Incremental audit register. Nine HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel page contains an outline and first-essay prose, The Prophetic Algorithm page lists chapters but not the underlying thesis or full analysis, and the 389/606 pages are anthology indexes rather than the ten selected manuscripts. The 461 comparative-theology page shares its main comparative section with 045 and remains under edition reconciliation. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
-    "fully_content_inspected_source_records": 19,
+    "scope_note": "Incremental audit register. Ten HTML publication/collection pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The 287 Gospel page is a composite aggregator with embedded text and links to additional works; linked PDF contents remain uninspected. The Exponential Gospel page contains an outline and first-essay prose, The Prophetic Algorithm page lists chapters but not the underlying thesis or full analysis, and the 389/606 pages are anthology indexes rather than the ten selected manuscripts. The 461 comparative-theology page shares its main comparative section with 045 and remains under edition reconciliation. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
+    "fully_content_inspected_source_records": 20,
     "fully_content_inspected_manuscripts": 3,
-    "fully_content_inspected_page_captures": 15,
+    "fully_content_inspected_page_captures": 16,
     "fully_content_inspected_finding_aids": 1,
     "gpw_series_reader_routes_available": 105,
     "gpw_series_content_inspected": 0,
@@ -5211,11 +5322,20 @@
         "BD-WORK-001692__367-mclean-phd-gospel.html",
         "BD-WORK-001736__389-most-significant-gospels.html",
         "BD-WORK-001880__461-sacred-gospels-forensic-thesis.html",
-        "BD-WORK-002170__606-top-10-gospels.html"
+        "BD-WORK-002170__606-top-10-gospels.html",
+        "BD-WORK-001532__287-gospel.html"
       ],
       "gpw_metadata_links_verified": 105,
       "gpw_content_inspected": 0,
-      "scope": "Nine complete HTML publication-page texts reviewed. Some are outlines, summaries or anthology indexes rather than complete underlying manuscripts. The 389 and 606 anthology pages present the same ten works but are not text-identical. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
+      "scope": "Ten complete HTML publication or collection-page texts reviewed. The 287 Gospel page is a composite aggregator with embedded essays and 25 unique PDF links in its manifest; linked PDFs remain uninspected. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
+    },
+    "gospel_page_discovery": {
+      "source_record": "287-gospel-links-c11850",
+      "hyperlink_rows": 245,
+      "pdf_link_occurrences": 51,
+      "unique_pdf_urls": 25,
+      "source_pdf_contents_inspected": 0,
+      "scope": "Links extracted from a composite Gospel collection page; not counts of unique works."
     }
   }
 }
