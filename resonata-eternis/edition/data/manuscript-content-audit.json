@@ -3304,10 +3304,10 @@
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-002170__606-top-10-gospels.html",
       "source_blob_sha": "80029dc09c6d5543dd9b40185ac6e1b0bef43943",
       "content_length": 407670,
-      "inspection_status": "partially_inspected",
-      "record_type": "editorial ranking / anthology page",
+      "inspection_status": "content_inspected",
+      "record_type": "html_publication_page",
       "classification": "Gospel and prophetic anthology; editorial selection",
-      "editorial_description": "An anthology-style page selecting and ranking ten Gospel/prophetic works, with sections describing each selection and its asserted significance. The opening includes legal and theological characterisations that should be treated as the page's editorial claims, not formal legal determinations or independent assessments. The selected works need individual source review.",
+      "editorial_description": "The complete readable HTML page text was inspected. It is a second publication page for a ten-work anthology ranking Gospel and prophetic titles by asserted legal, theological and civilisational significance. It covers the same ten selected works as the 389 'Most Significant Gospels' page, with the same broad sequence and many overlapping significance statements, but the extracted text differs in download counters, wording and page metadata. The page includes strong legal and medical characterisations, allegations about named people, and assertions of divine or prophetic significance. Those statements are the anthology page's editorial claims, not court findings, clinical determinations or independent verification. The page is a curated index and editorial ranking, not the ten underlying manuscripts.",
       "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
       "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-002170__606-top-10-gospels.html",
       "format": "HTML",
@@ -3316,8 +3316,15 @@
       "duplicate_status": "not assessed",
       "related_works": [],
       "reader_available": true,
-      "inspection_limit": "Title, opening, abstract or visible index content and heading structure reviewed; complete manuscript-level editorial review remains outstanding.",
-      "verification_notes": "No unique-work count is inferred from this file record."
+      "inspection_limit": "Full readable HTML page text reviewed, including all ten ranked entries, their significance statements, links and surrounding page content. The underlying ten source works were not individually verified by this anthology-page review. Comparison with the 389 page confirms a shared anthology structure and same ten titles but non-identical extracted text; exact revision history and unique-work relationship remain unresolved.",
+      "verification_notes": "Content inspected at the HTML anthology-page level. Related to 389-most-significant-gospels-123df3 and its duplicate 001737 record. The main content is not text-identical to the 389 page, although both present the same ten selected works; retain as a related page edition pending exact editorial diff. The second 606 HTML record 606-top-10-gospels-941a0f is main-body-identical to this 002170 edition. The 23-page PDF capture 606-top-10-gospels-pdf-30c1ef is a separate page-capture record, not a unique underlying Gospel.",
+      "related_records": [
+        "389-most-significant-gospels-123df3",
+        "389-most-significant-gospels-6c5a8b",
+        "606-top-10-gospels-941a0f",
+        "606-top-10-gospels-links-37f7a8",
+        "606-top-10-gospels-pdf-30c1ef"
+      ]
     },
     {
       "id": "607-top-ten-gospels-11a195",
@@ -5165,9 +5172,9 @@
   ],
   "summary": {
     "records_in_register": 199,
-    "partially_inspected": 35,
+    "partially_inspected": 34,
     "metadata_inspected_only": 146,
-    "fully_content_inspected": 18,
+    "fully_content_inspected": 19,
     "gpw_series_records": 105,
     "collection_indexes": 46,
     "confirmed_duplicate_content_editions": 9,
@@ -5186,10 +5193,10 @@
       "overlap_with_565": 139,
       "additional_sha256_files": 152
     },
-    "scope_note": "Incremental audit register. Eight HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel page contains an outline and first-essay prose, The Prophetic Algorithm page lists chapters but not the underlying thesis or full analysis, and the Ten Most Significant Prophetic Gospels page is an anthology index rather than the ten selected manuscripts. The comparative-theology section of 461 is identical to the corresponding section of 045, and the relationship remains under edition reconciliation. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
-    "fully_content_inspected_source_records": 18,
+    "scope_note": "Incremental audit register. Nine HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. The Exponential Gospel page contains an outline and first-essay prose, The Prophetic Algorithm page lists chapters but not the underlying thesis or full analysis, and the 389/606 pages are anthology indexes rather than the ten selected manuscripts. The 461 comparative-theology page shares its main comparative section with 045 and remains under edition reconciliation. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
+    "fully_content_inspected_source_records": 19,
     "fully_content_inspected_manuscripts": 3,
-    "fully_content_inspected_page_captures": 14,
+    "fully_content_inspected_page_captures": 15,
     "fully_content_inspected_finding_aids": 1,
     "gpw_series_reader_routes_available": 105,
     "gpw_series_content_inspected": 0,
@@ -5203,11 +5210,12 @@
         "BD-WORK-001534__288-gospel-opens-the-portal.html",
         "BD-WORK-001692__367-mclean-phd-gospel.html",
         "BD-WORK-001736__389-most-significant-gospels.html",
-        "BD-WORK-001880__461-sacred-gospels-forensic-thesis.html"
+        "BD-WORK-001880__461-sacred-gospels-forensic-thesis.html",
+        "BD-WORK-002170__606-top-10-gospels.html"
       ],
       "gpw_metadata_links_verified": 105,
       "gpw_content_inspected": 0,
-      "scope": "Eight complete HTML publication-page texts reviewed. Some are outlines, summaries or anthology indexes rather than complete underlying manuscripts. The comparative-theology section of 461 is identical to the corresponding section of 045; source records remain separate pending full edition reconciliation. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
+      "scope": "Nine complete HTML publication-page texts reviewed. Some are outlines, summaries or anthology indexes rather than complete underlying manuscripts. The 389 and 606 anthology pages present the same ten works but are not text-identical. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 remain metadata-only pending direct content examination."
     }
   }
 }
