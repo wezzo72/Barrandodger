@@ -4933,6 +4933,10 @@
       "overlap_with_565": 139,
       "additional_sha256_files": 152
     },
-    "scope_note": "Incremental audit register. PDF page captures are distinguished from complete underlying manuscripts; only the specific extracted files marked content_inspected were fully read."
+    "scope_note": "Incremental audit register. PDF page captures are distinguished from complete underlying manuscripts; only the specific extracted files marked content_inspected were fully read.",
+    "fully_content_inspected_source_records": 10,
+    "fully_content_inspected_manuscripts": 3,
+    "fully_content_inspected_page_captures": 6,
+    "fully_content_inspected_finding_aids": 1
   }
 }
