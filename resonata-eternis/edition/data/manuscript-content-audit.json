@@ -4347,6 +4347,144 @@
       "reader_available": true,
       "inspection_limit": "Header, declared link count and representative destinations reviewed; not a manuscript reading.",
       "verification_notes": "The underlying linked page or PDF requires separate inspection."
+    },
+    {
+      "id": "the-prophecy-part1-7b08a7",
+      "title": "The Prophecy of the One They Tried to Erase — Part I",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_path": "02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-004859__THE-PROPHECY-part1.txt",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-004859__THE-PROPHECY-part1.txt",
+      "format": "TXT",
+      "source_blob_sha": "7b08a70b835abdcfd7de900d64957378cb3dd573",
+      "content_length": 13595,
+      "inspection_status": "partially_inspected",
+      "record_type": "prophetic_testimony_component",
+      "classification": "prophetic narrative; first-person testimony; allegations",
+      "publication_status": "publisher catalogue file",
+      "content_status": "partial text review",
+      "editorial_description": "The first segment of a 21-section first-person prophetic narrative, covering the survival theme and sections I–XIV. It includes allegations about surveillance, audio harassment, institutional conduct and family conflict. The author identifies a black-budget claim as an allegation; the later complete edition also explicitly describes the narrative as fictional prophecy and asks readers to examine rather than assume its conclusions. This file is a component part, not a separate unique book.",
+      "duplicate_status": "component of the complete 21-section edition the-prophecy-of-the-one-they-tried-to-erase-a773be",
+      "related_works": [
+        "the-prophecy-of-the-one-they-tried-to-erase-a773be"
+      ],
+      "reader_available": true,
+      "inspection_limit": "Opening, section headings and selected passages reviewed; full content review not completed.",
+      "verification_notes": "The narrative is catalogued as testimony and interpretation. Allegations within it are not treated as independently established facts."
+    },
+    {
+      "id": "the-prophecy-part2-f513bf",
+      "title": "The Prophecy of the One They Tried to Erase — Part II",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_path": "02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-004860__THE-PROPHECY-part2.txt",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-004860__THE-PROPHECY-part2.txt",
+      "format": "TXT",
+      "source_blob_sha": "f513bfb0d3e43849195d42461905558df4e825ba",
+      "content_length": 7614,
+      "inspection_status": "partially_inspected",
+      "record_type": "prophetic_testimony_component",
+      "classification": "prophetic narrative; institutional inventory; documentary reflection",
+      "publication_status": "publisher catalogue file",
+      "content_status": "partial text review",
+      "editorial_description": "The second segment of the 21-section prophecy, containing sections XV–XXI. It includes an institutional/entity inventory and explicitly states that inclusion of agencies or organisations in an archive does not itself prove wrongdoing, conspiracy, corruption, liability or agreement with the narrator's interpretation. It also frames institutional chains as documentary relationships, not proof of a common conspiracy. This is a component part of the complete work, not a separate book.",
+      "duplicate_status": "component of the complete 21-section edition the-prophecy-of-the-one-they-tried-to-erase-a773be",
+      "related_works": [
+        "the-prophecy-of-the-one-they-tried-to-erase-a773be"
+      ],
+      "reader_available": true,
+      "inspection_limit": "Opening, section headings and selected passages reviewed; full content review not completed.",
+      "verification_notes": "The narrative is catalogued as testimony and interpretation. Allegations within it are not treated as independently established facts."
+    },
+    {
+      "id": "the-prophecy-7273fb",
+      "title": "The Prophecy of the One They Tried to Erase — incomplete assembly",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_path": "02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-004861__THE-PROPHECY.txt",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-004861__THE-PROPHECY.txt",
+      "format": "TXT",
+      "source_blob_sha": "7273fbd4a7b951a330f8d1c12067a9aa34de0158",
+      "content_length": 14913,
+      "inspection_status": "partially_inspected",
+      "record_type": "incomplete_manuscript_assembly",
+      "classification": "prophetic narrative; incomplete assembly",
+      "publication_status": "publisher catalogue file",
+      "content_status": "partial text review",
+      "editorial_description": "An incomplete assembly beginning with sections I–XIV and replacing the remaining sections XV–XXI with a bracketed summary placeholder, followed by a notice that the full text continues elsewhere. It must not be presented as the complete prophecy. The complete 21-section text is separately present as BD-WORK-009007.",
+      "duplicate_status": "incomplete assembly related to complete work the-prophecy-of-the-one-they-tried-to-erase-a773be",
+      "related_works": [
+        "the-prophecy-of-the-one-they-tried-to-erase-a773be"
+      ],
+      "reader_available": true,
+      "inspection_limit": "Opening, section headings and selected passages reviewed; full content review not completed.",
+      "verification_notes": "The narrative is catalogued as testimony and interpretation. Allegations within it are not treated as independently established facts."
+    },
+    {
+      "id": "the-prophecy-of-the-one-they-tried-to-erase-a773be",
+      "title": "The Prophecy of the One They Tried to Erase",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_path": "02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-009007__THE PROPHECY OF THE ONE THEY TRIED TO ERASE  .txt",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-009007__THE%20PROPHECY%20OF%20THE%20ONE%20THEY%20TRIED%20TO%20ERASE%20%20.txt",
+      "format": "TXT",
+      "source_blob_sha": "a773be963301dc35b63fe6fb3aac65d513c022fe",
+      "content_length": 26416,
+      "inspection_status": "content_inspected",
+      "record_type": "complete_prophetic_narrative",
+      "classification": "prophetic narrative; first-person testimony; spiritual interpretation",
+      "publication_status": "publisher catalogue file",
+      "content_status": "full text read",
+      "editorial_description": "A complete 21-section first-person prophetic narrative organised around survival, allegations of surveillance and institutional harm, family conflict, faith, videos and AI-assisted comparison, preservation of records, institutional inventories and the archive as witness. The text repeatedly frames disputed claims as allegations, calls the prophecy a fictional narrative, and states that names in the institutional inventory do not prove wrongdoing or conspiracy. It explicitly asks readers to examine documents, chronology, videos, transcripts, missing data and institutional responses rather than accept a predetermined conclusion. The closing theological interpretation is presented as the author's faith. This is a complete spiritual-literary testimony, not an independent finding that its allegations are true.",
+      "duplicate_status": "canonical complete 21-section text; related to part1, part2 and incomplete assembly",
+      "related_works": [
+        "the-prophecy-part1-7b08a7",
+        "the-prophecy-part2-f513bf",
+        "the-prophecy-7273fb"
+      ],
+      "reader_available": true,
+      "inspection_limit": "Full 26,416-character TXT file read in this batch; linked video and referenced source documents were not independently verified.",
+      "verification_notes": "The narrative is catalogued as testimony and interpretation. Allegations within it are not treated as independently established facts."
+    },
+    {
+      "id": "the-complete-literary-spiritual-prophetic-political-and-forensic-works-of-barran-c97d33",
+      "title": "The Complete Literary, Spiritual, Prophetic, Political and Forensic Works of Barran Dodger — unfinished catalogue draft",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_path": "02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-008947__The Complete Literary, Spiritual, Prophetic, Political and Forensic Works of Barran Dodger.txt",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-008947__The%20Complete%20Literary%2C%20Spiritual%2C%20Prophetic%2C%20Political%20and%20Forensic%20Works%20of%20Barran%20Dodger.txt",
+      "format": "TXT",
+      "source_blob_sha": "c97d333d67d63ca310e64b15f6df0c1278de0d2c",
+      "content_length": 363851,
+      "inspection_status": "partially_inspected",
+      "record_type": "unfinished_master_catalogue_draft",
+      "classification": "catalogue/finding aid draft — not a Gospel or prophetic manuscript",
+      "publication_status": "publisher catalogue file",
+      "content_status": "partial text review",
+      "editorial_description": "An unfinished master publishing catalogue that explicitly restarts numbering at Catalogue No. 001 and says the register is incomplete. It sets a useful audit method: exact title and source path, distinguish unique works from duplicates and alternate editions, and mark unestablished information rather than inventing it. It reports an account-wide repository discovery and begins a 168-entry sequence, with notes on provenance, file formats, page counts and outstanding content review. It is a valuable secondary discovery and reconciliation source, but it is not a separate spiritual work and its unfinished records must not be treated as verified catalogue conclusions.",
+      "duplicate_status": "not a unique manuscript; working register/finding aid",
+      "related_works": [],
+      "reader_available": true,
+      "inspection_limit": "Opening, section headings and selected passages reviewed; full content review not completed.",
+      "verification_notes": "The narrative is catalogued as testimony and interpretation. Allegations within it are not treated as independently established facts."
+    },
+    {
+      "id": "elivenchain-de8d85",
+      "title": "ElivenChain",
+      "source_repository": "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "source_path": "02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-005389__ElivenChain.epub",
+      "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/02_PROPHETIC_NARRATIVES_AND_SCROLLS/BD-WORK-005389__ElivenChain.epub",
+      "format": "EPUB",
+      "source_blob_sha": null,
+      "content_length": 210486,
+      "inspection_status": "metadata_inspected_only",
+      "record_type": "epub_source_edition",
+      "classification": "prophetic/spiritual work — content pending EPUB extraction",
+      "publication_status": "publisher catalogue file",
+      "content_status": "metadata only",
+      "editorial_description": "The publisher catalogue lists an EPUB edition titled ElivenChain, 210,486 bytes. The file's internal text, title page, structure and relationship to the similarly named Enliven/Eliven Chain works have not yet been extracted or read. Retain as a source edition pending EPUB extraction and comparison; do not infer a unique work or content description from the filename.",
+      "duplicate_status": "unresolved; compare with Enliven Chain HTML/PDF source editions",
+      "related_works": [
+        "288-gospel-opens-the-portal-e14e84"
+      ],
+      "reader_available": true,
+      "inspection_limit": "EPUB binary was not extracted; only catalogue metadata and file size are known.",
+      "verification_notes": "The narrative is catalogued as testimony and interpretation. Allegations within it are not treated as independently established facts."
     }
   ],
   "batches": [
@@ -4385,18 +4523,23 @@
       "batch": "Remaining prophetic link-manifest review — batch 008",
       "records_added": 12,
       "scope": "Twelve additional .links TXT files identified as navigation/link inventories rather than substantive manuscript texts."
+    },
+    {
+      "batch": "Prophecy text reconciliation and unfinished catalogue review — batch 009",
+      "records_added": 6,
+      "scope": "Identified the 21-section complete prophecy, its part files and an incomplete assembly; read the complete prophecy; classified the 168-entry catalogue draft as an unfinished finding aid; retained ElivenChain EPUB as metadata-only pending extraction."
     }
   ],
   "summary": {
-    "records_in_register": 177,
-    "partially_inspected": 30,
-    "metadata_inspected_only": 145,
-    "fully_content_inspected": 2,
+    "records_in_register": 183,
+    "partially_inspected": 34,
+    "metadata_inspected_only": 146,
+    "fully_content_inspected": 3,
     "gpw_series_records": 105,
-    "collection_indexes": 40,
+    "collection_indexes": 41,
     "confirmed_duplicate_content_editions": 9,
     "possible_alternate_editions": 10,
     "misfiled_non_spiritual_files": 1,
-    "scope_note": "Incremental audit register. Link manifests and page-card exports are supporting navigation files, not separate Gospel or prophetic manuscripts."
+    "scope_note": "Incremental audit register. Complete content reading is claimed only for the two short Gospel texts and the 21-section prophecy. EPUB extraction and full review of long-form corpus drafts remain outstanding."
   }
 }
