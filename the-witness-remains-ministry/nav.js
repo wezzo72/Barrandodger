@@ -1,6 +1,1 @@
-(function () {
-  var path = location.pathname.split("/").pop() || "index.html";
-  document.querySelectorAll(".nav-links a").forEach(function (a) {
-    if (a.getAttribute("href") === path) a.setAttribute("aria-current", "page");
-  });
-})();
+(function(){var links=[['index.html','Home'],['about.html','About'],['gospels.html','Gospels'],['prophetic.html','Prophetic'],['great-reckoning.html','Great Reckoning'],['foundations.html','Scripture'],['record.html','Record'],['legal.html','Law & rights'],['publications.html','Downloads'],['media.html','Contact']];var header=document.querySelector('.nav');if(header){var brand=header.querySelector('.brand');var nav=header.querySelector('.nav-links');if(nav){nav.innerHTML=links.map(function(x){return '<a href="'+x[0]+'">'+x[1]+'</a>'}).join('')}}var path=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('.nav-links a').forEach(function(a){if(a.getAttribute('href')===path)a.setAttribute('aria-current','page')})})();
