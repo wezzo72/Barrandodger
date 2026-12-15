@@ -1,0 +1,9 @@
+Continuation of Google Drive PDF import for richarddrawsstuff@gmail.com on 2026-12-15 (AEDT).
+Scanned root Drive, Barran Dodger Public Record Archive (2025) folder (1oRBT1rfkDx8DEYWb35xrEsbrMtPpL_jh), Master Archive and subfolders.
+Identified additional PDFs such as 03.07.2023 statement to NACC 2.pdf (1RQJoV_tDA-p6bpsDMyco82MnZnaQ_PIA) and others not previously present by file_id.
+Skipped already present files (many recent witness remains and forensic assessments already imported). No titles stating a plan to attack a person or place were encountered.
+Pushed each batch to both wezzo72/Barrandodger (codex/recreate-barrandodger) and wezzo72/barrandodger-rebuild (main) under drive-import/.
+New count in rebuild drive-import: approximately 150+ PDFs (including new and test files; exact count requires full tree).
+Process continues across remaining folders. Do not stop after one folder.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
+Finding aid. Not a court. Not a verdict.
