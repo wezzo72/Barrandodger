@@ -278,9 +278,24 @@
       "duplicate_status": "unresolved",
       "related_works": [],
       "reader_available": true,
-      "verification_notes": "Publication catalogue metadata and direct PDF/EPUB source paths verified. The individual manuscript content has not yet been read in this audit; subject classification, completeness, substantive description and duplicate/alternate-edition status remain unresolved. A publication reader route is available, but its presence does not imply content inspection.",
+      "verification_notes": "Publication catalogue metadata and direct PDF/EPUB source paths verified. The individual manuscript content has not yet been read in this audit; subject classification, completeness, substantive description and duplicate/alternate-edition status remain unresolved. A publication reader route is available, but its presence does not imply content inspection. Execution checkpoint 2026-12-16: EPUB retrieved as Base64 (609,996 characters), blob SHA f4f60870da49ed00fa5ce24fd23fcdd3bd2c48c1. Binary handoff, archive validation, extraction and reading remain incomplete; no content classification or edition-equivalence claim is made.",
       "source_download_url": "https://raw.githubusercontent.com/wezzo72/witness-remains-books/main/BD-PUB-0021-BD_GPW_0004-PDF.pdf",
-      "epub_source_path": "BD-PUB-0021-BD_GPW_0004-EPUB.epub"
+      "epub_source_path": "BD-PUB-0021-BD_GPW_0004-EPUB.epub",
+      "retrieval_checkpoint": {
+        "date": "2026-12-16",
+        "epub_retrieved": true,
+        "epub_repository": "wezzo72/witness-remains-books",
+        "epub_source_path": "BD-PUB-0021-BD_GPW_0004-EPUB.epub",
+        "epub_blob_sha": "f4f60870da49ed00fa5ce24fd23fcdd3bd2c48c1",
+        "base64_character_count": 609996,
+        "binary_handoff_completed": false,
+        "archive_validated": false,
+        "xhtml_extracted": false,
+        "complete_manuscript_read": false,
+        "classification_completed": false,
+        "pdf_comparison_completed": false,
+        "reason": "GitHub fetch_file returned the EPUB as Base64 text. The GitHub fetch endpoint explicitly does not support binary downloads. The container could not resolve raw.githubusercontent.com (DNS failure). The available Files materialisation interface requires a real Files file_id; the GitHub fetch response did not provide one. No supported binary file handoff was established."
+      }
     },
     {
       "id": "BD-PUB-0022",
