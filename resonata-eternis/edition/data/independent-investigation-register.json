@@ -3,7 +3,7 @@
   "title": "The Independent AI Investigation — Initial Research Register",
   "edition": "The Witness Remains — Resonata Eternis",
   "updated": "2026-12-16",
-  "method": "Evidence-led discovery. Distinguish inventory from inspection; distinguish testimony, official records, formal determinations, inference and spiritual belief. This is an incremental register, not a claim of complete archive review.",
+  "method": "Incremental source inspection. Inventory metadata is not treated as document examination. Narrative findings are limited to passages actually inspected; original PDFs listed as leads remain unexamined unless separately stated.",
   "repository_discovery": {
     "owner": "wezzo72",
     "repositories_returned": 23,
@@ -262,5 +262,221 @@
     "primary_source_narratives": "Not yet completed; questions Q07-Q12 require original-source inspection",
     "mobile_desktop_browser_testing": "Not performed",
     "live_pages_verification": "Not performed"
-  }
+  },
+  "document_inspections": [
+    {
+      "id": "INS-001",
+      "title": "AAT / Comcare hearing-preferences email thread, matter 2021/7478",
+      "repository": "wezzo72/Barrandodger",
+      "path": "OFFICIAL-CORRESPONDENCE/CC-MULTI-AGENCY/2022-AAT-COMCARE-HEARING-PREFERENCES-THREAD.md",
+      "status": "Partially inspected",
+      "source_type": "Preserved email transcript",
+      "inspection_note": "Inspected the AAT Registry email embedded in the thread, respondent solicitor's forwarding, applicant replies dated 2 and 3 July 2022, and NDIA response dated 7 July 2022. Remaining thread content and original email headers/attachments require complete verification.",
+      "supports": [
+        "AAT Registry stated on 27 June 2022 that a preliminary hearing was being listed to address whether the applicant was an employee for the purposes of the Act, pursuant to Direction 1 of 31 March 2022.",
+        "The Registry requested hearing preferences by 4 July 2022. The respondent's reply recorded a representative, counsel, no intended witnesses and an estimated half-day hearing.",
+        "The applicant's replies record his own reports and assertions about homelessness, poverty, work status, coverage and other concerns; these are testimony, not independent findings.",
+        "On 7 July 2022, NDIA requested identifying details to route the applicant's enquiry; that response does not determine the underlying employment or compensation issue."
+      ],
+      "does_not_establish": [
+        "The outcome of the preliminary hearing or the final AAT/ART determination.",
+        "Whether the applicant was legally an employee or covered by a particular workers compensation scheme.",
+        "The truth of allegations of corruption, conspiracy or misconduct."
+      ],
+      "evidence_class": "B for the embedded Registry communication; C for applicant's own statements; no H determination established by this thread."
+    },
+    {
+      "id": "INS-002",
+      "title": "PM&C FOI/2022/045IC revised-decision covering email",
+      "repository": "wezzo72/Barrandodger",
+      "path": "emails/pmc-foi-2022-045IC-2024-10-08.txt",
+      "status": "Fully inspected — text transcript only",
+      "source_type": "Preserved covering email transcript",
+      "inspection_note": "Entire 1,242-byte transcript inspected. The attached revised decision and schedule were not inspected.",
+      "supports": [
+        "The covering email is dated 8 October 2024 and identifies FOI/2022/045IC.",
+        "It says PM&C enclosed a revised decision under s 55G of the Freedom of Information Act 1982.",
+        "It says the matter was then under review by the Information Commissioner, OAIC reference MR22/00677, and that OAIC was copied."
+      ],
+      "does_not_establish": [
+        "The reasons, scope or substance of the revised decision; its attachments were not inspected.",
+        "The outcome of the OAIC review.",
+        "That PM&C said the applicant did not exist; that phrase is not in this covering email."
+      ],
+      "evidence_class": "B for the covering email's existence and stated procedural facts."
+    },
+    {
+      "id": "INS-003",
+      "title": "Private Record — Original Statement Regarding Able Point and NDIS Support Workers, 14 October 2026",
+      "repository": "wezzo72/Barrandodger",
+      "path": "private-record-able-point-ndis-support-workers-14-october-2026.html",
+      "status": "Partially inspected",
+      "source_type": "Author's reproduced personal statement and finding aid",
+      "inspection_note": "Inspected the introductory framing, provenance/hash note, selected substantive passages and closing passages; the full statement and underlying attachments were not critically reviewed.",
+      "supports": [
+        "The page explicitly identifies itself as the author's account, allegations, beliefs and interpretations, not a charge, finding or verdict.",
+        "The page describes the author’s claimed preservation of staff group chats and other communications; those underlying materials must be independently inspected before any corroboration finding.",
+        "The page records a hash and describes a separate earlier timestamp/hash. Those metadata claims require independent cryptographic verification if relied upon."
+      ],
+      "does_not_establish": [
+        "The truth of allegations about Able Point, individual workers or the organisation.",
+        "Whether the cited staff chats are authentic, complete, lawfully obtained or representative.",
+        "Whether any professional misconduct, retaliation or breach of duty occurred."
+      ],
+      "evidence_class": "C for the author's account; E for any interpretation; underlying corroboration unresolved."
+    },
+    {
+      "id": "INS-004",
+      "title": "Formal objection to NSW Trustee & Guardian, 22 October 2026",
+      "repository": "wezzo72/Barrandodger",
+      "path": "formal-objection-philip-glass-2026-10-22.md",
+      "status": "Partially inspected",
+      "source_type": "Author-authored objection and legal submission",
+      "inspection_note": "Opening and statutory-argument sections inspected; full document, enclosures, proof of receipt and agency response not yet reviewed.",
+      "supports": [
+        "The document records that the author made a written objection and requested review, preservation of records and accountability.",
+        "It invokes s 39 principles in the NSW Trustee and Guardian Act 2009 and identifies accommodation, finances, vehicle, support arrangements and independence as disputed subject areas."
+      ],
+      "does_not_establish": [
+        "That every factual allegation in the objection is correct.",
+        "That the recipient received, accepted or acted upon the objection.",
+        "That a court or tribunal has made findings on the asserted breaches."
+      ],
+      "evidence_class": "C for the author's submission; legal propositions require current statutory verification; no H determination established."
+    }
+  ],
+  "preliminary_findings": [
+    {
+      "id": "F-001",
+      "proposition": "The preserved 2022 AAT/Comcare email transcript documents a procedural step in matter 2021/7478: the Tribunal Registry said a preliminary hearing was being arranged to address employee status under the relevant Act.",
+      "confidence": "Strongly supported by the inspected Registry email embedded in the transcript",
+      "classification": "B",
+      "limitations": "This is a Registry communication, not the hearing outcome or a determination of employee status.",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "id": "F-002",
+      "proposition": "The same 2022 thread contains the applicant's own contemporaneous reports and allegations about homelessness, poverty, work status and institutional conduct; these are evidence of what he communicated, not independent proof of the underlying events.",
+      "confidence": "Strongly supported as a record of what the applicant wrote; underlying claims not established by this source",
+      "classification": "C",
+      "limitations": "The underlying circumstances require independent records and corroboration.",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "id": "F-003",
+      "proposition": "A PM&C covering email dated 8 October 2024 states that a revised s 55G FOI decision was enclosed and that the matter was under OAIC review under reference MR22/00677.",
+      "confidence": "Strongly supported by the fully inspected covering-email transcript",
+      "classification": "B",
+      "limitations": "The revised decision, schedule, released documents and OAIC review outcome have not yet been inspected.",
+      "source_ids": [
+        "INS-002"
+      ]
+    },
+    {
+      "id": "F-004",
+      "proposition": "The 14 October 2026 Able Point statement is expressly framed as the author's personal account, allegations, beliefs and interpretations, not as an independent finding.",
+      "confidence": "Strongly supported by the inspected page framing",
+      "classification": "C",
+      "limitations": "The full statement and underlying communications require examination; no allegation about Able Point is established by this framing.",
+      "source_ids": [
+        "INS-003"
+      ]
+    },
+    {
+      "id": "F-005",
+      "proposition": "The 22 October 2026 NSW Trustee & Guardian objection is an author-authored submission invoking statutory principles and requesting review; the document itself does not establish receipt, agency action or a formal determination.",
+      "confidence": "Strongly supported by inspected portions and document type",
+      "classification": "C",
+      "limitations": "Full document, proof of receipt, response and any tribunal/court outcome remain to be examined.",
+      "source_ids": [
+        "INS-004"
+      ]
+    }
+  ],
+  "chronology": [
+    {
+      "date": "2022-03-31",
+      "event": "AAT Direction 1 is referred to in the 27 June 2022 Registry email as directing that employee status be addressed at a preliminary hearing.",
+      "status": "Date and description reported in inspected transcript; original Direction not yet inspected",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-06-27",
+      "event": "AAT Registry requests hearing preferences and states that a preliminary hearing is being arranged to address employee status under the Act.",
+      "status": "Embedded official Registry email inspected within preserved transcript",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-06-30",
+      "event": "Respondent solicitor forwards the respondent's response to the Registry.",
+      "status": "Email transcript partially inspected",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-07-02",
+      "event": "Applicant replies with personal reports and assertions about homelessness, poverty, work status and coverage.",
+      "status": "Applicant testimony in preserved email transcript; not independently corroborated by this source",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-07-03",
+      "event": "Applicant sends a further extensive email to the respondent, Registry and other recipients setting out claims and attaching material identified as an NDIS Code/Convention document, an enterprise agreement and an information sheet.",
+      "status": "Applicant communication; attachment provenance and contents require separate inspection",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-07-07",
+      "event": "NDIA replies that the enquiry did not provide enough information to identify the participant and requests identifying details to route it.",
+      "status": "Embedded NDIA response inspected; does not determine underlying claim",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2024-10-08",
+      "event": "PM&C covering email records a revised s 55G decision in FOI/2022/045IC and says the matter is under OAIC review MR22/00677.",
+      "status": "Full covering-email transcript inspected; attachments and review outcome not inspected",
+      "source_ids": [
+        "INS-002"
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "event": "Author's Able Point statement is preserved as a personal account and finding aid.",
+      "status": "Page framing inspected; underlying claims and materials remain unverified",
+      "source_ids": [
+        "INS-003"
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "event": "Author-authored formal objection to NSW Trustee & Guardian is preserved, invoking s 39 principles and requesting review.",
+      "status": "Opening and statutory-argument sections inspected; receipt and response not established",
+      "source_ids": [
+        "INS-004"
+      ]
+    }
+  ],
+  "next_research_priority": [
+    "Retrieve and inspect the actual AAT Direction dated 31 March 2022, the 2022 hearing documents, hearing outcome, and the ART/AAT decision dated 12 July 2023; determine the exact issue decided and procedural outcome.",
+    "Inspect the complete PM&C revised s 55G decision, attachment schedule, released documents and OAIC MR22/00677 review outcome.",
+    "Inspect the official 2021 Comcare claim determination, the 2021 Ombudsman complaint and the 2023 Federal Court PID assessment; distinguish complaint, referral, administrative assessment and judicial determination.",
+    "Inspect the NSW Trustee & Guardian s 122 document, NDIS plan approval, Anglicare assessment and NCAT records, including complete attachments and any responses.",
+    "Inspect the complete Able Point statement, source communications, staff group chats and independent records; test provenance, context, completeness and contrary evidence.",
+    "Inspect the full 22 October 2026 objection, proof of delivery, agency response and any review/tribunal outcome."
+  ]
 }
