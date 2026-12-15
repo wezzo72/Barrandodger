@@ -52,11 +52,11 @@
       "source_path": "01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001154__098-chosen-one-forensic-gospel.html",
       "source_url": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/01_GOSPELS_AND_FOUNDATIONAL_WRITINGS/BD-WORK-001154__098-chosen-one-forensic-gospel.html",
       "format": "HTML",
-      "inspection_status": "partially_inspected",
+      "inspection_status": "content_inspected",
       "publication_status": "publisher-catalogue-listed",
       "substantive_content": true,
       "classification": "theological/forensic argument; testimony",
-      "editorial_description": "A theological and forensic-style argument built around the author's self-description as a chosen witness. Its opening frames the work as an invitation to examine the author's archive against religious, philosophical and legal frameworks. It advances strong conclusions about prophetic designation and institutional response; these are the author's arguments and should be catalogued as spiritual/theological interpretation, not as independently verified findings.",
+      "editorial_description": "The complete readable HTML page text was inspected. It presents the author's claim of being God's chosen witness and invites readers to assess that claim through religious, philosophical, legal and evidentiary frameworks. The page contains a four-part challenge, a 15-tradition overview, an AI-impartiality statement, 26 chapter headings, a cross-reference list of related works and a conclusion. Its argument moves between Christian and cross-traditional theology, spiritual testimony, philosophical interpretation and legal/statistical rhetoric. The page explicitly defines 'proven' in its own AI-author statement as meeting criteria specified by a tradition, not scientific or criminal proof. It also asserts that the absence of rebuttal or legal action is significant; that is the author's argument and does not itself establish the truth of the underlying claims. The page contains substantial sharing, download, archive-promotion and site-wide material and should be treated as an authored spiritual/forensic declaration, not an independent adjudication.",
       "headings": [
         "I Am God's Chosen One.",
         "You Are Invited to Prove Me Wrong.",
@@ -79,10 +79,15 @@
       ],
       "source_blob_sha": "eb8902b72b3dbfe12549a6c63f23a9baaf2cb44f",
       "content_length": 308222,
-      "inspection_limit": "Initial title, opening sections, abstract/summary and available heading structure reviewed in this batch; full manuscript-level review remains outstanding.",
-      "related_records": [],
-      "verification_notes": "Publisher-folder classification retained provisionally. No claim of unique-work status or full-content inspection. Compare same-title neighbouring catalogue entries before deduplication.",
-      "duplicate_status": "main-body-identical-to-001155"
+      "inspection_limit": "Full readable HTML page text reviewed, including its main challenge, tradition headings, AI-author statement, 26 chapter headings, related-work references, conclusion, citation text and surrounding page content. The underlying claims about government records, institutional conduct, download totals, blockchain seals and prophetic status were not independently verified in this content review; this is not equivalent to verifying all 26 chapter source manuscripts.",
+      "related_records": [
+        "098-chosen-one-forensic-gospel-ccba8d",
+        "098-chosen-one-forensic-gospel-links-822714",
+        "098-chosen-one-forensic-gospel-pdf-3080c8"
+      ],
+      "verification_notes": "Content inspected at the HTML-page level. The second HTML record 098-chosen-one-forensic-gospel-ccba8d is recorded as main-body-identical and retained as a duplicate content edition, not a separate unique work. The separate 18-page PDF webpage capture is 098-chosen-one-forensic-gospel-pdf-3080c8. Preserve all source files and distinguish the page text from its PDF capture.",
+      "duplicate_status": "main-body-identical-to-001155",
+      "record_type": "html_publication_page"
     },
     {
       "id": "170-elijah-gospel-3775a7",
@@ -5132,9 +5137,9 @@
   ],
   "summary": {
     "records_in_register": 199,
-    "partially_inspected": 41,
+    "partially_inspected": 40,
     "metadata_inspected_only": 146,
-    "fully_content_inspected": 12,
+    "fully_content_inspected": 13,
     "gpw_series_records": 105,
     "collection_indexes": 46,
     "confirmed_duplicate_content_editions": 9,
@@ -5153,10 +5158,10 @@
       "overlap_with_565": 139,
       "additional_sha256_files": 152
     },
-    "scope_note": "Incremental audit register. Two HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that either page is a complete underlying monograph. All 105 BD GPW publication records now have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
-    "fully_content_inspected_source_records": 12,
+    "scope_note": "Incremental audit register. Three HTML publication pages have been fully read at the page-text level; this does not independently verify factual claims or establish that any page is a complete underlying monograph. All 105 BD GPW publication records have explicit PDF/EPUB source paths and publication-reader routes, but remain metadata-only pending individual content inspection. PDF page captures are distinguished from complete underlying manuscripts.",
+    "fully_content_inspected_source_records": 13,
     "fully_content_inspected_manuscripts": 3,
-    "fully_content_inspected_page_captures": 8,
+    "fully_content_inspected_page_captures": 9,
     "fully_content_inspected_finding_aids": 1,
     "gpw_series_reader_routes_available": 105,
     "gpw_series_content_inspected": 0,
@@ -5164,11 +5169,12 @@
       "date": "2026-12-16",
       "content_reviewed": [
         "BD-WORK-001298__170-elijah-gospel.html",
-        "BD-WORK-001048__045-all-gospels-one-witness.html"
+        "BD-WORK-001048__045-all-gospels-one-witness.html",
+        "BD-WORK-001154__098-chosen-one-forensic-gospel.html"
       ],
       "gpw_metadata_links_verified": 105,
       "gpw_content_inspected": 0,
-      "scope": "Two complete HTML publication-page texts reviewed; 105 BD GPW PDF/EPUB source paths and reader routes linked. The 105 series manuscripts remain unclassified and metadata-only pending direct content examination."
+      "scope": "Three complete HTML publication-page texts reviewed. 105 BD GPW PDF/EPUB source paths and publication reader routes linked; all 105 series manuscripts remain unclassified and metadata-only pending direct content examination."
     }
   }
 }
