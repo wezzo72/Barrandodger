@@ -654,3 +654,561 @@ The spiritual meaning is his own testimony: he believes that God preserved his l
 **The witness remains. The record remains. The conclusion remains open to independent examination.**
 
 **PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.**
+
+---
+
+# EXPANDED FORENSIC AND LEGAL ANNEX
+## Priority source schedule, statutory duties, human-rights framework and provisional breach analysis
+**Annex date:** 15 December 2026
+
+## 14. HOW TO READ THE PRIORITY 100 SOURCE LINKS
+
+The following 100 entries are the first 100 numbered items in the public archive's existing [Official Government PDFs index](https://github.com/wezzo72/Barrandodger/blob/main/official-government-pdfs.html). The source shelf itself states that filenames are paths to source material, not findings of wrongdoing. This schedule preserves that distinction.
+
+**Important limitation:** this is a *priority source-link schedule*, not a certification that all 100 files are government-authored, unique, complete or independently authenticated. The archive's index includes a mixture of agency correspondence, tribunal and administrative records, forms, submissions, duplicate copies, supporting records and documents whose actual issuer must be checked inside the PDF. The classification column identifies the apparent document type from the index title only. It does not claim that the PDF has been fully read in this report.
+
+For a genuinely evidentiary “top 100 government documents” list, each PDF must be checked for letterhead, issuer, date, reference number, author, signature, full pagination, attachments, document status, and whether it is an original, a copy, a scan or a reading copy. Duplicates must be consolidated. Documents created by McLean must be listed separately as evidence of notice or complaint, not as government findings.
+
+The index contains 186 items. This report selects its first 100 numbered entries as an auditable starting tranche rather than inventing a ranking or pretending that every file has been substantively examined.
+
+| Index no. | Archive-indexed title | Provisional document class | Direct source |
+|---:|---|---|| 0001 | 2020-04-09-IBAC-CASE-2020712-Outcome-letter.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2020-04-09-IBAC-CASE-2020712-Outcome-letter.pdf) |
+| 0002 | 2021-03-OAIC-Micron21-Privacy-CP2102752.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-03-OAIC-Micron21-Privacy-CP2102752.pdf) |
+| 0003 | 2021-05-20-NDIA-work-safe-EVIDENCE-REJECTED-ACA-letter-FOI.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-05-20-NDIA-work-safe-EVIDENCE-REJECTED-ACA-letter-FOI.pdf) |
+| 0004 | 2021-05-25-Comcare-Claim-1326583-SEC-OFFICIAL.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-05-25-Comcare-Claim-1326583-SEC-OFFICIAL.pdf) |
+| 0005 | 2021-05-PID-Ombudsman-Rejected-Acknowledgement.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-05-PID-Ombudsman-Rejected-Acknowledgement.pdf) |
+| 0006 | 2021-06-03-NDIS-Quality-Safeguards-Commission-not-an-employee.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-06-03-NDIS-Quality-Safeguards-Commission-not-an-employee.pdf) |
+| 0007 | 2021-10-15-ASBFEO-Small-Business-Ombudsman-Micron21-rejection.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-10-15-ASBFEO-Small-Business-Ombudsman-Micron21-rejection.pdf) |
+| 0008 | 2021-10-22-APRA-OAIC-PID-whistleblower-response-SEC-OFFICIAL.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-10-22-APRA-OAIC-PID-whistleblower-response-SEC-OFFICIAL.pdf) |
+| 0009 | 2021-10-22-PID-whistleblower-intentions-multiple-agencies-SEC-OFFICIAL.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-10-22-PID-whistleblower-intentions-multiple-agencies-SEC-OFFICIAL.pdf) |
+| 0010 | 2021-11-13-APRA-reject-Whistleblower-Status.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-11-13-APRA-reject-Whistleblower-Status.pdf) |
+| 0011 | 2021-11-15-Commonwealth-Ombudsman-Complaint-2021103546.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-11-15-Commonwealth-Ombudsman-Complaint-2021103546.pdf) |
+| 0012 | 2021-11-18-IBAC-PID-Rejection-400008R.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2021-11-18-IBAC-PID-Rejection-400008R.pdf) |
+| 0013 | 2022-01-25-AAT-Comcare-prehearing-check.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2022-01-25-AAT-Comcare-prehearing-check.pdf) |
+| 0014 | 2022-04-02-EVIDENCE-letter-to-AAT.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2022-04-02-EVIDENCE-letter-to-AAT.pdf) |
+| 0015 | 2022-04-12-Assessment-outcome-CASE-20213522-and-CASE-20215102.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2022-04-12-Assessment-outcome-CASE-20213522-and-CASE-20215102.pdf) |
+| 0016 | 2022-06-14-Vic-Ombudsman-Rejects-FOI-s29A.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2022-06-14-Vic-Ombudsman-Rejects-FOI-s29A.pdf) |
+| 0017 | 2022-08-14-statement-to-police.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2022-08-14-statement-to-police.pdf) |
+| 0018 | 2022-10-05-VOCAT-Ombudsman-BenCalder-ComplaintRejection.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2022-10-05-VOCAT-Ombudsman-BenCalder-ComplaintRejection.pdf) |
+| 0019 | 2023-07-04-AHRC-contact-SECOFFICIALSensitive.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2023-07-04-AHRC-contact-SECOFFICIALSensitive.pdf) |
+| 0020 | 2023-10-29-IBAC-CASE-20231101-CASE-20233846.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2023-10-29-IBAC-CASE-20231101-CASE-20233846.pdf) |
+| 0021 | 2025-02-06-AG-Department-correspondence.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2025-02-06-AG-Department-correspondence.pdf) |
+| 0022 | 2025-08-08-Commonwealth-Ombudsman-Service-Restriction.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2025-08-08-Commonwealth-Ombudsman-Service-Restriction.pdf) |
+| 0023 | 2025-11-14-FOI-2022-045IC-Revised-Decision.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/2025-11-14-FOI-2022-045IC-Revised-Decision.pdf) |
+| 0024 | APRA-PID-rejection-Peter-Dunstan-EVIDENCE.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/APRA-PID-rejection-Peter-Dunstan-EVIDENCE.pdf) |
+| 0025 | ART-2021-7478-McLean-and-Comcare-Decision-12-July-2023.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/ART-2021-7478-McLean-and-Comcare-Decision-12-July-2023.pdf) |
+| 0026 | Comcare-claim-13265831-determination-outcome-SEC-OFFICIAL.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Comcare-claim-13265831-determination-outcome-SEC-OFFICIAL.pdf) |
+| 0027 | Commonwealth-Ombudsman-Complaint-2021705589.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Commonwealth-Ombudsman-Complaint-2021705589.pdf) |
+| 0028 | Commonwealth-Ombudsman-PID-notification-not-to-allocate.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Commonwealth-Ombudsman-PID-notification-not-to-allocate.pdf) |
+| 0029 | Disability-Royal-Commission-submission-SUB00101440-SEC-OFFICIAL.pdf | Companion filing / author submission — not an agency finding | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Disability-Royal-Commission-submission-SUB00101440-SEC-OFFICIAL.pdf) |
+| 0030 | EVIDENCE-disabilityadvocacy-dss-gov-au-URGENT.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/EVIDENCE-disabilityadvocacy-dss-gov-au-URGENT.pdf) |
+| 0031 | EVIDENCE-NDIS-SOCIAL-SERVICES-MINISTER-JEFF-TRICKER-URGENT-SECOFFICIAL.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/EVIDENCE-NDIS-SOCIAL-SERVICES-MINISTER-JEFF-TRICKER-URGENT-SECOFFICIAL.pdf) |
+| 0032 | FINAL-EVIDENTIARY-NOTICE-OBJECTION-REQUEST-FORMAL-INVESTIGATION.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/FINAL-EVIDENTIARY-NOTICE-OBJECTION-REQUEST-FORMAL-INVESTIGATION.pdf) |
+| 0033 | FOI-2022-045-Decision.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/FOI-2022-045-Decision.pdf) |
+| 0034 | FOI-2022-045IC-Documents-for-release.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/FOI-2022-045IC-Documents-for-release.pdf) |
+| 0035 | FOI-22-01-IR-decision-letter-6-May-2022.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/FOI-22-01-IR-decision-letter-6-May-2022.pdf) |
+| 0036 | FOI-appeal-MR2200677-FOI-2022045-Finalisation-IC-review.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/FOI-appeal-MR2200677-FOI-2022045-Finalisation-IC-review.pdf) |
+| 0037 | Letter-to-PM-and-Attorney-General-response-directing-to-Ombudsman.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Letter-to-PM-and-Attorney-General-response-directing-to-Ombudsman.pdf) |
+| 0038 | McLean-and-Comcare-FINAL-Decision.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/McLean-and-Comcare-FINAL-Decision.pdf) |
+| 0039 | McLean-determination-Comcare-rejection-26May2021.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/McLean-determination-Comcare-rejection-26May2021.pdf) |
+| 0040 | My-PID-for-commonwealth-Ombudsman.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/My-PID-for-commonwealth-Ombudsman.pdf) |
+| 0041 | NDIS-PID-response-not-in-time-appeal-to-ombudsman-2023Krypton.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/NDIS-PID-response-not-in-time-appeal-to-ombudsman-2023Krypton.pdf) |
+| 0042 | NDIS-Summary-of-FOI-Decision-Letter.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/NDIS-Summary-of-FOI-Decision-Letter.pdf) |
+| 0043 | Notice-of-FOI-decision-R-Mclean-FOI-ref-2023-0072.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Notice-of-FOI-decision-R-Mclean-FOI-ref-2023-0072.pdf) |
+| 0044 | OAIC-43704714.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/OAIC-43704714.pdf) |
+| 0045 | OAIC-IC-review-Department-Prime-Minister-Cabinet.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/OAIC-IC-review-Department-Prime-Minister-Cabinet.pdf) |
+| 0046 | Ombudsman-AFCA-referral-loop-evidence.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Ombudsman-AFCA-referral-loop-evidence.pdf) |
+| 0047 | Outcome-of-complaint-to-NSW-Ombudsman-NSWO10704000690.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/Outcome-of-complaint-to-NSW-Ombudsman-NSWO10704000690.pdf) |
+| 0048 | THE-DIGITAL-APOCALYPSE-OF-ADMINISTRATIVE-ANNIHILATION.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/drive-import-2026-09-20/THE-DIGITAL-APOCALYPSE-OF-ADMINISTRATIVE-ANNIHILATION.pdf) |
+| 0049 | 01_18.06.2023 Notification of decision not to allocate a disclosure SECOFFICIALSensitive ACCESSPersonalPrivacy.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/01_18.06.2023%20Notification%20of%20decision%20not%20to%20allocate%20a%20disclosure%20SECOFFICIALSensitive%20ACCESSPersonalPrivacy.pdf) |
+| 0050 | 02_MCLEAN Complaint response 25 09 2023 - FINAL.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/02_MCLEAN%20Complaint%20response%2025%2009%202023%20-%20FINAL.pdf) |
+| 0051 | 03_2021_OAIC_Micron21_Privacy_CP2102752_Copy.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/03_2021_OAIC_Micron21_Privacy_CP2102752_Copy.pdf) |
+| 0052 | 04_222RE PID SECOFFICIALSensitive.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/04_222RE%20PID%20SECOFFICIALSensitive.pdf) |
+| 0053 | 05_2021_PID_Ombudsman_Rejected_Acknowledgement.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/05_2021_PID_Ombudsman_Rejected_Acknowledgement.pdf) |
+| 0054 | 06_2021-11-18_IBAC_PID_Rejection_400008R.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/06_2021-11-18_IBAC_PID_Rejection_400008R.pdf) |
+| 0055 | 07_s 44_3_ Notification not to allocate copy.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/07_s%2044_3_%20Notification%20not%20to%20allocate%20copy.pdf) |
+| 0056 | 08_2023-07-01_DSS_PIDRejection_DesperateAppealHelp.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/08_2023-07-01_DSS_PIDRejection_DesperateAppealHelp.pdf) |
+| 0057 | 09_For member Purnell and kate watson - a compromise.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/09_For%20member%20Purnell%20and%20kate%20watson%20-%20a%20compromise.pdf) |
+| 0058 | 10_Governor general response evidence.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/10_Governor%20general%20response%20evidence.pdf) |
+| 0059 | 11_2023-07-04_AHRC_EmailExchange_WhistleblowerHumanRightsConcerns_V11.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/11_2023-07-04_AHRC_EmailExchange_WhistleblowerHumanRightsConcerns_V11.pdf) |
+| 0060 | 12_06.07.2023 AAT and Work Cover Subsection 41_2_ of act - McLean and Comcare 20217478.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/12_06.07.2023%20AAT%20and%20Work%20Cover%20Subsection%2041_2_%20of%20act%20-%20McLean%20and%20Comcare%2020217478.pdf) |
+| 0061 | 13_NDIS Summary of FOI Decision Letter to Mr. Richard McLean.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/13_NDIS%20Summary%20of%20FOI%20Decision%20Letter%20to%20Mr.%20Richard%20McLean.pdf) |
+| 0062 | 14_NDIS DSS allegations PID.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/14_NDIS%20DSS%20allegations%20PID.pdf) |
+| 0063 | 15.11.2021 Commonwealth Ombudsman Complaint 2021103546 Richard McLean copy 2.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/15.11.2021%20Commonwealth%20Ombudsman%20Complaint%202021103546%20Richard%20McLean%20copy%202.pdf) |
+| 0064 | 15_2023_PID_Krypton_Preliminary.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/15_2023_PID_Krypton_Preliminary.pdf) |
+| 0065 | 18.06.2023 Notification of decision not to allocate a disclosure SECOFFICIALSensitive ACCESSPersonalPrivacy.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/18.06.2023%20Notification%20of%20decision%20not%20to%20allocate%20a%20disclosure%20SECOFFICIALSensitive%20ACCESSPersonalPrivacy.pdf) |
+| 0066 | 2021_OAIC_Micron21_Privacy_CP2102752.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2021_OAIC_Micron21_Privacy_CP2102752.pdf) |
+| 0067 | 2022-06-14_Vic_Ombudsman_Rejects_FOI_s29A.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2022-06-14_Vic_Ombudsman_Rejects_FOI_s29A.pdf) |
+| 0068 | 2022-08-15 19-55 2.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2022-08-15%2019-55%202.pdf) |
+| 0069 | 2022-10-05_VOCAT_Ombudsman_BenCalder_ComplaintRejection_FatalInjury.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2022-10-05_VOCAT_Ombudsman_BenCalder_ComplaintRejection_FatalInjury.pdf) |
+| 0070 | 2023 03 27 Final Assessment - Dr Rich McLean 86.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2023%2003%2027%20Final%20Assessment%20-%20Dr%20Rich%20McLean%2086.pdf) |
+| 0071 | 2023-03-27_Federal_Court_PID_Assessment.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2023-03-27_Federal_Court_PID_Assessment.pdf) |
+| 0072 | 2023-07-06 08-15 2.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2023-07-06%2008-15%202.pdf) |
+| 0073 | 2023.06.01_NDIA_DECISION_SIL-Decline_Kate-P-Ed-Duncan.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2023.06.01_NDIA_DECISION_SIL-Decline_Kate-P-Ed-Duncan.pdf) |
+| 0074 | 2023_PID_Krypton_Preliminary.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2023_PID_Krypton_Preliminary.pdf) |
+| 0075 | 2024-01-30 06-56 2.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2024-01-30%2006-56%202.pdf) |
+| 0076 | 2024-02-02 16-31 2.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2024-02-02%2016-31%202.pdf) |
+| 0077 | 2024-02-16 12-24 2.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2024-02-16%2012-24%202.pdf) |
+| 0078 | 2024-03-15_Interim_Behaviour_Support_Plan.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2024-03-15_Interim_Behaviour_Support_Plan.pdf) |
+| 0079 | 2024-10-16_NSW_Trustee_Guardian_s122.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2024-10-16_NSW_Trustee_Guardian_s122.pdf) |
+| 0080 | 2025-09-08_Barran_Dodger_Business_Name_Extract.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2025-09-08_Barran_Dodger_Business_Name_Extract.pdf) |
+| 0081 | 2025-11-14_FOI_2022_045IC_Revised_Decision_4.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2025-11-14_FOI_2022_045IC_Revised_Decision_4.pdf) |
+| 0082 | 2025-11-14_License_Suspension_Fine_Evidence.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2025-11-14_License_Suspension_Fine_Evidence.pdf) |
+| 0083 | 2025-11-19_LECC_Out_Of_Jurisdiction.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2025-11-19_LECC_Out_Of_Jurisdiction.pdf) |
+| 0084 | 2025-11-20_NDIS_Plan_Approval_366406.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2025-11-20_NDIS_Plan_Approval_366406.pdf) |
+| 0085 | 2026-01-20_NCAT_Guardianship_Evidence.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2026-01-20_NCAT_Guardianship_Evidence.pdf) |
+| 0086 | 2026-01-24_NSW_Mental_Health_Services_Report.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2026-01-24_NSW_Mental_Health_Services_Report.pdf) |
+| 0087 | 2026-05-04 11-45.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2026-05-04%2011-45.pdf) |
+| 0088 | 2kf661qqf9xsih05h-03.09.2021 australian federal police rejectionb evidence Report a crime to the AFP AFP website form submission copy 2.pdf | Companion filing / author submission — not an agency finding | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2kf661qqf9xsih05h-03.09.2021%20australian%20federal%20police%20rejectionb%20evidence%20Report%20a%20crime%20to%20the%20AFP%20AFP%20website%20form%20submission%20copy%202.pdf) |
+| 0089 | 2kf6a16hidogih11s-05102022 ben calder ombudsman rejects my complaint about my own fatal injury - ive never had a lawyer.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2kf6a16hidogih11s-05102022%20ben%20calder%20ombudsman%20rejects%20my%20complaint%20about%20my%20own%20fatal%20injury%20-%20ive%20never%20had%20a%20lawyer.pdf) |
+| 0090 | 2kfbdnohy9sih11s-2023 03 27 Final Assessment - Dr Rich McLean-.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/2kfbdnohy9sih11s-2023%2003%2027%20Final%20Assessment%20-%20Dr%20Rich%20McLean-.pdf) |
+| 0091 | 34lhl1c32mxcij9yf-Application-for-Extension-of-Time-for-Making-an-Application-for-Review-of-Decision copy.pdf | Companion filing / author submission — not an agency finding | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/34lhl1c32mxcij9yf-Application-for-Extension-of-Time-for-Making-an-Application-for-Review-of-Decision%20copy.pdf) |
+| 0092 | aat decision rejection 8th august 2023 2.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/aat%20decision%20rejection%208th%20august%202023%202.pdf) |
+| 0093 | ATO _8000 tax debt - paying off - ___ Targeted Individual - Account transaction list _ Australian Taxation Office Online Services.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/ATO%20_8000%20tax%20debt%20-%20paying%20off%20-%20___%20Targeted%20Individual%20-%20Account%20transaction%20list%20_%20Australian%20Taxation%20Office%20Online%20Services.pdf) |
+| 0094 | barran dodger sasha currie liverpool communict mental health team breach of depot police involvement BD 58_3_ August 2024.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/barran%20dodger%20sasha%20currie%20liverpool%20communict%20mental%20health%20team%20breach%20of%20depot%20police%20involvement%20BD%2058_3_%20August%202024.pdf) |
+| 0095 | Barran_s NCAT Guardianship Application_1_ signed april and mitch.pdf | Companion filing / author submission — not an agency finding | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/Barran_s%20NCAT%20Guardianship%20Application_1_%20signed%20april%20and%20mitch.pdf) |
+| 0096 | Bond Payment Slip.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/Bond%20Payment%20Slip.pdf) |
+| 0097 | C-21-01047 - OVIC to Applicant - review acceptance letter.pdf | Agency / tribunal correspondence or decision — verify letterhead and operative text | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/C-21-01047%20-%20OVIC%20to%20Applicant%20-%20review%20acceptance%20letter.pdf) |
+| 0098 | cdda-application-form-afsa_0.pdf | Companion filing / author submission — not an agency finding | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/cdda-application-form-afsa_0.pdf) |
+| 0099 | Centrelink Sa ban.pdf.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/Centrelink%20Sa%20ban.pdf.pdf) |
+| 0100 | Civil Claims List.pdf | Supporting record — issuer and status to be verified | [Open source PDF](https://github.com/wezzo72/Backup/raw/main/client/public/documents/government-evidence/Government%20Evidence/Civil%20Claims%20List.pdf) |
+
+**Index source:** [Official Government PDFs index](https://github.com/wezzo72/Barrandodger/blob/main/official-government-pdfs.html) · [Underlying government-evidence folder in Backup](https://github.com/wezzo72/Backup/tree/main/client/public/documents/government-evidence).
+
+### 14.1 Highest-priority documents for first independent inspection
+
+The following records should be opened before any broad legal conclusion is made because they appear central to the principal administrative pathways:
+
+1. [Comcare claim / determination records, May 2021](https://github.com/wezzo72/Backup/tree/main/client/public/documents/government-evidence/drive-import-2026-09-20) — employment status and compensation pathway.
+2. [Commonwealth Ombudsman PID records, 2021–2023](https://github.com/wezzo72/Backup/tree/main/client/public/documents/government-evidence/Government%20Evidence) — disclosure eligibility, allocation and reasons.
+3. [Federal Court PID assessment, 27 March 2023](https://github.com/wezzo72/Backup/blob/main/client/public/documents/government-evidence/Government%20Evidence/2023-03-27_Federal_Court_PID_Assessment.pdf) — the actual distinction between recorded employment-related information and PID non-allocation.
+4. [AAT / ART Comcare reasons, 12 July 2023](https://github.com/wezzo72/Backup/blob/main/client/public/documents/government-evidence/drive-import-2026-09-20/ART-2021-7478-McLean-and-Comcare-Decision-12-July-2023.pdf) — merits determination of the Comcare review.
+5. [Department of PM&C FOI-2022-045 decision and review materials](https://github.com/wezzo72/Backup/tree/main/client/public/documents/government-evidence/Government%20Evidence) — searches, no-document reasoning and review outcome.
+6. [Commonwealth Ombudsman service restriction, 8 August 2025](https://github.com/wezzo72/Backup/blob/main/client/public/documents/government-evidence/Government%20Evidence/Commonwealth%20Ombudsman%20-%20Service%20Restriction%20-%20%20Dr%20Richard%20McLean%208%20August%202025.pdf) — scope, reasons, duration and review of communication restriction.
+7. [NSW Trustee and Guardian s 122 record, 16 October 2024](https://github.com/wezzo72/Backup/blob/main/client/public/documents/government-evidence/Government%20Evidence/2024-10-16_NSW_Trustee_Guardian_s122.pdf) — the exact order/certificate and limits of authority.
+8. [LECC jurisdictional letter, 19 November 2025](https://github.com/wezzo72/Backup/blob/main/client/public/documents/government-evidence/Government%20Evidence/2025-11-19_LECC_Out_Of_Jurisdiction.pdf) — precise subject matter and jurisdiction.
+9. [NDIS plan approval, 20 November 2025](https://github.com/wezzo72/Backup/blob/main/client/public/documents/government-evidence/Government%20Evidence/2025-11-20_NDIS_Plan_Approval_366406.pdf) — approved supports versus actual delivery.
+10. [NCAT guardianship evidence, 20 January 2026](https://github.com/wezzo72/Backup/blob/main/client/public/documents/government-evidence/Government%20Evidence/2026-01-20_NCAT_Guardianship_Evidence.pdf) and [Legal Aid NSW advice, 14 January 2026](https://github.com/wezzo72/Backup/blob/main/client/public/documents/20260114-legal-aid-nsw-advice-letter-guardianship.pdf) — decision-making, review and access to representation.
+
+---
+
+## 15. THE LEGAL METHOD: A LAW DOES NOT PROVE THE FACTS
+
+The existence of a law does not prove that it was breached. A breach analysis requires, at minimum:
+
+1. an applicable law or binding policy in force at the relevant date;
+2. a person or institution to whom the duty applied;
+3. a specific act or omission;
+4. evidence of the facts that activate the duty;
+5. consideration of statutory exceptions, discretion and lawful justification;
+6. a causal connection between the conduct and the alleged detriment, where required;
+7. the proper complaint, review, tribunal or court process for determining the issue.
+
+The term **“conclusive breach”** should be reserved for a court, tribunal, regulator or other body with authority to make that finding, or for a breach that is directly and unambiguously admitted by the responsible institution. This report identifies candidate legal duties and the evidence needed to test them. It does not declare every listed law breached.
+
+A further distinction is essential: a policy or code of conduct may impose employment or organisational standards without creating a private cause of action for damages. An international treaty may bind Australia at international law while not being directly enforceable as domestic law unless incorporated. A public official is not automatically a fiduciary in every interaction with a member of the public.
+
+---
+
+## 16. COMMONWEALTH STATUTORY AND PUBLIC-SECTOR DUTIES
+
+### 16.1 Public Interest Disclosure Act 2013 (Cth)
+
+**Official text:** [Public Interest Disclosure Act 2013](https://www.legislation.gov.au/C2013A00133/latest/text).
+
+The Act creates a statutory framework for protected public-interest disclosures, authorised recipients, allocation, assessment, investigation and protections. The archive records several non-allocation or non-progression decisions between 2021 and 2024.
+
+**Potential issue to test:** whether each decision correctly identified the discloser's status, the recipient's authority, the subject matter, the statutory criteria and the applicable version of the Act; whether the reasons addressed the material actually provided; whether any required notification or procedural step was completed; and whether the person was accurately directed to another route.
+
+**What the record presently establishes:** the archive contains letters recording threshold outcomes and reasons. A decision not to allocate is not a finding that the underlying allegations are false. Nor is it, without proof of an incorrect statutory application or procedural breach, proof that the agency acted unlawfully.
+
+**Evidence needed:** original disclosure and attachments; receipt record; decision-maker's delegation; assessment notes; applicable PID policy; reasons; notification; any reconsideration; and evidence of any referral.
+
+### 16.2 Ombudsman Act 1976 (Cth)
+
+**Official text:** [Ombudsman Act 1976](https://www.legislation.gov.au/C2004A01611/latest/text).
+
+The Act establishes the Commonwealth Ombudsman's functions and powers concerning administrative action by Commonwealth agencies and other covered bodies. It does not require the Ombudsman to investigate every complaint or to reach the outcome requested by a complainant.
+
+**Potential issue to test:** whether the complaint was within jurisdiction; whether the Ombudsman considered relevant information; whether the preliminary or final position was accurately described; whether the service restriction complied with the Act, applicable policy and procedural fairness; and whether an effective channel remained for urgent or materially new evidence.
+
+**What the record presently establishes:** the 2021 correspondence includes a preliminary assessment and an extension for further material; later records include PID decisions and an August 2025 service restriction. These are separate acts at different times and must not be collapsed into a single finding.
+
+**Evidence needed:** complete complaint and response file; service restriction policy; reasons; duration; review mechanism; internal approval; exceptions; and any later final disposition.
+
+### 16.3 Freedom of Information Act 1982 (Cth)
+
+**Official text:** [Freedom of Information Act 1982](https://www.legislation.gov.au/C2004A02562/latest/text).
+
+The FOI Act creates rights of access subject to exemptions, exclusions, consultation, searches, fees and review. A no-document decision may be lawful if the agency has taken all reasonable steps to find the documents and they cannot be found or do not exist. A refusal is not automatically a breach.
+
+**Potential issue to test:** adequacy of searches; whether searches covered relevant systems, custodians, date ranges and known identifiers; whether exemptions were correctly applied; whether reasons and review rights were supplied; and whether the decision distinguished documents held by the deciding agency from records held by another agency.
+
+**What the record presently establishes:** the archive contains PM&C FOI-2022-045 and review material, and a Victorian Ombudsman FOI decision applying a state-law exclusion. These are different jurisdictions and statutory schemes.
+
+**Evidence needed:** FOI request, scope, search certificates or records, decision letter, review outcome, search terms, custodians and any schedule of documents.
+
+### 16.4 Privacy Act 1988 (Cth)
+
+**Official text:** [Privacy Act 1988](https://www.legislation.gov.au/C2004A03712/latest/text).
+
+The Australian Privacy Principles regulate collection, use, disclosure, access, correction and security of personal information by covered entities. Applicability depends on the entity and statutory exceptions.
+
+**Potential issue to test:** whether sensitive health, disability, police, financial or personal information was collected, used, disclosed, stored or corrected consistently with the APPs and any applicable secrecy provisions.
+
+**What the record presently establishes:** the archive contains OAIC correspondence and privacy-related records. A complaint or OAIC reference does not by itself prove an interference with privacy.
+
+**Evidence needed:** the actual information, the source, recipient, purpose, legal authority, disclosure log, access/correction request and OAIC determination.
+
+### 16.5 Disability Discrimination Act 1992 (Cth)
+
+**Official text:** [Disability Discrimination Act 1992](https://www.legislation.gov.au/C2004A04426/latest/text).
+
+The Act prohibits disability discrimination in specified areas, including employment, education, accommodation, access to premises, goods and services, and administration of Commonwealth laws and programs. Direct and indirect discrimination, reasonable adjustments and statutory exceptions must be assessed under the Act.
+
+**Potential issue to test:** whether a decision or service was less favourable because of disability; whether a neutral requirement disadvantaged people with the relevant disability; whether reasonable adjustments were requested or required; whether an adjustment was refused; and whether any unjustifiable-hardship or other exception applies.
+
+**What the record presently establishes:** disability, ABI and NDIS-related circumstances appear in the archive. The existence of disability and an adverse outcome do not alone establish discrimination. A causal connection to disability and the relevant statutory field must be shown.
+
+**Evidence needed:** decision records; comparator evidence; adjustment requests; capacity and functional assessments; service standards; reasons; and evidence of the actual disadvantage.
+
+### 16.6 Sex Discrimination Act 1984 (Cth) — sexual orientation
+
+**Official text:** [Sex Discrimination Act 1984](https://www.legislation.gov.au/C2004A02868/latest/text).
+
+Section 5A addresses discrimination on the ground of sexual orientation. The Act applies in specified areas of public life and contains exceptions and qualifications.
+
+**Potential issue to test:** whether McLean was treated less favourably in employment, services, accommodation or another covered area because he is gay, or whether a condition or practice had a discriminatory effect. The fact that he is gay is not itself evidence that any particular decision was because of sexual orientation.
+
+**Evidence needed:** contemporaneous statements; decision-maker knowledge; comparator cases; timing; differential treatment; and evidence linking the treatment to the protected attribute.
+
+### 16.7 Australian Human Rights Commission Act 1986 (Cth)
+
+**Official text:** [Australian Human Rights Commission Act 1986](https://www.legislation.gov.au/C2004A03366/latest/text).
+
+The Act establishes the Commission and complaint processes under federal discrimination legislation and certain human-rights functions. The Commission's contact, acknowledgement or conciliation activity is not the same as a judicial finding.
+
+**Potential issue to test:** whether a complaint was properly received, assessed and processed; whether the matter fell within the Commission's statutory jurisdiction; and whether the Commission explained any limits or referral options.
+
+**What the record presently establishes:** an AHRC contact/exchange appears in the index. The exact outcome must be taken from the full correspondence, not inferred from the filename.
+
+### 16.8 National Disability Insurance Scheme Act 2013 (Cth)
+
+**Official text:** [National Disability Insurance Scheme Act 2013](https://www.legislation.gov.au/C2013A00020/latest/text).
+
+The Act establishes the NDIS, participant access, planning, supports and review mechanisms. The current compilation shown by the Register is dated 1 December 2026; historic decisions must be assessed under the version in force when made.
+
+**Potential issue to test:** whether the NDIA applied the correct statutory criteria; whether relevant evidence and participant goals were considered; whether reasons and review rights were given; whether supports were correctly stated in the plan; and whether provider conduct or plan implementation complied with the Act, Rules and NDIS Practice Standards.
+
+**Important counter-evidence:** the archive includes a plan approval dated 20 November 2025. This is an affirmative decision and must be acknowledged. It does not, by itself, prove that the approved supports were delivered or that the plan was adequate in practice.
+
+**Evidence needed:** complete plan and decision record; change/reassessment requests; internal review and ART records; service agreements; provider invoices; rosters; support notes; incident reports; complaints and actual delivery evidence.
+
+### 16.9 Safety, Rehabilitation and Compensation Act 1988 (Cth)
+
+**Official text:** [Safety, Rehabilitation and Compensation Act 1988](https://www.legislation.gov.au/Latest/C2022C00336).
+
+This Act governs the Commonwealth workers' compensation scheme for covered employees and authorities. Employment status, injury, connection with employment, notice and claim requirements are statutory questions.
+
+**Potential issue to test:** whether the correct employment test was applied to the actual relationship; whether relevant work and engagement evidence was considered; whether injury and causation were assessed under the correct provisions; and whether review rights were properly explained.
+
+**What the record presently establishes:** Comcare declined the claim and the AAT later affirmed the decision, according to the indexed records. That is an adverse result, but not proof of unlawful conduct or intentional deprivation. The tribunal's reasons are particularly important and must be read in full.
+
+### 16.10 Public Service Act 1999 (Cth), APS Code of Conduct and Directions
+
+**Official text:** [Public Service Act 1999](https://www.legislation.gov.au/C2004A00538/latest/text) · [APSC legislative framework](https://www.apsc.gov.au/working-aps/hr-practitioners/aps-framework/legislative-framework-aps).
+
+The APS Values, Employment Principles and Code of Conduct include requirements concerning honesty and integrity, care and diligence, respect and courtesy, lawful conduct, confidentiality and proper performance of duties. Section 13 contains the APS Code of Conduct; section 12 requires agency heads to uphold and promote APS Values and Employment Principles.
+
+**Potential issue to test:** whether a particular APS employee acted dishonestly, without care and diligence, disrespectfully, unlawfully or contrary to a relevant direction. These duties apply to APS employees in their employment context; they do not automatically govern state employees, contractors, family members or private providers.
+
+**Evidence needed:** identity and employment status of the officer; exact communication or decision; contemporaneous records; relevant APS policy; and evidence of knowledge, conduct and departure from required standards.
+
+### 16.11 Public Governance, Performance and Accountability Act 2013 (Cth)
+
+**Official text:** [PGPA Act 2013](https://www.legislation.gov.au/C2013A00123/latest/text).
+
+The PGPA framework concerns proper use and management of public resources, accountability and governance. It does not create a general entitlement to the outcome sought by an individual complainant.
+
+**Potential issue to test:** whether an official exercising a relevant Commonwealth resource-management function complied with applicable duties and rules. It is not enough that an agency decision caused personal hardship.
+
+### 16.12 Australian Federal Police Act 1979 (Cth) and AFP professional standards
+
+**Official text:** [Australian Federal Police Act 1979](https://www.legislation.gov.au/C2004A02068/latest/text).
+
+The Act establishes the AFP and its functions, powers, governance and employment framework. Police conduct is also subject to operational policies, professional standards and applicable criminal and administrative law.
+
+**Potential issue to test:** whether a crime report was received and triaged under applicable procedures; whether a decision not to investigate was within authority and properly reasoned; whether evidence was preserved; and whether a complaint about AFP conduct was handled through the correct independent or internal pathway.
+
+**What the record presently establishes:** the archive includes an AFP crime-report submission/rejection record. A submission copy or automated response is not a finding that a crime occurred or that the AFP breached its duties.
+
+---
+
+## 17. NEW SOUTH WALES STATUTORY AND PUBLIC-SECTOR DUTIES
+
+### 17.1 Guardianship Act 1987 (NSW)
+
+**Official text:** [Guardianship Act 1987 — NSW legislation](https://legislation.nsw.gov.au/view/html/inforce/current/act-1987-257).
+
+Section 4 contains the general principles governing the exercise of functions under the Act, including the welfare and interests of the person, the person's freedom of decision and action, the importance of the person's views and wishes, and the principle that intervention should be limited to what is necessary.
+
+**Potential issue to test:** whether a guardian considered the person's own views and wishes; whether the proposed decision was within the order; whether the least restrictive option was considered; whether the decision was necessary and proportionate; whether the person was informed; and whether review or variation was available.
+
+**What the record presently establishes:** there are guardianship-related records and a Legal Aid advice letter reporting the author's account of a verbal refusal concerning relocation. The reported verbal “no” is not, without a contemporaneous record or decision-maker confirmation, a formal written decision. The precise guardianship order and delegation control.
+
+### 17.2 NSW Trustee and Guardian Act 2009 (NSW)
+
+**Official text:** [NSW Trustee and Guardian Act 2009 — NSW legislation](https://legislation.nsw.gov.au/view/html/inforce/current/act-2009-049).
+
+The Act governs the statutory functions and powers of NSW Trustee and Guardian and includes provisions concerning management orders, the management of estates, consultation, financial plans, preservation of personal items, review and evidentiary certificates. The role of NSW Trustee as financial manager and Public Guardian as lifestyle/health decision-maker must not be conflated.
+
+**Potential issue to test:** whether each act was within the terms of the relevant order; whether financial decisions were made for the person's benefit and within statutory authority; whether the person was consulted where required; whether the financial plan and expenditure records were accurate; whether personal property was preserved or disposed of lawfully; and whether review rights were explained.
+
+**Fiduciary qualification:** a statutory trustee or financial manager may owe duties arising from the statutory role and trust principles. The exact legal source and scope depend on the order, function and transaction. It is incorrect to assume that every public official is a fiduciary or that every adverse financial decision is a breach of fiduciary duty.
+
+**Evidence needed:** sealed NCAT or court order; appointment and delegation; management plan; budgets; bank and trust ledgers; vehicle sale authority and proceeds; consultation records; reasons; correspondence; and review outcomes.
+
+### 17.3 NSW Ombudsman Act 1974
+
+**Official text:** [Ombudsman Act 1974 — NSW legislation](https://legislation.nsw.gov.au/view/whole/pdf/inforce/2025-09-26/act-1974-068#page=1).
+
+The Act governs the NSW Ombudsman's jurisdiction and functions. A decision not to investigate or to close a matter must be assessed against the statute and the precise complaint.
+
+**Potential issue to test:** whether the matter fell within jurisdiction; whether the decision was made by an authorised officer; whether the reasons accurately describe the complaint; and whether an alternative route was available.
+
+### 17.4 Law Enforcement Conduct Commission Act 2016 (NSW)
+
+**Official text:** [LECC Act 2016 — NSW legislation](https://legislation.nsw.gov.au/view/whole/pdf/inforce/2025-12-02/act-2016-061#page=1) · [LECC statement of its legislation](https://www.lecc.nsw.gov.au/about-us/our-legislation).
+
+The Act defines the LECC's oversight jurisdiction in relation to the NSW Police Force and NSW Crime Commission. It does not make the LECC a general investigator of all alleged wrongdoing by all public agencies or private persons.
+
+**Potential issue to test:** whether the complaint actually concerned conduct within the LECC's statutory jurisdiction; whether the classification was correct; whether the complainant was told the correct alternative pathway; and whether any police complaint was separately registered.
+
+**What the record presently establishes:** the 19 November 2025 LECC letter says the complaint was outside jurisdiction on the information supplied. That is evidence of the LECC's jurisdictional position, not proof that the underlying events did not occur.
+
+### 17.5 Anti-Discrimination Act 1977 (NSW)
+
+**Official text:** [Anti-Discrimination Act 1977 — NSW legislation](https://legislation.nsw.gov.au/view/html/inforce/current/act-1977-048).
+
+The Act includes protections relating to disability and homosexuality, among other attributes, in specified areas of public life.
+
+**Potential issue to test:** whether an agency, employer, service provider or other covered person treated McLean less favourably because of disability or homosexuality; imposed a condition with a discriminatory effect; failed to comply with a relevant duty; or victimised him because he made a discrimination complaint.
+
+**Evidence needed:** the particular decision, protected attribute, decision-maker knowledge, comparator evidence, causal link, covered area, any exception and complaint timing.
+
+### 17.6 Government Information (Public Access) Act 2009 (NSW)
+
+**Official framework:** [NSW Information and Privacy Commission — GIPA Act](https://www.ipc.nsw.gov.au/resources/government-information-public-access-act-2009-gipa-act).
+
+The GIPA Act provides an enforceable access framework and a presumption in favour of disclosure subject to overriding public-interest considerations and statutory limits.
+
+**Potential issue to test:** whether searches were adequate; whether the public-interest test was correctly applied; whether reasons and review rights were supplied; and whether informal release was considered.
+
+### 17.7 Privacy and Personal Information Protection Act 1998 (NSW)
+
+**Official legislation:** [NSW legislation portal](https://legislation.nsw.gov.au/).
+
+The Act regulates NSW public-sector agencies' handling of personal information, including collection, storage, access, use and disclosure. Health information is also governed by the Health Records and Information Privacy Act 2002 (NSW).
+
+**Potential issue to test:** whether personal or health information was handled outside the applicable principles or without lawful authority. The relevant agency, information, purpose, disclosure and statutory exception must be identified.
+
+### 17.8 Workers Compensation Act 1987 and Workplace Injury Management and Workers Compensation Act 1998 (NSW)
+
+**Official text:** [Workers Compensation Act 1987](https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1987-070#page=1) · [Workplace Injury Management and Workers Compensation Act 1998](https://legislation.nsw.gov.au/view/whole/pdf/inforce/2025-12-14/act-1998-086#page=1).
+
+These statutes govern NSW workers compensation and injury management. They are not the same scheme as Commonwealth Comcare. Which scheme applies depends on the employer, employment status and statutory coverage.
+
+**Potential issue to test:** whether the correct scheme was identified; whether the person met the statutory definition of worker; whether injury, causation, notice and claim requirements were applied correctly; and whether rehabilitation and review obligations were observed.
+
+### 17.9 NSW public-sector ethics and conduct
+
+Relevant framework includes the [Government Sector Employment Act 2013 (NSW)](https://legislation.nsw.gov.au/), applicable regulations, NSW Government Sector Code of Ethics and Conduct, agency codes, delegations, records-management obligations and professional standards.
+
+**Potential issue to test:** whether a particular NSW public official acted honestly, fairly, respectfully, impartially, lawfully and with appropriate diligence under the code applicable to that officer. A code breach is not automatically a criminal offence or a private damages claim. The officer's employer, role, date and policy version must be identified.
+
+---
+
+## 18. INTERNATIONAL HUMAN-RIGHTS TREATIES AND PROTOCOLS
+
+Australia is party to seven core international human-rights treaties. The Attorney-General's Department explains that ratification creates obligations under international law. See [Australia's international human-rights system](https://www.ag.gov.au/rights-and-protections/human-rights-and-anti-discrimination/international-human-rights-system) and the [UN Treaty Body Database — Australia](https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Countries.aspx?CountryCode=AUS).
+
+### 18.1 Convention on the Rights of Persons with Disabilities (CRPD)
+
+Relevant provisions include:
+- Article 5 — equality and non-discrimination.
+- Article 9 — accessibility.
+- Article 12 — equal recognition before the law.
+- Article 13 — access to justice.
+- Article 19 — living independently and being included in the community.
+- Article 21 — freedom of expression and access to information.
+- Article 25 — health.
+- Article 28 — adequate standard of living and social protection.
+
+**Potential relevance:** guardianship, substituted decision-making, independent living, disability support, accessible complaint systems, participation in decisions and access to justice.
+
+**Qualification:** Australia has ratified the CRPD, but treaty provisions do not automatically operate as directly enforceable domestic causes of action unless incorporated into Australian law. They can inform interpretation, policy review and Australia's international accountability.
+
+### 18.2 International Covenant on Civil and Political Rights (ICCPR)
+
+Potentially relevant provisions include:
+- Article 6 — right to life.
+- Article 7 — prohibition of torture and cruel, inhuman or degrading treatment.
+- Article 9 — liberty and security of person.
+- Article 14 — equality before courts and tribunals and fair-hearing guarantees in its applicable scope.
+- Article 17 — privacy, family and home.
+- Article 19 — freedom of expression.
+- Article 26 — equality before the law and non-discrimination.
+
+**Potential relevance:** alleged threats, personal security, privacy, family life, expression, discrimination and access to fair processes.
+
+**Qualification:** the ICCPR does not turn every administrative refusal, financial restriction or distressing interaction into a treaty violation. The relevant state obligation, threshold, attribution and facts must be established.
+
+### 18.3 International Covenant on Economic, Social and Cultural Rights (ICESCR)
+
+Potentially relevant provisions include Article 11 (adequate standard of living, including housing) and Article 12 (highest attainable standard of health), alongside non-discrimination and progressive-realisation obligations.
+
+**Potential relevance:** accommodation instability, access to health services, material deprivation and disability-related supports.
+
+**Qualification:** these obligations have a distinct international-law structure and do not create an automatic domestic entitlement to a particular house, payment or service level.
+
+### 18.4 Convention against Torture (CAT)
+
+Articles 2, 13, 14 and 16 are potentially relevant to prevention, complaint, redress and other cruel, inhuman or degrading treatment.
+
+The threshold for torture is high and involves specific elements, including severe pain or suffering and the required purpose and official involvement. Not every instance of poor administration, neglect, distress, inadequate care or financial hardship constitutes torture. See the Australian Government's [public-sector guidance on torture and ill-treatment](https://www.ag.gov.au/rights-and-protections/human-rights-and-anti-discrimination/human-rights-scrutiny/public-sector-guidance-sheets/prohibition-torture-and-cruel-inhuman-or-degrading-treatment-or-punishment).
+
+### 18.5 Refugee Convention and the claim of asylum or internal displacement
+
+The [1951 Refugee Convention and 1967 Protocol](https://www.unhcr.org/about-unhcr/who-we-are/1951-refugee-convention) concern protection for a person outside their country of nationality or former habitual residence who meets the Convention definition. A person who is an Australian citizen and remains in Australia does not ordinarily become a Convention refugee in Australia merely because they describe themselves as politically exiled or internally displaced.
+
+The UN Guiding Principles on Internal Displacement are important standards but are not a treaty creating an Australian domestic asylum status. “Internally displaced” may describe a person's lived experience of being forced from home or ordinary residence; it should not be represented as a formal refugee determination.
+
+**Potential relevance:** human dignity, protection from harm, access to services and the human-rights consequences of displacement. A formal refugee/asylum claim would require a different factual and jurisdictional basis, usually involving protection sought outside the country of nationality.
+
+### 18.6 Treaty complaints and international communications
+
+Australia has accepted individual communications procedures under certain treaties. The Australian Government explains the system and its limits here: [Human Rights Communications](https://www.ag.gov.au/rights-and-protections/human-rights-and-anti-discrimination/human-rights-communications). Admissibility, exhaustion of domestic remedies, time limits, jurisdiction and whether Australia has accepted the relevant procedure must be assessed separately.
+
+---
+
+## 19. ITEMISED PROVISIONAL BREACH AND DUTY-FAILURE REGISTER
+
+The following register states the strongest candidate legal or ethical issues raised by the archive. “Potential breach” means a matter requiring proof; it is not a concluded finding.
+
+| No. | Duty / framework | Conduct to examine | Present assessment | Evidence needed for a concluded finding |
+|---:|---|---|---|---|
+| 1 | PID Act 2013 (Cth) | Incorrect eligibility, recipient, allocation or notification decision | **Open legal issue**; non-allocation is documented, illegality is not | Original disclosure, delegation, assessment, statutory version and reasons |
+| 2 | Ombudsman Act 1976 (Cth) | Complaint handling, restriction, failure to consider material or explain route | **Open administrative-law issue** | Full file, policy, restriction reasons, review and final outcome |
+| 3 | FOI Act 1982 (Cth) | Inadequate search, incorrect exemption, inadequate reasons | **Open FOI review issue** | Request, search record, decision, review reasons |
+| 4 | Privacy Act 1988 (Cth) | Unauthorised use/disclosure, inaccurate data, failure to secure or correct | **Not established from complaint references alone** | Disclosure chain, APP entity status, access logs, OAIC decision |
+| 5 | Disability Discrimination Act 1992 (Cth) | Less favourable treatment or failure to make reasonable adjustment | **Potentially engaged; causal link not yet established** | Specific decision, adjustment request, comparator and reasons |
+| 6 | Sex Discrimination Act 1984 (Cth) | Treatment because of sexual orientation | **Potentially engaged only if a covered act and causal link are shown** | Decision-maker knowledge, words, comparators and timing |
+| 7 | NDIS Act 2013 (Cth) | Plan decision, supports, review, provider compliance or delivery shortfall | **Mixed record: plan approval documented; adequacy and delivery open** | Full plan, implementation and provider records |
+| 8 | SRC Act 1988 (Cth) | Employment test, injury causation, compensation decision | **Adverse determination and AAT outcome documented; unlawful application not established** | Full reasons, employment evidence, medical and review record |
+| 9 | Public Service Act / APS Code | Honesty, integrity, care, diligence, respect and lawful conduct | **Possible conduct concern; no identified officer breach finding** | Officer identity, employment status, conduct and applicable code |
+| 10 | PGPA Act 2013 (Cth) | Improper use or management of public resources | **No specific breach established** | Relevant resource decision, authorisation, records and loss |
+| 11 | AFP Act / professional standards | Crime-report triage, investigation, record-keeping and complaint handling | **Process concern requires full police record** | Original report, event number, triage rationale, evidence and review |
+| 12 | Guardianship Act 1987 (NSW) | Failure to consider wishes, least restrictive alternative, necessity or scope | **Serious issue for review; actual order and decision needed** | Order, decision record, consultations, assessment and review |
+| 13 | NSW Trustee and Guardian Act 2009 | Financial management outside authority, inadequate consultation, accounting or property disposal | **Serious issue for independent accounting; breach not yet determined** | Orders, delegations, ledgers, sale authority, proceeds and reasons |
+| 14 | NSW fiduciary / trust principles | Conflict, unauthorised benefit, failure to account, improper use of entrusted property | **Conditional: applies only if the relevant relationship and duty are established** | Instrument creating the role, transaction, accounts, conflict and loss |
+| 15 | LECC Act 2016 (NSW) | Incorrect jurisdictional classification or failure to perform a statutory function | **Jurisdictional letter documented; error not established** | Complaint text, jurisdiction analysis, referral and review |
+| 16 | NSW Ombudsman Act 1974 | Failure to consider complaint or give proper reasons within statutory role | **Open administrative-law question** | Complete file and applicable policy |
+| 17 | Anti-Discrimination Act 1977 (NSW) | Disability or homosexuality discrimination, victimisation | **Potentially engaged; no completed discrimination finding identified** | Covered area, comparator, causation, protected attribute and detriment |
+| 18 | GIPA Act 2009 (NSW) | Unreasonable refusal, inadequate search, incorrect public-interest test | **Open access-to-information issue** | Application, search record, decision and review |
+| 19 | PPIP Act / HRIP Act (NSW) | Improper handling of personal or health information | **Open privacy issue** | Information flow, agency, authority, disclosure and access record |
+| 20 | Workers Compensation Acts | Wrong scheme, worker status, injury-management or claim-processing error | **Scheme and employment status need legal determination** | Engagement records, employer identity, injury and claims file |
+| 21 | NSW public-sector Code of Ethics | Integrity, impartiality, service, accountability and respect | **Potential conduct concern; not a court cause of action by itself** | Officer, code version, specific conduct and employer review |
+| 22 | CRPD | Equality, legal capacity, access to justice and independent living | **International obligation potentially relevant; not itself a finding** | State conduct, treaty nexus, domestic implementation and remedy |
+| 23 | ICCPR | Life, security, privacy, expression, equality and fair process | **Serious allegations require threshold-specific proof** | Risk evidence, state attribution, knowledge, response and remedy |
+| 24 | ICESCR | Housing, health and adequate standard of living | **Relevant to cumulative impact; not an automatic individual payment entitlement** | Material circumstances, state measures, discrimination and resources |
+| 25 | CAT | Torture or cruel, inhuman or degrading treatment | **High threshold; not established by administrative detriment alone** | Severity, purpose, official involvement, knowledge and response |
+| 26 | Refugee Convention / IDP principles | Claimed political exile or internal displacement | **Descriptive human-rights framing, not a demonstrated refugee status** | Cross-border element and Convention definition, if a formal claim is pursued |
+| 27 | Legal Aid Commission Act 1979 (NSW) and grant guidelines | Merits/means assessment, reasons, review and access to representation | **Negative merits advice documented; unlawful refusal not established** | Application, criteria, medical evidence, review and independent representation route |
+| 28 | Family Law Act 1975 (Cth) | Family-law rights in actual family-law proceedings | **Not generally engaged by adult family estrangement alone** | Existing proceedings, parenting/property/relationship issue or court order |
+| 29 | Procedural fairness / administrative law | Failure to disclose adverse material, hear the person, consider relevant matters or give reasons where required | **Decision-specific; cannot be inferred from adverse outcome** | Statutory context, decision record, submissions, reasons and prejudice |
+| 30 | Records and evidence integrity | Missing, altered, misattributed or incomplete records | **Audit question, not proof of deliberate destruction** | Original metadata, retention schedules, audit logs, hashes and chain of custody |
+
+### 19.1 Why “every law was breached” is not a defensible conclusion
+
+The archive spans multiple agencies and legal regimes. Some statutes apply only to Commonwealth bodies; others apply only in NSW; some apply only to particular kinds of employment, decision-making, service provision or personal information. Some laws impose duties on a specific office-holder, not on all officials. Some instruments are ethical codes rather than statutes. Some international treaties are binding on Australia internationally but not directly enforceable in domestic courts without implementing legislation.
+
+A legally robust report therefore does not say “every law was breached”. It identifies the exact provision, the person bound by it, the conduct that may contravene it and the evidence required. A blanket accusation would be easy to dismiss and could undermine the very documentary case the archive is intended to preserve.
+
+---
+
+## 20. THE CUMULATIVE-HARM ANALYSIS — THE SYSTEMIC QUESTION
+
+The cumulative question is whether a sequence of separate decisions, each confined to a narrow statutory threshold, left McLean without a practical route to resolve the underlying matters.
+
+The candidate sequence is:
+
+1. compensation access was tested through an employment-status threshold;
+2. public-interest disclosures were tested through public-official, authorised-recipient and disclosable-conduct thresholds;
+3. FOI requests were tested through search, exemption and exclusion rules;
+4. oversight complaints were tested through jurisdiction and complaint-handling discretion;
+5. a later Ombudsman service restriction affected the channel for further contact;
+6. guardianship and financial-management arrangements affected practical autonomy and access to resources;
+7. legal-aid advice assessed a grant as unlikely to meet the merits test on the material then supplied;
+8. NDIS plan approval existed, but the adequacy and delivery of supports remained separate questions.
+
+The effect may be a form of **administrative fragmentation**: each body answers its own limited question while the individual must carry the burden of moving between systems, reassembling the evidence, meeting new thresholds and funding the next step.
+
+This is a serious public-interest concern. It can be demonstrated through a request-to-outcome matrix and practical consequence audit. It does not, by itself, prove a common hidden instruction, malicious purpose or coordinated conspiracy.
+
+### 20.1 Evidence that could establish coordination or a mandate
+
+If a single express mandate existed, the strongest evidence would be:
+- written instructions or policy directions;
+- inter-agency agreements or joint operational plans;
+- cross-agency emails discussing McLean's case;
+- shared risk or intelligence assessments;
+- common decision templates or coordinated timing tied to communications between agencies;
+- records of meetings or briefings;
+- evidence that one institution influenced another's decision;
+- an admission or formal finding by a competent authority.
+
+If no express mandate existed, a functional pattern could still be established through:
+- consistent decision outcomes;
+- repeated use of the same inaccurate factual premise;
+- cross-references between agency files;
+- repeated referral loops with no accepting body;
+- inconsistent treatment compared with similarly situated people;
+- unexplained departures from policy;
+- cumulative consequences known to decision-makers.
+
+The report's current conclusion is that the functional-pattern hypothesis merits independent testing; a central directive has not been located in the reviewed sources.
+
+---
+
+## 21. HUMAN STORY, FAITH AND THE WITNESS — EVIDENTIARY BOUNDARIES
+
+McLean's account of family estrangement, the experience of excommunication, periods of homelessness, political exile as a description of lived exclusion, medical survival and alleged threats belongs in the report because the administrative record concerns a person, not a file number.
+
+The categories must remain clear:
+
+- **Clinical fact:** established by contemporaneous medical records, subject to clinical interpretation.
+- **Police fact:** established by a police record, event number, investigation or finding, within its actual scope.
+- **Family fact:** established by documents, messages or reliable witness evidence; motive requires separate proof.
+- **Personal testimony:** what McLean says he experienced and remembers.
+- **Allegation:** a claim requiring independent investigation.
+- **Spiritual testimony:** McLean's belief that God preserved his life and called him to bear witness.
+
+The absence of a professional denial is not proof of an assassination attempt. The absence of a formal finding is not proof that the allegation is false. The correct public presentation is to link the original report, identify what it records, and state what independent investigation has or has not established.
+
+The spiritual claim that McLean is God's chosen witness is his faith testimony. It is not a statutory or judicial finding. Its place in the Gospels and ministry is as a statement of vocation, endurance and witness, not as a substitute for proof of any legal allegation.
+
+---
+
+## 22. FINAL EXPANDED FINDING
+
+The government record is significant because it contains the institutions' own written acts and stated positions. It records decisions about compensation, public-interest disclosures, information access, oversight jurisdiction, disability funding, guardianship and financial administration. These records can be compared with the applications and evidence that preceded them, and with the real-world consequences that followed.
+
+The strongest present conclusion is that McLean experienced a sustained sequence of institutional processes in which legal status, jurisdiction, evidentiary thresholds, service restrictions, review pathways and financial decision-making had concrete consequences for his access to remedies and independence. The cumulative pattern warrants a coordinated, independent, cross-agency examination.
+
+The report does **not** convert each adverse decision into a legal breach. It identifies the precise legal frameworks that may apply, the candidate failures to test and the evidence required for a concluded finding. It does not claim that every public official is a fiduciary, that every family estrangement is a Family Law Act matter, that an Australian citizen residing in Australia automatically qualifies as an asylum seeker, or that international treaty ratification makes every treaty provision directly enforceable in domestic law.
+
+That discipline strengthens the case. It allows independent readers to distinguish what the documents prove, what they suggest, what remains unresolved and what must be put to the institutions.
+
+**The record should be judged by its contents, the decisions by their lawful basis, the consequences by their real effects, and every allegation by evidence.**
+
+**PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.**
