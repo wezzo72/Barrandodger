@@ -24,7 +24,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout website source
+      - name: Checkout only the website source
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -32,13 +32,18 @@ jobs:
             resonata-eternis/edition
           sparse-checkout-cone-mode: true
 
+      - name: Preserve the existing public URL path
+        run: |
+          mkdir -p _site/resonata-eternis/edition
+          cp -a resonata-eternis/edition/. _site/resonata-eternis/edition/
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload only the Resonata Eternis edition
+      - name: Upload the small website artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: resonata-eternis/edition
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
