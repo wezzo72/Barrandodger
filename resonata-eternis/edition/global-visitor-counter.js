@@ -9,8 +9,8 @@
   bar.setAttribute("role", "status");
   bar.setAttribute("aria-label", "Public global Resonata Eternis website visit counter");
   bar.innerHTML =
-    '<span class="resonata-counter-label">GLOBAL SITE VISITS</span>' +
-    '<div class="counterapi" ns="wezzo72.github.io" action="view" key="resonata-eternis-global" label="visits" noicon="true" style="min-height:28px"></div>' +
+    '<span class="resonata-counter-label">GLOBAL PAGE VIEWS</span>' +
+    '<div class="counterapi" ns="wezzo72.github.io" action="view" key="resonata-eternis-global" label="views" noicon="true" style="min-height:28px"></div>' +
     '<a class="resonata-counter-about" href="https://counterapi.com/wezzo72.github.io/view/resonata-eternis-global" target="_blank" rel="noopener">Public count &amp; trends</a>';
 
   var style = document.createElement("style");
