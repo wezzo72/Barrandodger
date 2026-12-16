@@ -10,6 +10,17 @@
 <link rel="stylesheet" href="site.css">
 <style>
 .manuscript{max-width:920px;margin:auto}.manuscript .title-page{text-align:center;padding:24px 0 48px;border-bottom:1px solid var(--line);margin-bottom:40px}.manuscript .title-page h1{font-size:clamp(32px,5vw,58px);line-height:1.08}.manuscript .subtitle{font-family:Georgia,serif;font-size:clamp(18px,2.5vw,25px);color:var(--gold2);line-height:1.4}.manuscript .author{letter-spacing:.08em;color:var(--gold);margin-top:25px}.manuscript .creed{font-family:Georgia,serif;font-size:clamp(18px,2vw,23px);line-height:1.65;text-align:center;padding:30px;border:1px solid var(--line);background:linear-gradient(145deg,#151f2d,#0d131d);margin:34px 0}.manuscript h2{font-size:clamp(25px,3vw,34px);font-weight:400;line-height:1.2;margin-top:58px}.manuscript h3{font-family:Georgia,serif;font-size:21px;color:var(--gold2)}.manuscript p{font-size:17px;line-height:1.85;color:#e3dccf}.manuscript .chapter{border-top:1px solid var(--line);padding-top:20px}.manuscript .source-list li{margin:10px 0;overflow-wrap:anywhere}.manuscript .source-list a{overflow-wrap:anywhere}.manuscript .qualification{border-left:3px solid var(--gold);padding:16px 20px;background:#ffffff08;margin:25px 0}.manuscript .toc{columns:2;column-gap:32px}.manuscript .toc li{break-inside:avoid;margin:7px 0}.manuscript .closing{text-align:center;font-family:Georgia,serif;font-size:clamp(20px,3vw,29px);line-height:1.65;color:var(--gold2);padding:40px 10px}
+
+/* Accessible, responsive presentation of the complete verbatim manuscript. */
+.verbatim-original{max-width:920px;margin:30px auto 0}
+.verbatim-original pre{box-sizing:border-box;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;tab-size:2;width:100%;margin:0;padding:clamp(20px,4vw,46px);border:1px solid var(--line);border-radius:16px;background:linear-gradient(155deg,#121b29 0%,#0b111b 100%);color:#eee6d9;font-family:Georgia,"Times New Roman",serif;font-size:clamp(16px,1.15vw,18px);line-height:1.9;letter-spacing:.005em;box-shadow:0 18px 48px #0005}
+.verbatim-original pre a{color:var(--gold2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.verbatim-original pre a:hover{color:#fff}
+.reader-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin:24px auto}
+.reader-tools button{font:inherit;color:var(--gold2);background:#ffffff0b;border:1px solid var(--line);border-radius:999px;padding:12px 18px;cursor:pointer}
+@media(max-width:600px){.verbatim-original pre{padding:19px 17px;font-size:16px;line-height:1.8;border-radius:10px}}
+@media print{.site-head,.hero,.reader-tools,.footer,.editorial-governance-bar{display:none!important}.section{padding:0!important}.manuscript{max-width:none}.verbatim-original pre{background:#fff!important;color:#111!important;border:0!important;box-shadow:none!important;padding:0!important;font-size:11pt!important;line-height:1.55!important;white-space:pre-wrap!important}.verbatim-original pre a{color:#111!important;text-decoration:none!important}}
+
 @media(max-width:600px){.manuscript p{font-size:16px}.manuscript .toc{columns:1}.manuscript .creed{padding:20px}}
 </style>
 </head>
