@@ -78,3 +78,9 @@ Preserve source wording and chronological context. Do not publish passwords, cre
 - Nine selected full threads retrieved; three full redacted threads reproduced in the batch. Remaining candidate bodies and full 89-row metadata export outstanding.
 - All 11 queries returned one page and no continuation token. Earlier 1–7 September query returned 50 and was split into daily searches, which returned 53 records.
 - Not complete: 2021 recipient-domain audit, remaining full threads, attachments, other months/years and cross-thread response classification remain outstanding.
+
+
+## Historical recovery — 17 December 2026 (2015–2019)
+
+- [2015–2019 historical sent-correspondence recovery](2026-12-17-2015-to-2019-historical-sent-correspondence-recovery.md): five disjoint annual `in:sent` date partitions, all supplied continuation tokens followed; 577 unique thread IDs from 577 returned records (2015: 125/3 pages; 2016: 113/3; 2017: 266/6; 2018: 22/1; 2019: 51/2). Connector estimates were inconsistent with retrieved totals; no omissions warning or continuation token remained. Heuristic screen flagged 72 institutional/public-service candidates, but all 577 raw threads are retained in the inventory. Three full threads preserved (AHPRA 2019, NDIS enquiries 2019, Victoria University QUEST 2017). Six selected full-thread reads were rate-limited (HTTP 429); IDs remain inventoried and require retry. Attachments not retrieved. This is not a completeness claim.
+
