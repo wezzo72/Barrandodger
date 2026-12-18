@@ -217,3 +217,12 @@ Next exact item: OFFICIAL-CORRESPONDENCE/CC-MULTI-AGENCY/FULL-THREADS/19aaed4708
 Still unexamined as bodies: the other four preserved full threads, the 235 CC summaries, the estimated mailbox, nineteen other repositories, and the evidence-folder PDFs not opened in earlier batches.
 
 Completion status: INCOMPLETE.
+
+
+## Execution batch 03 — 18 December 2026
+
+A live GitHub Contents API enumeration was performed for all eight exact government-labelled folders listed in the Myaidrive manifest. The resulting 184 file paths were recorded individually with byte size, Git blob SHA and direct source link in [MYAIDRIVE-GOVERNMENT-FOLDER-RECONCILIATION-BATCH-03.md](MYAIDRIVE-GOVERNMENT-FOLDER-RECONCILIATION-BATCH-03.md).
+
+Folder counts: official-drive 95; official-gmail 11; gmail-drive-sweep/01-official-government 21; gmail-drive-sweep/barrandodger-gmail-rest/01-official 19; google-drive-pdfs/official 9; google-drive-pdfs/official-other 20; gmail-pdfs/official 7; gmail-pdfs/correspondence 2. Total: 184 paths. This matches the manifest's path total. The live listing identifies 165 unique blob SHAs and 19 repeated-SHA groups, with 19 paths beyond the first occurrence. The detailed register records each duplicate group and every path. This batch completes only the path-level enumeration of these eight folders. It does not mean that all 184 files have been read or provenance-verified.
+
+**Continuation:** inspect the 184 individual files; verify original PDFs page-by-page; continue the full text extracts in small ranges; inspect all 2025 audit batches and the NSW Trustee & Guardian subdirectory; locate and retrieve the 20 unopened 2025 thread IDs; extract every recipient occurrence; continue recursive inventory of every other relevant repository. **Status remains IN PROGRESS.**
