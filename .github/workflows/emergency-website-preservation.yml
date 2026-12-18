@@ -1,0 +1,61 @@
+name: Emergency Website Preservation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/emergency-website-preservation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Prepare archive folder
+        run: mkdir -p website-backup
+
+      - name: Crawl public website
+        shell: bash
+        run: |
+          set -o pipefail
+          wget \
+            --mirror \
+            --recursive \
+            --level=inf \
+            --page-requisites \
+            --adjust-extension \
+            --convert-links \
+            --no-parent \
+            --domains=gods-witness-remains.grok.me \
+            --wait=1 \
+            --random-wait \
+            --tries=3 \
+            --timeout=30 \
+            --directory-prefix=website-backup \
+            https://gods-witness-remains.grok.me/ 2>&1 | tee crawl.log
+
+      - name: Count captured material
+        if: always()
+        run: |
+          echo "Files captured:"
+          find website-backup -type f | wc -l
+          echo "PDFs captured:"
+          find website-backup -type f -iname '*.pdf' | wc -l
+          echo "Archive size:"
+          du -sh website-backup || true
+
+      - name: Package crawl log
+        if: always()
+        run: cp crawl.log website-backup/CRAWL-LOG.txt || true
+
+      - name: Make downloadable preservation archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: witness-remains-website-preservation
+          path: website-backup/
+          if-no-files-found: warn
+          retention-days: 90
