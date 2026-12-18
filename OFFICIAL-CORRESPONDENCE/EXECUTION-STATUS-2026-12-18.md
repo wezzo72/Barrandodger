@@ -198,3 +198,22 @@ The 2025 audit folder was enumerated and contains batches 01–17 plus an NSW Tr
 **Next exact actions:** (1) enumerate all eight manifest folders recursively and reconcile their actual contents to the 184-path manifest; (2) inspect the original PDF bytes/pages using a working binary-capable retrieval and rendering route, beginning with the 2021 Commonwealth Ombudsman complaint and AAT/Comcare decision files; (3) continue the full-text extracts in small line ranges and record each individual agency message; (4) inspect all 17 2025 audit batches and the NSW Trustee & Guardian subdirectory, then search the available source inventories for the 20 missing IDs; (5) extract all recipient occurrences from each actual email message; (6) continue repository-tree enumeration.
 
 **Batch 02 status: PARTIAL. No completion certificate.**
+
+
+## 8. Batch 02 — message-level continuation, same day
+
+This section was added after the checkpoint above. It does not replace sections 1 to 7. It records messages opened after that checkpoint.
+
+Continuation marker at the start of this batch: preserved full threads had been counted. Message bodies had not all been classified.
+
+Opened and classified:
+
+- Thread 17505d0c8668336c, six messages. AHPRA Regulatory Advisor Tonya Grose confirmed receipt of emails of 18 September, 4 October and 7 October 2020 and later answered procedural questions. A delivery failure in the thread was to the sender's own full mailbox, not an agency refusal. No merits finding on the notification is in the six messages.
+- Thread 1a1948497463d02f, two messages. A 1 November 2026 statement, followed by a Gmail notice that the sending limit was reached and the message was not sent. Public headers omit personal addresses. Not a completed notification.
+- Thread 1956f3cbb0a28b6d. File declares 24 messages. Heading split recovered 21 blocks, each opened at the start. Verified: ART Sydney registry listing notice of 7 March 2025 for a directions hearing on 20 March 2025 before Deputy President Dordevic; delivery failures to icac.gov.au, an Amnesty address, police.nsw@police.nsw.gov.au, and repeated rejection of ombudsman@ombo.nsw.gov.au by the group mailbox; IBAC automated receipt; respondent's solicitor confirmed an appearance on 10 March 2025. No Tribunal merits decision is in the opened blocks.
+
+Next exact item: OFFICIAL-CORRESPONDENCE/CC-MULTI-AGENCY/FULL-THREADS/19aaed4708bef7e4-2026-12-08-preserved.md, message 1.
+
+Still unexamined as bodies: the other four preserved full threads, the 235 CC summaries, the estimated mailbox, nineteen other repositories, and the evidence-folder PDFs not opened in earlier batches.
+
+Completion status: INCOMPLETE.
