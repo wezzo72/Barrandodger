@@ -26,12 +26,20 @@ jobs:
             exit 1
           fi
           python scripts/dropbox_inventory.py
-      - name: Save inventory as private-to-repository workflow artifact
+      - name: Encrypt the inventory before artifact storage
+        env:
+          INVENTORY_ENCRYPTION_PASSPHRASE: ${{ secrets.INVENTORY_ENCRYPTION_PASSPHRASE }}
+        run: |
+          if [ -z "$INVENTORY_ENCRYPTION_PASSPHRASE" ]; then
+            echo "::error::Add INVENTORY_ENCRYPTION_PASSPHRASE in repository Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          tar -czf dropbox-inventory.tar.gz dropbox-inventory.csv dropbox-inventory-summary.json dropbox-inventory-summary.md
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in dropbox-inventory.tar.gz -out dropbox-inventory.tar.gz.enc -pass env:INVENTORY_ENCRYPTION_PASSPHRASE
+          rm -f dropbox-inventory.csv dropbox-inventory-summary.json dropbox-inventory-summary.md dropbox-inventory.tar.gz
+      - name: Save encrypted inventory artifact
         uses: actions/upload-artifact@v4
         with:
-          name: dropbox-inventory
-          path: |
-            dropbox-inventory.csv
-            dropbox-inventory-summary.json
-            dropbox-inventory-summary.md
+          name: dropbox-inventory-encrypted
+          path: dropbox-inventory.tar.gz.enc
           retention-days: 30
