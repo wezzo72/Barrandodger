@@ -192,3 +192,8 @@ The following year-partitioned searches were run across sent mail. Each query re
 - [2026 recent agency threads — full-text review](2026/2026-recent-agency-threads-full-text-review.md)
 
 A further 12 recent 2026 threads were retrieved in plain-text format for full-message review, containing 360 messages according to Gmail thread metadata. This sample has not yet been deduplicated against the earlier 80-thread audit. Personal email addresses in the inventory are represented as recipient domains where possible.
+
+
+## 21 December 2026 continuation — all-domain sent search
+
+- [Sent correspondence continuation — 21 December 2026](2026/2026-12-21-sent-correspondence-continuation.md): searched all sent mail for 1 January–31 December 2026 without restricting recipient domains. Retrieved 250 rows across 5 pages, deduplicated to 250 thread IDs; first-page estimate 201+. A first-pass recipient screen identified 85 institutional/public-service candidates. Two full threads were preserved and classified (NSW Ageing and Disability Commission referral/closure; YouTube Legal acknowledgement and procedural guidance). **Pagination remained open after page 5; this is not a complete 2026 export or complete historical archive.**
