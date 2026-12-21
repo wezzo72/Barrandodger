@@ -202,3 +202,5 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 ## All-domain continuation — 22 December 2026
 
 - [All-domain sent correspondence continuation — 22 December 2026](2026/2026-12-22-all-domain-sent-correspondence-continuation.md): re-opened the 2026 all-sent-mail search without recipient-domain restriction; retrieved pages 1–2 (50 threads each) with pagination token still present after page 2. Reviewed six selected threads, including IBAC automated acknowledgements, a YouTube Legal acknowledgement/procedural response, delivery failures, and a Gmail sending-limit notice. This is a continuation record, not an exhaustive 2026 or historical export.
+
+- [All-domain historical sent-mail coverage ledger — 22 December 2026](ALL-DOMAIN-HISTORICAL-COVERAGE-LEDGER-2026-12-22.md): first-page discovery checks for every year 2020–2026, with 50 rows and a continuation token in each year. None of the annual all-domain searches is complete.
