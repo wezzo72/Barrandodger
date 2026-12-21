@@ -197,3 +197,8 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 ## 21 December 2026 continuation — all-domain sent search
 
 - [Sent correspondence continuation — 21 December 2026](2026/2026-12-21-sent-correspondence-continuation.md): searched all sent mail for 1 January–31 December 2026 without restricting recipient domains. Retrieved 250 rows across 5 pages, deduplicated to 250 thread IDs; first-page estimate 201+. A first-pass recipient screen identified 85 institutional/public-service candidates. Two full threads were preserved and classified (NSW Ageing and Disability Commission referral/closure; YouTube Legal acknowledgement and procedural guidance). **Pagination remained open after page 5; this is not a complete 2026 export or complete historical archive.**
+
+
+## All-domain continuation — 22 December 2026
+
+- [All-domain sent correspondence continuation — 22 December 2026](2026/2026-12-22-all-domain-sent-correspondence-continuation.md): re-opened the 2026 all-sent-mail search without recipient-domain restriction; retrieved pages 1–2 (50 threads each) with pagination token still present after page 2. Reviewed six selected threads, including IBAC automated acknowledgements, a YouTube Legal acknowledgement/procedural response, delivery failures, and a Gmail sending-limit notice. This is a continuation record, not an exhaustive 2026 or historical export.
