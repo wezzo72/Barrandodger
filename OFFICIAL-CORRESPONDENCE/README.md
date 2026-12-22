@@ -209,3 +209,6 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 ## 23 December 2026 — date-partition continuation
 
 - [Gmail date-partition continuation — 23 December 2026](2026/2026-12-23-gmail-date-partition-continuation.md): fresh domain-neutral search for 21–22 December returned 6 thread summaries (estimate 6; continuation absent). Retrieved and preserved full plain-text bodies for the four-message YouTube Legal thread and the one-message xAI support thread, with contact-address redactions. Also checked 1–15 December 2026 (first 50, continuation present), 2020 Q1 (first 15; continuation absent) and pre-2020 (first 50; continuation present). The pre-2020 first page includes 2019 correspondence, confirming the archive must extend earlier than 2020. Attachments and remaining institutional candidates are not yet fully preserved. No completeness claim.
+
+
+- [Pagination page 02 — December 2026 and pre-2020 sent mail](INVENTORY/2026-12-23-pagination-page-02.md): re-ran first-page searches and used each returned continuation token to retrieve page 2. December 1–15 2026: 50 further thread rows; pre-2020: 50 further thread rows. Further tokens: December present, pre-2020 present. Rows require thread-ID deduplication; bodies not retrieved in this discovery-only batch.
