@@ -204,3 +204,8 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 - [All-domain sent correspondence continuation — 22 December 2026](2026/2026-12-22-all-domain-sent-correspondence-continuation.md): re-opened the 2026 all-sent-mail search without recipient-domain restriction; retrieved pages 1–2 (50 threads each) with pagination token still present after page 2. Reviewed six selected threads, including IBAC automated acknowledgements, a YouTube Legal acknowledgement/procedural response, delivery failures, and a Gmail sending-limit notice. This is a continuation record, not an exhaustive 2026 or historical export.
 
 - [All-domain historical sent-mail coverage ledger — 22 December 2026](ALL-DOMAIN-HISTORICAL-COVERAGE-LEDGER-2026-12-22.md): first-page discovery checks for every year 2020–2026, with 50 rows and a continuation token in each year. None of the annual all-domain searches is complete.
+
+
+## 23 December 2026 — date-partition continuation
+
+- [Gmail date-partition continuation — 23 December 2026](2026/2026-12-23-gmail-date-partition-continuation.md): fresh domain-neutral search for 21–22 December returned 6 thread summaries (estimate 6; continuation absent). Retrieved and preserved full plain-text bodies for the four-message YouTube Legal thread and the one-message xAI support thread, with contact-address redactions. Also checked 1–15 December 2026 (first 50, continuation present), 2020 Q1 (first 15; continuation absent) and pre-2020 (first 50; continuation present). The pre-2020 first page includes 2019 correspondence, confirming the archive must extend earlier than 2020. Attachments and remaining institutional candidates are not yet fully preserved. No completeness claim.
