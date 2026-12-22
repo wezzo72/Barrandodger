@@ -222,3 +222,14 @@ This schedule itemises every SP-000–SP-031 record in the 8 December 2026 spiri
 [Earlier Digital Legacy, Gospels, Church, Ministry and Cryptographic Preservation Register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/BARRAN-DODGER-DIGITAL-LEGACY-AND-CRYPTOGRAPHIC-PRESERVATION-REGISTER-2026-12-22.md)
 
 Both documents are finding aids. Neither claims that every listed work has already been independently authenticated or Bitcoin-anchored.
+
+
+---
+
+## 13. STAGE 2 — EXACT-FILE SHA-256 VERIFICATION (22 DECEMBER 2026)
+
+[Open the Stage 2 Exact-File SHA-256 Verification Register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/STAGE-2-EXACT-FILE-SHA256-VERIFICATION-2026-12-22.md)
+
+Stage 2 records actual byte-level retrieval and SHA-256 calculation for 11 PDFs from the public `wezzo72/Backup` repository. Ten retrieved objects agree with their Stage 1 catalogue Git blob identifiers and byte counts. One discrepancy is expressly recorded for SP-006: the retrieved file is 4,997,508 bytes with a different Git blob SHA from the 469,402-byte object recorded in the catalogue. The report includes the exact computed SHA-256 values, paths, byte counts, PDF signature checks, limitations, and the next repository-history, mirror-comparison and timestamp-verification steps.
+
+**Scope limitation:** This is an 11-file byte-level verification pass, not a complete verification of all 32 catalogue entries, all mirrors, or Bitcoin anchoring. No OpenTimestamps receipt or Bitcoin inclusion has been verified against these 11 digests in this stage.
