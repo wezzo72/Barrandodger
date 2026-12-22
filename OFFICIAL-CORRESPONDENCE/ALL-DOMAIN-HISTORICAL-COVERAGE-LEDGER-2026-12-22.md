@@ -32,3 +32,15 @@ The archive must not assume that relevant correspondence ends at `.gov.au`. The 
 - No statement that a message was unanswered should be made until the relevant thread and subsequent mailbox searches have been checked.
 
 **Coverage status: partial discovery only.**
+
+
+## 23 December 2026 date-partition checks
+
+| Query | Returned | Estimate | Continuation | Status |
+|---|---:|---:|---|---|
+| `in:sent after:2026/12/21 before:2026/12/24` | 6 | 6 | Absent | Retrieved date window |
+| `in:sent after:2026/12/01 before:2026/12/16` | 50 | 201+ | Present | First page only |
+| `in:sent after:2020/01/01 before:2020/04/01` | 15 | 15 | Absent | First page only |
+| `in:sent before:2020/01/01` | 50 | 201 | Present | First page only; includes 2019 records |
+
+The 2019 results establish that a 2020–2026-only scope would omit earlier correspondence. All these inventories require pagination and deduplication by Gmail thread ID. The new 21–22 December batch preserves complete text bodies for two selected threads; remaining messages and attachments are outstanding. Search results are not proof of institutional response status until full threads are reviewed.
