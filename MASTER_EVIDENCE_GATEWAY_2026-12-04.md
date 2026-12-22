@@ -209,3 +209,16 @@ It requires verification of identity, role, specific conduct, knowledge, authori
 This expanded register itemises the 32 records in the 8 December 2026 spiritual/prophetic catalogue, identifies additional Gospel and theological works by public source path, records the Church/ministry/publishing repositories named in this gateway, and sets out the actual SHA-256, OpenTimestamps and Bitcoin status statements located during inspection. It distinguishes catalogue entries from exact-file matches, recorded hashes from recomputed hashes, pending timestamp submissions from Bitcoin-confirmed proofs, and repository identity from legal organisational status. It also preserves adverse verification findings and gives an independent repeatable verification procedure.
 
 **Scope limitation:** This is a source-linked finding aid, not a certification that every work has been opened, authenticated, authored by a particular person, or anchored in a Bitcoin block. The register states the precise limitations and open tasks.
+
+
+---
+
+## 12. STAGE 1 — INDIVIDUAL-FILE VERIFICATION SCHEDULE (SP-000–SP-031)
+
+[Open the complete 32-item verification schedule](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/STAGE-1-INDIVIDUAL-FILE-VERIFICATION-SCHEDULE-SP-000-031-2026-12-22.md)
+
+This schedule itemises every SP-000–SP-031 record in the 8 December 2026 spiritual/prophetic catalogue. It records the catalogue's direct source links, Git blob identifiers, reported byte sizes, repository-location counts, classification and the precise next verification action for each item. It distinguishes catalogue-level matches from independent SHA-256 calculations and individually verified OpenTimestamps/Bitcoin proofs.
+
+[Earlier Digital Legacy, Gospels, Church, Ministry and Cryptographic Preservation Register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/BARRAN-DODGER-DIGITAL-LEGACY-AND-CRYPTOGRAPHIC-PRESERVATION-REGISTER-2026-12-22.md)
+
+Both documents are finding aids. Neither claims that every listed work has already been independently authenticated or Bitcoin-anchored.
