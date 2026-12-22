@@ -154,3 +154,14 @@ The full path, source repository, byte count, Git blob identifier and SHA-256 di
 [Corpus PDF SHA-256 Verification — Batch 0001 (25 records)](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-SHA256-BATCH-0001-2026-12-22.csv)
 
 This is the first 25 of 3,215 unique complete-PDF records (0.78% by record count). It is a deterministic index-order batch, not a representative sample. These 25 have been byte-fingerprinted, not yet text-extracted, OCR-processed, read or substantively analysed. No Bitcoin timestamp claim is made.
+
+
+## 13. SECOND CORPUS-WIDE BYTE-VERIFICATION BATCH
+
+The second deterministic batch covers unique-PDF index records 26–50. All 25 files were retrieved from their first listed repository locations, decoded to bytes, checked for the `%PDF-` signature, and assigned SHA-256 digests. Every retrieved Git blob ID and byte length matched the source index.
+
+**Cumulative result:** 50 of 3,215 unique complete-PDF records have now been retrieved and byte-fingerprinted (1.56%). Across the two batches, 50/50 retrieved files have PDF signatures and 50/50 match the index's Git blob IDs and byte lengths. No retrieval failure or mismatch has occurred in these first two batches.
+
+[Corpus PDF SHA-256 Verification — Batch 0002 (25 records)](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-SHA256-BATCH-0002-2026-12-22.csv)
+
+The batches follow the index's existing order and are not representative samples. The 50 files have been byte-fingerprinted; they have not yet been text-extracted, OCR-processed, read or substantively reviewed. No Bitcoin timestamp claim is made.
