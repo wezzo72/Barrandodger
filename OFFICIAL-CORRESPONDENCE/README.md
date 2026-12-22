@@ -212,3 +212,6 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 
 
 - [Pagination page 02 — December 2026 and pre-2020 sent mail](INVENTORY/2026-12-23-pagination-page-02.md): re-ran first-page searches and used each returned continuation token to retrieve page 2. December 1–15 2026: 50 further thread rows; pre-2020: 50 further thread rows. Further tokens: December present, pre-2020 present. Rows require thread-ID deduplication; bodies not retrieved in this discovery-only batch.
+
+
+- [Historical 2019–2020 AHPRA, NDIS and OVIC threads](HISTORICAL/2019-2020-AHPRA-NDIS-OVIC-threads.md): three selected full-thread body captures retrieved 23 December 2026 (AHPRA 3 messages; NDIS 1; OVIC 1). AHPRA includes an agency response; NDIS and OVIC have no reply located in the retrieved thread only. Not a complete historical export.
