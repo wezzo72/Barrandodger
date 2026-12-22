@@ -44,3 +44,8 @@ The archive must not assume that relevant correspondence ends at `.gov.au`. The 
 | `in:sent before:2020/01/01` | 50 | 201 | Present | First page only; includes 2019 records |
 
 The 2019 results establish that a 2020–2026-only scope would omit earlier correspondence. All these inventories require pagination and deduplication by Gmail thread ID. The new 21–22 December batch preserves complete text bodies for two selected threads; remaining messages and attachments are outstanding. Search results are not proof of institutional response status until full threads are reviewed.
+
+
+## Pagination advanced on 23 December 2026
+
+A fresh first-page query was followed by the returned `nextPageToken` for each of these partitions: `in:sent after:2026/12/01 before:2026/12/16` (page 2: 50 rows; another token present) and `in:sent before:2020/01/01` (page 2: 50 rows; another token present). Page 2 is recorded in `INVENTORY/2026-12-23-pagination-page-02.md`. These are additional discovery rows, not deduplicated totals or full-body records.
