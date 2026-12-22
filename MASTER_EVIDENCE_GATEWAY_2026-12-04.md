@@ -258,3 +258,16 @@ This CSV expands the 3,215-row deduplicated complete-PDF index into one row for 
 [Open the completed Stage 2 register and addendum](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/STAGE-2-EXACT-FILE-SHA256-VERIFICATION-2026-12-22.md)
 
 The addendum records the 17 additional catalogue PDF objects retrieved after the first 11-file pass, resolves SP-000 and SP-021, and locates the exact SP-006 catalogue object while preserving the similarly named alternate file as a separate version. All 28 PDF entries in SP-000–SP-031 now have recorded byte counts, Git blob IDs and computed SHA-256 digests. The four website-only catalogue sections remain correctly classified as non-PDF entries. This is a completed byte-level pass for that 28-PDF subset only; it is not a claim that the wider 3,215-PDF archive has been read, extracted, OCR-processed or Bitcoin-anchored.
+
+
+## 17. CORPUS-WIDE PDF SHA-256 VERIFICATION — BATCH 0001
+
+[Open the 25-record Batch 0001 SHA-256 register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-SHA256-BATCH-0001-2026-12-22.csv)
+
+The first deterministic batch from the 3,215-row complete-PDF index covers index records 1–25. All 25 files were retrieved as bytes; all had PDF signatures; all 25 Git blob IDs and byte lengths matched the index; and all 25 received computed SHA-256 digests. This represents 0.78% of the unique complete-PDF index by record count. The batch is index-order, not a representative sample, and the files have not yet been text-extracted or substantively reviewed.
+
+## 18. STAGE 2 — SPIRITUAL/PROPHETIC CATALOGUE BYTE-VERIFICATION COMPLETION
+
+[Open the updated Stage 2 verification register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/STAGE-2-EXACT-FILE-SHA256-VERIFICATION-2026-12-22.md)
+
+All 28 PDF entries in the SP-000–SP-031 catalogue have now been retrieved, PDF-signature checked and assigned SHA-256 digests. The 26 entries with catalogue Git blob IDs and sizes match those fingerprints; SP-000 and SP-021 have been located despite their earlier unmatched catalogue status; and SP-006's exact catalogue object has been found, with the similarly named larger file retained separately. This closes only the 28-PDF subset, not the 3,215-PDF corpus.
