@@ -271,3 +271,10 @@ The first deterministic batch from the 3,215-row complete-PDF index covers index
 [Open the updated Stage 2 verification register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/STAGE-2-EXACT-FILE-SHA256-VERIFICATION-2026-12-22.md)
 
 All 28 PDF entries in the SP-000–SP-031 catalogue have now been retrieved, PDF-signature checked and assigned SHA-256 digests. The 26 entries with catalogue Git blob IDs and sizes match those fingerprints; SP-000 and SP-021 have been located despite their earlier unmatched catalogue status; and SP-006's exact catalogue object has been found, with the similarly named larger file retained separately. This closes only the 28-PDF subset, not the 3,215-PDF corpus.
+
+
+## 19. CORPUS-WIDE PDF SHA-256 VERIFICATION — BATCH 0002
+
+[Open the 25-record Batch 0002 SHA-256 register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-SHA256-BATCH-0002-2026-12-22.csv)
+
+Batch 0002 covers unique-PDF index records 26–50. All 25 were retrieved as bytes, all had PDF signatures, all Git blob IDs and byte lengths matched the source index, and all received computed SHA-256 digests. Cumulative coverage across Batches 0001 and 0002 is 50 of 3,215 unique complete PDFs (1.56%). This is byte-level verification only; content extraction and substantive review remain outstanding.
