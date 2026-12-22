@@ -12,7 +12,7 @@
 
 This schedule covers every record SP-000 through SP-031 in the 8 December 2026 catalogue. It transcribes the catalogue's identifiers, titles, filenames or locators, public source links, Git blob IDs, byte sizes, repository-location counts and bibliographic status.
 
-This is a verification schedule, not a declaration that the 32 works have all been downloaded, read, authenticated or independently timestamped. The catalogue reports that 27? [count to verify from item statuses] records have a unique PDF-index match; two entries are expressly unmatched; four are website sections rather than separate PDF publications. The per-item classifications below, rather than this summary sentence, control if any count is different.
+This is a verification schedule, not a declaration that the 32 works have all been downloaded, read, authenticated or independently timestamped. The catalogue classifies 26 records as matched to the unique PDF index, two entries as expressly unmatched, and four entries as website sections rather than separate PDF publications. These counts are derived directly from the 32 rows in the CSV.
 
 ### 1.1 Four levels that must not be confused
 
