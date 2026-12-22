@@ -139,3 +139,18 @@ It does **not** establish that every PDF has been downloaded, opened, OCR-proces
 - `finding-aid-all-sources.html`
 
 **Controlling principle:** Preservation first. Examination second. Conclusion last. The corpus, not a selected catalogue, is the denominator.
+
+
+---
+
+## 12. FIRST CORPUS-WIDE BYTE-VERIFICATION BATCH
+
+The first deterministic batch was taken from rows 1–25 of the 3,215-row unique complete-PDF index, in the index's existing order. For each row, the first listed repository location was retrieved as base64, decoded to bytes, checked for the `%PDF-` signature, and independently assigned a SHA-256 digest. The returned Git blob and byte length were compared with the index record.
+
+**Result: 25 of 25 files retrieved; 25 of 25 PDF signatures present; 25 of 25 Git blob IDs and byte lengths match the source index.** No mismatch or retrieval failure occurred in this batch.
+
+The full path, source repository, byte count, Git blob identifier and SHA-256 digest for each item are in the companion CSV:
+
+[Corpus PDF SHA-256 Verification — Batch 0001 (25 records)](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-SHA256-BATCH-0001-2026-12-22.csv)
+
+This is the first 25 of 3,215 unique complete-PDF records (0.78% by record count). It is a deterministic index-order batch, not a representative sample. These 25 have been byte-fingerprinted, not yet text-extracted, OCR-processed, read or substantively analysed. No Bitcoin timestamp claim is made.
