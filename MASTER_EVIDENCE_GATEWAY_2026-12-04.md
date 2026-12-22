@@ -233,3 +233,14 @@ Both documents are finding aids. Neither claims that every listed work has alrea
 Stage 2 records actual byte-level retrieval and SHA-256 calculation for 11 PDFs from the public `wezzo72/Backup` repository. Ten retrieved objects agree with their Stage 1 catalogue Git blob identifiers and byte counts. One discrepancy is expressly recorded for SP-006: the retrieved file is 4,997,508 bytes with a different Git blob SHA from the 469,402-byte object recorded in the catalogue. The report includes the exact computed SHA-256 values, paths, byte counts, PDF signature checks, limitations, and the next repository-history, mirror-comparison and timestamp-verification steps.
 
 **Scope limitation:** This is an 11-file byte-level verification pass, not a complete verification of all 32 catalogue entries, all mirrors, or Bitcoin anchoring. No OpenTimestamps receipt or Bitcoin inclusion has been verified against these 11 digests in this stage.
+
+
+---
+
+## 14. CORPUS-WIDE BASELINE AND COVERAGE REGISTER — 22 DECEMBER 2026
+
+[Open the Corpus-Wide Baseline and Coverage Register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-WIDE-BASELINE-AND-COVERAGE-REGISTER-2026-12-22.md)
+
+This is the controlling scope correction. The 32-item spiritual/prophetic catalogue is only one subset and is not the denominator for the archive examination. The repository's 4 October 2026 machine-readable index contains 3,215 unique complete-PDF records. The accompanying manifest reports 3,667 unique PDF blobs including stubs, 10,001 PDF path instances, 21,211 archive-path instances, 8,822 unique archive-path blobs and material across eight repositories. The register parses the 3,215-row index, records repository-level counts, non-PDF file types, path-keyword classifications, the manifest/changelog discrepancy and the full corpus-wide examination plan.
+
+The figures are dated source-inventory claims, not a fresh live recount or proof that every file has been opened. The register explicitly separates inventory, retrieval, extraction, substantive review, hash verification and timestamp verification. It requires coverage denominators and prohibits describing a partial sample as a complete examination.
