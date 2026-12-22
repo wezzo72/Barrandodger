@@ -244,3 +244,10 @@ Stage 2 records actual byte-level retrieval and SHA-256 calculation for 11 PDFs 
 This is the controlling scope correction. The 32-item spiritual/prophetic catalogue is only one subset and is not the denominator for the archive examination. The repository's 4 October 2026 machine-readable index contains 3,215 unique complete-PDF records. The accompanying manifest reports 3,667 unique PDF blobs including stubs, 10,001 PDF path instances, 21,211 archive-path instances, 8,822 unique archive-path blobs and material across eight repositories. The register parses the 3,215-row index, records repository-level counts, non-PDF file types, path-keyword classifications, the manifest/changelog discrepancy and the full corpus-wide examination plan.
 
 The figures are dated source-inventory claims, not a fresh live recount or proof that every file has been opened. The register explicitly separates inventory, retrieval, extraction, substantive review, hash verification and timestamp verification. It requires coverage denominators and prohibits describing a partial sample as a complete examination.
+
+
+## 15. COMPLETE-PDF PATH-INSTANCE REGISTER — 22 DECEMBER 2026
+
+[Open the 7,329-row complete-PDF path-instance register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-PATH-INSTANCE-REGISTER-2026-12-22.csv)
+
+This CSV expands the 3,215-row deduplicated complete-PDF index into one row for every recorded repository path instance: 7,329 rows in total. It preserves the filename, Git blob ID, indexed size, overlapping path-keyword categories, owner, repository, exact repository path and source-index blob ID. Exact-byte duplicates remain linked by Git blob ID while every repository location is retained. This is a derived register from the published index, not a fresh Git-tree crawl or proof that each file has been retrieved and opened.
