@@ -198,3 +198,14 @@ This addendum establishes a mandatory person-by-person investigative workstream 
 It requires verification of identity, role, specific conduct, knowledge, authority, response, corroboration, contradictory evidence and causation. It does not declare any named person guilty. The addendum distinguishes what the retrieved archive actually shows from Barran's allegations and identifies the original records still needed.
 
 **Scope note:** The addendum is a preliminary review of selected material, not a claim that every file in every repository has been individually opened. The original gateway and prior report versions remain preserved in Git history.
+
+
+---
+
+## 11. DIGITAL LEGACY, GOSPELS, CHURCH, MINISTRY AND CRYPTOGRAPHIC PRESERVATION REGISTER — 22 DECEMBER 2026
+
+[Open the full Digital Legacy, Gospels, Church, Ministry and Cryptographic Preservation Register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/BARRAN-DODGER-DIGITAL-LEGACY-AND-CRYPTOGRAPHIC-PRESERVATION-REGISTER-2026-12-22.md)
+
+This expanded register itemises the 32 records in the 8 December 2026 spiritual/prophetic catalogue, identifies additional Gospel and theological works by public source path, records the Church/ministry/publishing repositories named in this gateway, and sets out the actual SHA-256, OpenTimestamps and Bitcoin status statements located during inspection. It distinguishes catalogue entries from exact-file matches, recorded hashes from recomputed hashes, pending timestamp submissions from Bitcoin-confirmed proofs, and repository identity from legal organisational status. It also preserves adverse verification findings and gives an independent repeatable verification procedure.
+
+**Scope limitation:** This is a source-linked finding aid, not a certification that every work has been opened, authenticated, authored by a particular person, or anchored in a Bitcoin block. The register states the precise limitations and open tasks.
