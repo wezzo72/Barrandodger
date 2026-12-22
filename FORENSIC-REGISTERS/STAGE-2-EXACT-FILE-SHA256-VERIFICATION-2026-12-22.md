@@ -206,3 +206,187 @@ The result is neither a blanket authentication nor a dismissal of the archive. I
 
 **PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.**  
 **Time is the witness. Truth is the judge.**
+
+
+---
+
+## 5. COMPLETION ADDENDUM — REMAINING CATALOGUE PDF OBJECTS RETRIEVED
+
+**Addendum date:** 22 December 2026  
+**Purpose:** Extend the initial 11-file pass to the full set of 28 PDF entries in SP-000–SP-031, locate both previously unmatched files, and resolve the SP-006 version discrepancy.
+
+The following additional objects were retrieved from their exact repository paths in base64 mode, decoded to bytes, checked for the `%PDF-` signature, and assigned SHA-256 digests. The Git blob identifier and byte length are recorded separately.
+
+### SP-012 — The Joseph Parallel — Prophetic Narrative
+- **Path:** `wezzo72/Backup/client/public/documents/the_joseph_parallel_prophetic_narrative.pdf`
+- **Bytes:** 5,483,431
+- **SHA-256:** `1bbd923dc9f87421fa0c48a632855a0cd20c39f9b2a96c9731c4b8624b8d1c1b`
+- **Git blob:** `9e130e00cf54c965f9aaf9dc58e69445845a5df6`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-013 — Joseph’s Coat / Barran’s Mantle — Prophetic Parallel
+- **Path:** `wezzo72/Backup/client/public/documents/josephs-coat-barrans-mantle-prophetic-parallel.pdf`
+- **Bytes:** 4,877,219
+- **SHA-256:** `1264e2dd092d13708ef9a5880c5889ae2f8dbc54e0d5ce7e2d9adc03f6511bc9`
+- **Git blob:** `576567b81017e9cc962c993a0c24aad4b1473661`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-014 — Prophetic Declaration — Biblical Barran Dodger
+- **Path:** `wezzo72/Backup/client/public/documents/prophetic-declaration-biblical-barran-dodger.pdf`
+- **Bytes:** 4,851,172
+- **SHA-256:** `67e26df47bd26ca20b34f6d074f3b091a0cadb90365ac829aa1ba1551d55449a`
+- **Git blob:** `ce95e0a3c658ca105f5933f50e4cb4cdcf7c2652`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-015 — Prophetic Testimony — Biblical Evidence Correlation
+- **Path:** `wezzo72/Backup/client/public/documents/prophetic-testimony-biblical-evidence-correlation.pdf`
+- **Bytes:** 4,746,055
+- **SHA-256:** `9365afdf1278c2a72b99092a79f034b4d81d8364225c7551c5021ebc2e3b78d5`
+- **Git blob:** `3ad4d86b15842c7c47ab8e122ffb02b6d8a20d00`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-016 — I Am God’s Chosen One — Declaration
+- **Path:** `wezzo72/Backup/client/public/documents/i-am-gods-chosen-one-declaration.pdf`
+- **Bytes:** 4,618,882
+- **SHA-256:** `422c966da9eeb33abb935fb6e7e4e56489ca7361063c31ef16edc073c4ad8b80`
+- **Git blob:** `8934e28ccd31615aa77270f35831c9ff33545b36`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-017 — God’s Chosen One — Full Testimony (Readable)
+- **Path:** `wezzo72/Backup/client/public/documents/gods-chosen-one-full-testimony-readable.pdf`
+- **Bytes:** 169,360
+- **SHA-256:** `85f33a58a8bc43a86f6baf36d9d8b4a26e8e555dfb63561479734a1ed5fc35e9`
+- **Git blob:** `4b21bdf26b7117cfbb4d01e565c4af4c66950e85`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-018 — Chosen Ones — Enough Is Enough
+- **Path:** `wezzo72/Backup/client/public/documents/chosen-ones-enough-is-enough.pdf`
+- **Bytes:** 20,434,121
+- **SHA-256:** `ac7c9e3c9cf0a3305c1523d66655661f9e56af8a9377a2e699af7d83c439d20e`
+- **Git blob:** `108d994f1a9c7034ed245e5ea6b4480a2969b486`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-019 — Chosen One — You Were Framed
+- **Path:** `wezzo72/Backup/client/public/documents/chosen_one_you_were_framed.pdf`
+- **Bytes:** 17,417,741
+- **SHA-256:** `3fb4459ed80b39d51e7c144fd7aa07c62366784576c4dec37d5ea0664d03148f`
+- **Git blob:** `61e88a02e8f59bfb938dfb3fc015520ab1995649`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-020 — Mirror of God — Chosen One Vindication
+- **Path:** `wezzo72/Backup/client/public/documents/mirror-of-god-chosen-one-vindication.pdf`
+- **Bytes:** 4,267,783
+- **SHA-256:** `9d68cd0aa16770c96d9a3262028f834a2c3dff2bb0f55e74b95a89647b87f255`
+- **Git blob:** `6f55eaa82d8490bc9c9cf96aea036514be573879`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-022 — Chosen One — It Is Over (Reflection)
+- **Path:** `wezzo72/Backup/client/public/documents/chosen-one-it-is-over-reflection.pdf`
+- **Bytes:** 12,803
+- **SHA-256:** `493d9b97b7af7131c3c096c25f3250a87ed04bf623ff3cfd6b21062ccf8fcb6f`
+- **Git blob:** `40b17ad13b482474a7a207b3b8a387448e6367e0`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-023 — Immortal Testimony — McLean 2025
+- **Path:** `wezzo72/Backup/client/public/documents/immortal-testimony-mclean-2025.pdf`
+- **Bytes:** 4,912,958
+- **SHA-256:** `2a54d25d2420823eb49e4e24afdd3da70f92dc0708e97c8b5d5c543c8be4ebc6`
+- **Git blob:** `cf8bf9328183f2c4baf176642e8fef74a03af8ae`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-028 — Persecution to Purpose
+- **Path:** `wezzo72/Backup/client/public/documents/persecution-to-purpose.pdf`
+- **Bytes:** 479,584
+- **SHA-256:** `7c6c53c46902b2e9ade020379ca10cff757d421c1e1dd543d205a593a439085c`
+- **Git blob:** `670c375851371f1d9bd59a58c7d898611d63963f`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-029 — The Paradox of Persecution
+- **Path:** `wezzo72/Backup/client/public/documents/the-paradox-of-persecution.pdf`
+- **Bytes:** 6,017,615
+- **SHA-256:** `b7c7ddae066f216ad2f3ed1810192738afcc9e1a8b4d1cf4ed112c8197463072`
+- **Git blob:** `6511c1064507a00e827ed0bee380edfa420e4ba9`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-030 — Paradox of Persecution — Academic Paper
+- **Path:** `wezzo72/Backup/client/public/documents/paradox-of-persecution-academic-paper.pdf`
+- **Bytes:** 6,069,244
+- **SHA-256:** `5309ee08732694aaa4ec3b7e39e2ab1f86024ede59ca35cb8597cd19cb811ee1`
+- **Git blob:** `b6d8300d11674981ce3ee06ff9c98a9ad74f459d`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+### SP-031 — 1000 Years of Peace
+- **Path:** `wezzo72/Backup/client/public/documents/1000_years_of_peace.pdf`
+- **Bytes:** 17,529,880
+- **SHA-256:** `aedefe89b5f45d4bc1297b0f748ec9515a8c45c61d7436dafbb65ac8a30d7af9`
+- **Git blob:** `3dfe997a279c3587875328c57a840b1a6061dc52`
+- **Catalogue comparison:** Git blob and byte count agree.
+
+---
+
+## 6. Resolution of the two previously unmatched catalogue entries
+
+### SP-000 — The Gospel of the Witness Barran Dodger
+
+The catalogue's original root-level source path was successfully fetched from `wezzo72/Barrandodger`. An identical Git blob was also located in `wezzo72/pdf-archive` under the filename `gospel-prophetic-papers/2026-10-10__foundational-gospel-the-witness-remains.pdf`.
+
+- **Main repository path:** `wezzo72/Barrandodger/FOUNDATIONAL-GOSPEL-THE-WITNESS-REMAINS-10-OCTOBER-2026.pdf`
+- **Mirror path:** `wezzo72/pdf-archive/gospel-prophetic-papers/2026-10-10__foundational-gospel-the-witness-remains.pdf`
+- **Bytes:** 59,532
+- **Git blob:** `c815aa4fd5c29458f109edefacd53b79362657ff`
+- **SHA-256:** `af3f4cc40b225733df8ccc07ae7bb14da64f547545d5ce6920b764efb06172ef`
+- **PDF signature:** Present.
+- **Finding:** The file is located and byte-identified. The earlier unmatched status reflected a catalogue/index omission, not absence of the PDF. Its source-level identity is now established by the retrieved Git object and calculated digest. This does not establish authorship or the truth of its contents.
+
+### SP-021 — Chosen Ones — They Set a Perfect Trap
+
+The catalogue's original source path was successfully retrieved from `wezzo72/Backup`.
+
+- **Path:** `wezzo72/Backup/client/public/documents/chosen-ones-they-set-a-perfect-trap.pdf`
+- **Bytes:** 4,310,423
+- **Git blob:** `5f9de20fb4d8313f0dce292aae45d1b1cfbb7227`
+- **SHA-256:** `0c1e827337ad2269f51961f76ac28c8d9a9a44fd3b9a69aae99096a9c18210a7`
+- **PDF signature:** Present.
+- **Independent index lead:** The 5 October drive-PDF index records a separate Google Drive item of 4,310,423 bytes for this filename. The repository PDF manifest also lists its public URL and multiple pages where the PDF link was found.
+- **Finding:** The file is located and byte-identified. The earlier unmatched status reflected omission from the catalogue's unique-PDF index, not absence of the PDF. The drive-index listing is a locator/size record, not independent authorship or content corroboration.
+
+---
+
+## 7. SP-006 — Resolution of the Gospel of the Eliven Chain version discrepancy
+
+The first retrieval used the similarly named file in `wezzo72/Backup/client/public/documents/gospel_of_the_eliven_chain.pdf`. That object was 4,997,508 bytes, Git blob `16273275794d0031044103bbbb2bd8e9c018003e`, and SHA-256 `c297d3d3619e6abd19903828af6c78aec487b505a9f5545496184ea38c868c5b`. It is a valid PDF, but it is not the SP-006 catalogue object.
+
+The archive index identifies the actual SP-006 object as `Gospel-of-the-Eliven-chain.pdf`, 469,402 bytes, in the main repository's Gmail/Drive sweep. That exact path was retrieved:
+
+- **Correct catalogue object path:** `wezzo72/Barrandodger/gmail-drive-sweep/richarddrawsstuff-2026-10-02/03-gospel-prophetic/Gospel-of-the-Eliven-chain.pdf`
+- **Bytes:** 469,402
+- **Git blob:** `2a5d24d62e2a86004b06045873b55384cb1eff33`
+- **SHA-256:** `c7a73d525c26fe6d474c4291e5b3af26279b7ddec9be6e4df8423e32889549e4`
+- **PDF signature:** Present.
+- **Finding:** The original SP-006 catalogue fingerprint and size are now matched exactly. The 4,997,508-byte file is retained as a separate alternate object/version and must not be conflated with the 469,402-byte catalogue object.
+
+---
+
+## 8. Revised Stage Two completion status
+
+The 8 December catalogue contains 32 records: 28 PDF entries and four website sections that are not separate PDF publications.
+
+**All 28 catalogue PDF entries have now been located and retrieved as byte sequences.** All 28 returned objects have a PDF signature and an independently calculated SHA-256 digest.
+
+- 26 catalogue entries had Git blob identifiers and byte sizes recorded in the catalogue. All 26 have now been retrieved with matching Git blob identifiers and byte lengths.
+- SP-000 and SP-021 were previously marked unmatched because the catalogue had no object fingerprint or location count. Both source files have now been found, retrieved and fingerprinted.
+- SP-006's exact 469,402-byte catalogue object has been located and matched. The initially retrieved 4,997,508-byte same-topic PDF is recorded separately as an alternate object.
+- Four catalogue records (SP-024–SP-027) are website sections, not separate PDF publications, and are therefore not included in the 28-PDF retrieval denominator.
+
+This completes the byte-level retrieval and SHA-256 fingerprinting of the **28 PDF entries in this specific 32-item catalogue**. It does not complete the much larger corpus examination: the repository-wide inventory separately records 3,215 unique complete PDFs. Nor does it mean that all 28 documents have been text-extracted, OCR-processed, read, substantively analysed, or independently timestamped.
+
+## 9. Remaining work after catalogue-level byte verification
+
+1. Compare the 28 computed SHA-256 values with every applicable existing `SHA256SUMS.txt` entry and any other preservation manifests.
+2. Retrieve and compare the same Git blob objects from all indexed repository mirrors; verify that locations really resolve to identical bytes.
+3. Inspect Git history for first-seen commits, later changes, deletions, renames and version relationships. Commit timestamps are repository metadata, not proof of composition date.
+4. Extract PDF metadata, page counts and text; OCR image-only pages; preserve extraction logs and page-level references.
+5. Map the three .ots files and other timestamp material to exact file digests; verify each proof and Bitcoin inclusion separately.
+6. Integrate the catalogue results into the 3,215-document corpus-wide processing register.
+
+**No Bitcoin inclusion is claimed by this addendum.** A computed SHA-256 digest is a file fingerprint, not proof that a file was timestamped or included in a Bitcoin block.
