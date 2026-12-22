@@ -230,9 +230,9 @@ Both documents are finding aids. Neither claims that every listed work has alrea
 
 [Open the Stage 2 Exact-File SHA-256 Verification Register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/STAGE-2-EXACT-FILE-SHA256-VERIFICATION-2026-12-22.md)
 
-Stage 2 records actual byte-level retrieval and SHA-256 calculation for 11 PDFs from the public `wezzo72/Backup` repository. Ten retrieved objects agree with their Stage 1 catalogue Git blob identifiers and byte counts. One discrepancy is expressly recorded for SP-006: the retrieved file is 4,997,508 bytes with a different Git blob SHA from the 469,402-byte object recorded in the catalogue. The report includes the exact computed SHA-256 values, paths, byte counts, PDF signature checks, limitations, and the next repository-history, mirror-comparison and timestamp-verification steps.
+Stage 2 has now been expanded from the initial 11-file pass to all 28 PDF entries in the 32-record spiritual/prophetic catalogue. All 28 catalogue PDF objects have been located, retrieved as bytes, checked for a PDF signature and assigned SHA-256 digests. The 26 entries with catalogue Git blob IDs and byte sizes match those recorded fingerprints. The two previously unmatched entries, SP-000 and SP-021, have now been located and fingerprinted. The SP-006 discrepancy has been resolved by locating the exact 469,402-byte catalogue object in the main repository; the 4,997,508-byte same-topic file initially retrieved from Backup is retained as a separate alternate object. Four remaining catalogue entries are website sections, not separate PDFs.
 
-**Scope limitation:** This is an 11-file byte-level verification pass, not a complete verification of all 32 catalogue entries, all mirrors, or Bitcoin anchoring. No OpenTimestamps receipt or Bitcoin inclusion has been verified against these 11 digests in this stage.
+**Scope limitation:** This completes byte-level retrieval and SHA-256 fingerprinting only for the 28 PDFs in this small catalogue. It does not complete the 3,215-PDF wider corpus examination, text extraction, OCR, substantive reading, mirror-wide verification, or Bitcoin anchoring. No OpenTimestamps receipt or Bitcoin inclusion has yet been verified against these 28 digests.
 
 
 ---
@@ -251,3 +251,10 @@ The figures are dated source-inventory claims, not a fresh live recount or proof
 [Open the 7,329-row complete-PDF path-instance register](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-PATH-INSTANCE-REGISTER-2026-12-22.csv)
 
 This CSV expands the 3,215-row deduplicated complete-PDF index into one row for every recorded repository path instance: 7,329 rows in total. It preserves the filename, Git blob ID, indexed size, overlapping path-keyword categories, owner, repository, exact repository path and source-index blob ID. Exact-byte duplicates remain linked by Git blob ID while every repository location is retained. This is a derived register from the published index, not a fresh Git-tree crawl or proof that each file has been retrieved and opened.
+
+
+## 16. STAGE 2 COMPLETION ADDENDUM — ALL 28 CATALOGUE PDF OBJECTS FINGERPRINTED
+
+[Open the completed Stage 2 register and addendum](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/STAGE-2-EXACT-FILE-SHA256-VERIFICATION-2026-12-22.md)
+
+The addendum records the 17 additional catalogue PDF objects retrieved after the first 11-file pass, resolves SP-000 and SP-021, and locates the exact SP-006 catalogue object while preserving the similarly named alternate file as a separate version. All 28 PDF entries in SP-000–SP-031 now have recorded byte counts, Git blob IDs and computed SHA-256 digests. The four website-only catalogue sections remain correctly classified as non-PDF entries. This is a completed byte-level pass for that 28-PDF subset only; it is not a claim that the wider 3,215-PDF archive has been read, extracted, OCR-processed or Bitcoin-anchored.
