@@ -174,3 +174,12 @@ Batch 0003 covers unique-PDF index records 51–70 (20 records). All 20 were ret
 [Corpus PDF SHA-256 Verification — Batch 0003 (20 records)](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-SHA256-BATCH-0003-2026-12-22.csv)
 
 **Cumulative result: 70 of 3,215 unique complete-PDF records retrieved and byte-fingerprinted (2.18%).** Across the three batches, 70/70 returned files had PDF signatures and 70/70 matched the source index's Git blob IDs and byte lengths. These are deterministic index-order batches, not representative samples. Text extraction, OCR and substantive review remain separate workstreams.
+
+
+## 14. THIRD CORPUS-WIDE BYTE-VERIFICATION BATCH
+
+Batch 0003 covers unique-PDF index records 51–70 (20 records). All 20 were retrieved, PDF-signature checked, and assigned SHA-256 digests. All 20 Git blob identifiers and byte lengths match the index.
+
+[Corpus PDF SHA-256 Verification — Batch 0003 (20 records)](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REGISTERS/CORPUS-PDF-SHA256-BATCH-0003-2026-12-22.csv)
+
+**Cumulative coverage: 70 of 3,215 unique complete PDFs (2.18%).** All 70 retrieved files have PDF signatures and match the index Git blob and byte-length records. This remains byte-level verification, not content review, OCR, provenance authentication or confirmation of blockchain timestamps.
