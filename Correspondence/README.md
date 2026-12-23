@@ -19,3 +19,8 @@ Automated delivery failures, bounce notices and messages authored by other sende
 ## Latest publication count
 
 As of this update, the two directories contain **154 individual sender-authored message records**: 8 in the initial batch and 146 in the expanded directory. This is a count of published message files, not a claim that the full Gmail export is complete.
+
+
+## Latest publication count
+
+The archive now contains **155 individual sender-authored message records**: 8 in the initial batch and 147 in the expanded directory. This is a count of published message files, not a certification that every qualifying Gmail message has been exported.
