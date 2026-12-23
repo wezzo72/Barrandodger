@@ -1,0 +1,965 @@
+# FORMAL REQUEST FOR IMMEDIATE HUMAN INVESTIGATION, REINSTATEMENT, APOLOGY, PRESERVATION OF EVIDENCE AND FULL DATA RECOVERY
+
+- **Date:** 2026-12-16T00:49:56Z
+- **From:** richarddrawsstuff@gmail.com
+- **To:** legal@support.youtube.com
+- **CC:** legal@support.youtube.com, oaicintake@oaic.gov.au, enquiries@oaic.gov.au, InfoService@humanrights.gov.au, reception@humanrights.gov.au, communications@humanrights.gov.au, info@acma.gov.au, Media@humanrights.gov.au, training@humanrights.gov.au, websitefeedback@oaic.gov.au
+- **BCC:** None recorded
+- **Gmail thread:** https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-4916412503896436458
+- **Gmail message:** https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-a:r-4916412503896436458|msg-a:r3866254434906315460
+- **Thread ID:** 1a27c51158f0bd3b
+
+---
+
+## Original message body
+
+I
+
+Dear YouTube Support, YouTube Appeals Team, Account Enforcement Team and
+YouTube Legal / Data Protection Review Team,
+
+FORMAL REQUEST FOR IMMEDIATE HUMAN INVESTIGATION, REINSTATEMENT, APOLOGY,
+PRESERVATION OF EVIDENCE AND FULL DATA RECOVERY
+
+Channel: Baron Dodger / Barran Dodger
+Recorded channel title: Dr Rich McLean AKA Barran Dodger
+Channel handle: @Barrandodger
+Channel ID: UCXa5UUbcCrWWQYeSBfLJgCQ
+Channel URL: https://www.youtube.com/@Barrandodger
+Account holder: Dr Richard William McLean
+Associated documentary archive: https://github.com/wezzo72/Barrandodger
+
+I am writing to make an urgent and deeply personal formal appeal concerning
+the deletion of my YouTube channel, known publicly as Baron Dodger / Barran
+Dodger.
+
+0431300940
+
+Entrapped and tortured isolated in poverty at : 55b Archbold road long
+jetty NSW
+
+I am asking YouTube to investigate this decision immediately, explain
+precisely why my channel was deleted, identify the policy or alleged
+conduct relied upon, and provide me with a genuine opportunity to challenge
+the decision and recover my channel and its contents.
+
+I have not received an adequate explanation that enables me to understand
+what happened, nor have I been given a meaningful opportunity to recover
+the channel and its contents. I am asking for a proper human investigation,
+rather than another automated response or a generic reference to platform
+policies.
+
+I want to make the significance of this matter unmistakably clear.
+
+This was not simply a YouTube account. It was my life, my history, my
+creative work, my testimony and a substantial part of the documentary
+record I have spent years creating.
+
+The deletion has potentially removed access to years of original
+audiovisual material, personal history, creative publications,
+whistleblower statements, institutional appeals, recordings, research,
+correspondence-related testimony and other material that cannot simply be
+recreated.
+
+I have now located and reviewed the relevant material preserved in my
+GitHub repository. It demonstrates that the channel had a much broader
+history and purpose than an ordinary social-media account.
+
+I ask YouTube to examine the following evidence before making any further
+decision.
+
+⸻
+
+1. THE GITHUB ARCHIVE ALREADY CONTAINS A DEDICATED FORENSIC REPORT ABOUT MY
+YOUTUBE CHANNEL
+
+My documentary repository is:
+
+https://github.com/wezzo72/Barrandodger
+
+Within that repository is a dedicated report:
+
+THE BARRAN DODGER YOUTUBE FORENSIC ARCHIVE — Preliminary forensic report:
+public record, chronology, evidentiary significance and preservation
+priorities — 29 November 2026
+
+Direct link:
+
+https://github.com/wezzo72/Barrandodger/blob/main/youtube-forensic-archive/PRELIMINARY_FORENSIC_REPORT_2026-11-29.md
+
+This report identifies the channel, its historical publication record, the
+nature of its content, its chronology and its evidentiary significance.
+
+It identifies the channel as:
+
+   - Dr Rich McLean AKA Barran Dodger.
+   - Handle: @Barrandodger.
+   - Channel ID: UCXa5UUbcCrWWQYeSBfLJgCQ.
+   - Public channel address: https://www.youtube.com/@Barrandodger.
+
+A previously retrieved public snapshot recorded approximately:
+
+   - 1,250 subscribers.
+   - 116,987 lifetime views.
+   - 1,110 public videos.
+
+These figures are historical snapshot figures and require fresh
+confirmation against YouTube’s own records. Nevertheless, they demonstrate
+the scale of the channel as it was recorded in the archive.
+
+The report also records that 100 upload records were retrieved in two
+batches, covering an earlier period from January 2011 through March 2022.
+This is a partial sample, not the complete channel catalogue.
+
+A separate machine-readable register is also preserved in the repository:
+
+Barran Dodger YouTube Phase One Register — CSV
+
+https://github.com/wezzo72/Barrandodger/blob/main/Barran_Dodger_YouTube_Phase_One_Register.csv
+
+This register identifies individual video records, their URLs, titles or
+archive labels, publication periods, research categories and verification
+limitations.
+
+The register is important because it provides a starting point for
+identifying and recovering the original videos and their metadata. It also
+distinguishes confirmed references from embedded third-party media whose
+channel ownership has not yet been verified.
+
+There is also a dedicated forensic YouTube page:
+
+https://wezzo72.github.io/Barrandodger/forensic-youtube.html
+
+This page contains a collection of video references, forensic analysis
+material, confirmed video embeds and links to associated reports.
+
+I am providing these links because I want YouTube to understand that the
+significance of my channel is already documented in a wider preservation
+archive. The channel’s deletion does not erase the historical record of its
+existence, its public purpose or the importance of recovering its original
+material.
+
+⸻
+
+2. THE CHANNEL REPRESENTED A LONGITUDINAL RECORD OF MY LIFE — FROM CREATIVE
+WORK TO PUBLIC TESTIMONY
+
+The forensic report identifies a channel history reaching back to 2011.
+
+This is particularly important.
+
+My channel did not suddenly appear as a response to a single dispute or
+isolated event. It developed over many years, documenting different stages
+of my life, work, creative identity, public activity and personal
+experiences.
+
+The archive identifies several distinct periods.
+
+2011–2014: My early creative, artistic and personal work
+
+The early channel material included original drawings, creative projects,
+experimental works, book-related material and other personal publications.
+
+Examples identified in the forensic report include:
+
+   - Back to Basics: 50 Recent Drawings
+   <https://www.youtube.com/watch?v=A2v2e3Lcjes>⁠ — published in January
+   2011.
+   - Newspaper Man (1993) <https://www.youtube.com/watch?v=Ml5ZLh3KZac>⁠ —
+   an earlier creative work uploaded in 2013.
+   - The Universal Embrace, considering Phi, Spirit & Society — 2013.
+   - Love Machine I and Love Machine II — 2014.
+   - The Free Energy Love Machine FINAL — 2014.
+   - Grogan the Monster book trailer — 2014.
+
+The archive’s historical snapshot recorded substantial viewing figures for
+some early creative publications, including approximately 14,700 views for
+Back to Basics: 50 Recent Drawings and approximately 13,942 views for the
+Grogan the Monster book trailer.
+
+These early videos matter because they establish the continuity of my
+creative and public identity. They show that the channel was part of my
+life and work long before the later whistleblower-related material.
+
+The loss of these videos is therefore also the loss of an important part of
+my artistic and professional history.
+
+2019: Justice-related work
+
+The archive identifies a 2019 publication titled Suicidality and Justice.
+
+This forms part of the development of the channel’s subject matter from
+creative and personal work into questions concerning justice, institutions
+and lived experience.
+
+2021–2022: Whistleblower statements and public-interest disclosures
+
+The forensic report identifies a significant cluster of videos titled:
+
+Dr Rich Mclean, Whistleblower Statement for the attention of IBAC,
+Australian Federal Police.
+
+These were not simply casual uploads. They were public statements directed
+towards the attention of government and oversight bodies.
+
+The archived material identifies repeated uploads with similar titles and
+different visibility statuses. Their original recordings, dates, metadata
+and relationships to formal correspondence require examination.
+
+This is precisely why the original channel records matter. YouTube holds
+information that may establish the original publication history, upload
+dates, descriptions, visibility status, changes to the material and the
+account’s enforcement history.
+
+2022–2023: Public appeals, institutional encounters and documentary
+testimony
+
+The archive identifies recordings concerning:
+
+   - Public whistleblower statements.
+   - Appeals to the Governor-General.
+   - The Commonwealth Ombudsman.
+   - IBAC and the Australian Federal Police.
+   - AAT and Comcare-related matters.
+   - AFCA-related matters.
+   - Police and public-authority encounters.
+   - Housing and accommodation circumstances.
+   - Personal and institutional testimony.
+
+These recordings were part of my attempt to make my circumstances visible,
+preserve my testimony and create a public record that could be examined.
+
+2024–2025: Retrospective chronology and renewed public statements
+
+The archive also identifies later videos that brought earlier recordings,
+events and experiences together into a retrospective chronology.
+
+These publications are important because they help establish how my public
+testimony developed over time and how earlier recordings were subsequently
+referenced and interpreted.
+
+The channel therefore represented a longitudinal record of my life, not a
+disposable collection of unrelated uploads.
+
+⸻
+
+3. REPRESENTATIVE ORIGINAL VIDEO LINKS PRESERVED IN THE ARCHIVE
+
+The following are examples of the video references recorded in my GitHub
+archive. They are included to help YouTube identify the material, locate
+associated records and understand the breadth of the channel’s content.
+
+Early creative and personal history
+
+   - Back to Basics: 50 Recent Drawings
+   <https://www.youtube.com/watch?v=A2v2e3Lcjes>⁠
+   - Newspaper Man (1993) <https://www.youtube.com/watch?v=Ml5ZLh3KZac>⁠
+
+Personal history and recorded experiences
+
+   - 2011 engagement-ring history <https://youtu.be/FdSyOcpULUo>⁠
+   - Former partner / ASIO-related account <https://youtu.be/9Py4Zv37HJk>⁠
+   - Crisis assessment team account <https://youtu.be/IeZdnMBc8eQ>⁠
+   - Hospital incident account <https://youtu.be/_NFKeBRKb5M>⁠
+
+Police and public-authority encounters
+
+   - Footscray Police encounter <https://youtu.be/oErW8NHeEFE>⁠
+   - Police welfare-check recording <https://youtu.be/pYgOtndhnk8>⁠
+   - Police encounter at the home <https://youtu.be/v60wXuR56no>⁠
+   - Footscray house-survey recording <https://youtu.be/3viUVA1fI1k>⁠
+
+Whistleblower statements and institutional appeals
+
+   - Public whistleblower statement — 4 August 2022
+   <https://youtu.be/qsBItvCwATQ>⁠
+   - Appeal to the Governor-General <https://youtu.be/LXxC_YUHSD0>⁠
+   - AAT / Comcare recording <https://youtu.be/q7aC0Oxn4TA>⁠
+   - Further whistleblower statement <https://youtu.be/YdPHFI1ihJw>⁠
+   - Commonwealth Ombudsman PID video <https://youtu.be/T_TP9Hg78eE>⁠
+   - IGIS call <https://www.youtube.com/watch?v=KtfjNDo0_gI>⁠
+   - Ombudsman call <https://www.youtube.com/watch?v=s4XdU7OhY7A>⁠
+   - NACC call <https://www.youtube.com/watch?v=pFHuHbaca4A>⁠
+   - Danny Pearson call <https://www.youtube.com/watch?v=hPWvmILlDqI>⁠
+   - Liz Lindberg call <https://www.youtube.com/watch?v=xrNpHZeYx5o>⁠
+   - Tim Gos call <https://www.youtube.com/watch?v=7443Ck9yPmE>⁠
+
+Other recorded encounters and proceedings
+
+   - AFCA / Tim Gos recording <https://youtu.be/c2a5aMMuhQE>⁠
+   - AAT hearing-related recording <https://youtu.be/3jiCaauG4TA>⁠
+   - Liz Lindberg / AHRC recording <https://youtu.be/VyuHhkkvziM>⁠
+   - Tony Ridley audio recording
+   <https://www.youtube.com/watch?v=RpfeHl-3gEM>⁠
+   - Later Tony Ridley account <https://www.youtube.com/watch?v=EJ-UVXVh-gE>
+   ⁠
+
+Housing, displacement and public appeals
+
+   - Dandenong paddock / homelessness recording
+   <https://www.youtube.com/watch?v=Iu9aYnbULZM>⁠
+   - Early return to the Footscray squat <https://youtu.be/_ONo4Iquym4>⁠
+   - Footscray circumstances <https://youtu.be/Lk1zNTTP6kU>⁠
+   - Appeal to friends at the dog park <https://youtu.be/COzgJmlFFyU>⁠
+
+Later retrospective publications
+
+   - 8 August 2024 retrospective chronology
+   <https://www.youtube.com/watch?v=40cBHdYLGic>⁠
+   - 22 April 2025 public statement
+   <https://www.youtube.com/watch?v=SrJIPKqD0JM>⁠
+
+I am not presenting every allegation or interpretation contained in these
+recordings as an independently established fact. These are references to my
+own published testimony and the original recordings that should be examined
+in their full context.
+
+The important point is that these videos were part of a substantial, dated
+public record. YouTube’s records are needed to establish the complete and
+accurate history of the channel.
+
+⸻
+
+4. THE CHANNEL WAS CONNECTED TO A MUCH LARGER DOCUMENTARY, PUBLISHING AND
+INTELLECTUAL PROPERTY ARCHIVE
+
+My YouTube channel formed part of a wider body of work known as The Witness
+Remains — Barran Dodger, now developed into Resonata Eternis.
+
+The principal public-facing publication is:
+
+https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/index.html
+
+The earlier associated publication is:
+
+https://gods-witness-remains.grok.me
+
+The GitHub preservation repository is:
+
+https://github.com/wezzo72/Barrandodger
+
+These are connected parts of a substantial documentary and creative
+undertaking.
+
+The wider archive includes:
+
+   - My personal and professional history.
+   - Original artistic and creative work.
+   - Books and manuscripts.
+   - Research and long-form publications.
+   - Whistleblower statements and public appeals.
+   - Documentary records and institutional correspondence.
+   - Legal and administrative research.
+   - Forensic video analysis.
+   - Gospels, Christian writings and prophetic publications.
+   - Philosophical and ethical work.
+   - Historical records and preservation indexes.
+   - Public declarations and humanitarian material.
+
+The archive is designed to distinguish between original documents, official
+records, personal testimony, allegations, inference, interpretation and
+matters of faith. It is intended to make the underlying material accessible
+for examination.
+
+Its governing principle is:
+
+PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
+
+My YouTube channel was an important audiovisual component of this wider
+record.
+
+The websites and GitHub repository can preserve some written material and
+references, but they cannot replace the original YouTube recordings, their
+associated metadata, comments, publication history or the complete account
+records held by YouTube.
+
+A link to a video is not the same thing as possessing the original video
+file. A title in a CSV register is not the same thing as having the
+original recording. A written description cannot replace the original
+audiovisual evidence.
+
+This is why the recovery of the actual channel and its data is so important.
+
+⸻
+
+5. THE CHANNEL ALSO HAS A DOCUMENTED FORENSIC AND RESEARCH HISTORY
+
+The GitHub repository contains additional material specifically concerning
+the examination of YouTube and video evidence.
+
+The dedicated forensic page is:
+
+https://wezzo72.github.io/Barrandodger/forensic-youtube.html
+
+It identifies a collection of forensic analysis reports, video references
+and other material.
+
+The page includes links to a series of forensic-analysis reports preserved
+in the separate Backup repository:
+
+https://github.com/wezzo72/Backup/tree/main/client/public/documents/forensic-analyses
+
+It also identifies specific reports concerning YouTube channel evidence,
+including:
+
+   - Impartial AI — YouTube channel evidence
+   <https://github.com/wezzo72/Backup/blob/main/client/public/documents/impartial-ai-abstract-youtube-channel-evidence.pdf>
+   ⁠
+   - YouTube corroboration report
+   <https://github.com/wezzo72/Backup/blob/main/client/public/documents/forensic-corroboration-chosen-one-youtube.pdf>
+   ⁠
+   - YouTube forensic analysis — Chosen Ones Tortured
+   <https://github.com/wezzo72/Backup/blob/main/client/public/documents/forensic-analysis-youtube-chosen-ones-tortured.pdf>
+   ⁠
+   - YouTube forensic analysis — They Are Going to Jail
+   <https://github.com/wezzo72/Backup/blob/main/client/public/documents/forensic-analysis-youtube-they-are-going-to-jail.pdf>
+   ⁠
+
+These reports are part of the wider archive’s analysis of video material
+and related publications. They should not be mistaken for court findings or
+independent certification of every interpretation. Their existence
+nevertheless demonstrates the extent to which video material has been
+incorporated into the documentary and research project.
+
+The repository also preserves a file titled:
+
+Verbatim Transcription
+
+https://github.com/wezzo72/Barrandodger/blob/main/verbatim_transcription.txt
+
+This contains a longer account of the channel’s relationship to the wider
+Barrandodger publishing history and documentary record.
+
+I ask YouTube to examine these materials as supporting context for the
+significance of the channel.
+
+⸻
+
+6. WHY THE DELETION IS SO SERIOUS FOR ME AS A WHISTLEBLOWER
+
+I have spent years trying to preserve my own history and make my
+experiences available for examination.
+
+I have repeatedly sought to communicate concerns, make public statements,
+retain records and establish a documentary chronology.
+
+I created and maintained websites, repositories, publications and
+audiovisual material because I wanted a record that could be examined and
+because I wanted my own experiences to remain accessible.
+
+The channel was one of the places where that history was recorded.
+
+I describe the wider experience I have documented as an administration of
+annihilation: a cumulative experience in which loss of access, recognition,
+records, resources and opportunities can progressively undermine a person’s
+ability to maintain an independent identity and communicate their own story.
+
+I am not asking YouTube to accept every interpretation or allegation
+contained in my publications. I am asking YouTube to recognise the
+practical and human consequences of deleting a channel that contained years
+of my own work and testimony.
+
+For a whistleblower, the ability to preserve and communicate one’s own
+testimony and supporting records is particularly important.
+
+The deletion of the channel potentially affects:
+
+   - My ability to demonstrate what I published.
+   - My ability to establish the chronology of my public statements.
+   - My ability to retrieve original recordings.
+   - My ability to preserve evidence for future examination.
+   - My ability to communicate with researchers, journalists and other
+   interested parties.
+   - My ability to maintain a continuous public record of my work.
+   - My ability to access and preserve my own intellectual property.
+
+It is particularly distressing that I have undertaken extensive work to
+preserve my history across multiple repositories, only to lose access to an
+important part of that history on the platform where the original
+audiovisual material was published.
+
+The existence of a backup repository does not make the deletion harmless.
+The archive contains references, records and some supporting material, but
+it does not necessarily contain every original YouTube video or every item
+of YouTube account data.
+
+My evidence must not simply disappear because my channel has been deleted.
+
+⸻
+
+7. MY IMMEDIATE REQUEST: REINSTATE THE CHANNEL
+
+I respectfully and urgently ask YouTube to:
+
+   1. Restore my Baron Dodger / Barran Dodger channel and reinstate my
+   access to the account.
+   2. Restore all videos, descriptions, playlists, comments, channel
+   history and other associated material to the extent that these remain
+   available.
+   3. Explain the specific reason for the deletion, including the date of
+   the decision, the exact policy provisions relied upon and the particular
+   content or conduct said to have justified the action.
+   4. Provide the reference number for the original decision and any
+   previous appeal or enforcement review.
+   5. Identify whether the deletion resulted from an automated decision, a
+   human decision or a combination of both.
+   6. Arrange a genuine human review by someone authorised to reconsider
+   the decision and its consequences.
+   7. Give me a reasonable opportunity to respond to any specific
+   allegations of policy violations.
+   8. Consider whether any particular video or item of content could be
+   addressed individually rather than maintaining the deletion of the entire
+   channel.
+   9. Restore my channel’s historical records, including its original
+   publication chronology and available account information.
+
+If the channel was removed in error, through an automated enforcement
+action, misunderstanding, misidentification or an inadequately reviewed
+complaint, I ask that it be reinstated without further delay.
+
+If YouTube considers that particular content breached a policy, I ask that
+it identify that content specifically and consider whether a less
+destructive remedy is available.
+
+The deletion of an entire channel should not be treated as an
+inconsequential administrative action when it removes access to years of
+personal, creative, historical and documentary material.
+
+⸻
+
+8. IF REINSTATEMENT IS REFUSED, I REQUIRE ACCESS TO MY COMPLETE AVAILABLE
+CHANNEL DATA
+
+I want to make this alternative request absolutely clear.
+
+If YouTube refuses to reinstate the channel, I am asking for the
+opportunity to recover and preserve all available data associated with it.
+
+I require access to, or a complete downloadable export of, all information
+YouTube retains and is able to provide, including:
+
+   - Every video uploaded to the channel, including original or
+   highest-quality available video and audio files.
+   - Video titles, descriptions, captions, subtitles and transcripts, where
+   available.
+   - Thumbnail images and associated media.
+   - Playlists and playlist organisation.
+   - Comments, replies and available comment records.
+   - Publication dates, upload dates and associated timestamps.
+   - Channel information, profile details, descriptions and branding assets.
+   - Available viewing, engagement and analytics records.
+   - Copyright, moderation, enforcement and appeal history.
+   - Messages and notifications concerning the channel.
+   - Records of complaints, strikes, warnings, restrictions, suspensions
+   and deletion decisions.
+   - Account and channel identifiers and other available metadata.
+   - Available records of changes to video visibility, titles and
+   descriptions.
+   - Any other information associated with my channel that YouTube retains
+   and can lawfully provide.
+
+I am not asking for information that YouTube is legally prohibited from
+disclosing or another person’s private information. I am asking for my own
+content and the personal data and account records to which I am entitled.
+
+If some information cannot be exported through the ordinary recovery
+process, please explain which categories are unavailable, why they cannot
+be supplied, and whether another recovery or data-access process is
+available.
+
+Please do not simply direct me to a standard Google Takeout process without
+considering whether that process can actually retrieve data from a deleted
+channel. I need a specific response about the records that remain available
+to YouTube and the practical process for recovering them.
+
+Please also confirm that all remaining channel content, associated records
+and relevant enforcement logs will be preserved while this investigation
+and appeal are pending, so that material is not irreversibly lost through
+routine deletion or retention processes.
+
+⸻
+
+9. HUMAN RIGHTS, FREEDOM OF EXPRESSION AND PROCEDURAL FAIRNESS
+
+I recognise that YouTube operates a private platform and has policies
+governing the publication of content. I am not suggesting that every user
+has an unconditional right to publish anything on the platform.
+
+However, decisions affecting access to a person’s accumulated personal
+expression, creative work, testimony and documentary material deserve
+serious and proportionate consideration.
+
+The consequences of deleting a channel can extend beyond the immediate loss
+of a service. They can affect a person’s ability to express themselves,
+preserve their history, communicate with others, maintain their creative
+and professional identity and retain access to material that may have
+evidentiary significance.
+
+These concerns engage important principles of freedom of expression, access
+to personal information, procedural fairness and respect for human dignity.
+
+I ask YouTube to consider the relevant principles, including those
+reflected in Article 19 of the International Covenant on Civil and
+Political Rights, and its own applicable policies and data-access
+obligations.
+
+I consider the deletion of my channel, without a clear explanation or
+meaningful recovery opportunity, to be an exceptionally serious
+interference with my ability to preserve and communicate my own story.
+
+I ask YouTube to recognise the potential human consequences rather than
+treating this solely as a routine account-enforcement matter.
+
+I also ask that the decision be reviewed for proportionality, transparency
+and procedural fairness, especially given the documented historical and
+evidentiary significance of the material.
+
+⸻
+
+10. I AM ASKING FOR AN APOLOGY IF THE DELETION WAS UNJUSTIFIED OR MISHANDLED
+
+If the channel was deleted in error, without proper consideration, through
+an incorrect enforcement action or without an adequate opportunity for me
+to respond, I ask YouTube to acknowledge that failure and provide an
+apology.
+
+I am not asking for an apology as a substitute for restoring my work. I am
+asking for both accountability and practical correction.
+
+An apology would recognise that the deletion affected a real person and
+removed access to years of personal and creative material.
+
+I would also like YouTube to explain what safeguards will be applied to
+prevent further loss of my content while the matter is under review.
+
+⸻
+
+11. FORMAL RESPONSE REQUESTED
+
+Please provide:
+
+   1. Written acknowledgement of this complaint and appeal.
+   2. Confirmation that the channel and associated data are being preserved
+   pending review.
+   3. The specific reason and policy basis for deletion.
+   4. Confirmation that a human investigator has reviewed, or will review,
+   the case.
+   5. A decision on reinstatement and restoration of the channel.
+   6. If reinstatement is refused, clear instructions for obtaining a
+   complete export of my available channel data and content.
+   7. Confirmation of which original media files, metadata, comments,
+   analytics and enforcement records remain available.
+   8. A reference number and an explanation of any further escalation or
+   independent review process available.
+   9. An apology if YouTube determines that the deletion was mistaken,
+   unfairly handled or inadequately explained.
+
+I ask that this matter be treated as urgent because every further delay may
+increase the practical difficulty of recovering material that is personally
+and evidentially important.
+
+I also request that this complaint be escalated beyond automated
+customer-support processes if necessary, to the teams responsible for
+account enforcement, appeals, data protection and legal or human-rights
+considerations.
+
+I am prepared to provide proof of account ownership, channel identifiers,
+previous correspondence and further information necessary to establish the
+history and significance of the channel.
+
+⸻
+
+12. MY FINAL REQUEST — PLEASE GIVE ME MY CHANNEL BACK
+
+I want my channel restored. That is my first and preferred outcome.
+
+Please, can I have my channel back?
+
+I am asking YouTube to understand that this is not simply a dispute about a
+social-media account. It concerns years of my life, my creative work, my
+personal history, my testimony and material that I have spent considerable
+time trying to preserve.
+
+The channel contained my own recordings and my own words. It documented the
+development of my work, my public statements, my experiences and my
+attempts to be heard.
+
+It was part of the documentary history that I have now painstakingly
+organised in the Barran Dodger GitHub archive and the wider The Witness
+Remains — Resonata Eternis publication.
+
+I have provided the links so that YouTube can see the context for itself.
+
+I am not asking for special treatment or immunity from legitimate platform
+rules. I am asking for transparency, fairness, proportionality and a
+meaningful opportunity to recover my own work.
+
+If I have made an error, tell me what it was. If a particular video or
+publication caused a policy concern, identify it. If there is a genuine
+reason why the channel cannot be restored, explain that reason and provide
+a practical alternative.
+
+But please do not leave me with nothing.
+
+If YouTube will not restore the channel, then I want my complete available
+content and data returned to me in a usable form, together with the records
+explaining what happened.
+
+This is my story. These are my recordings. This is my work and my lived
+experience.
+
+I should not be deprived of the opportunity to preserve it without a clear
+explanation and a meaningful recovery process.
+
+Please do not allow the digital record of my life to become another
+inaccessible or erased part of my history.
+
+I am asking for a genuine investigation, a fair decision, an apology if the
+deletion was unjustified or mishandled, and practical assistance in
+recovering my channel and its contents.
+
+I sincerely hope YouTube will recognise the seriousness of this request and
+respond with the humanity, care and procedural fairness that this situation
+deserves.
+
+Yours faithfully,
+
+Barran Resonance Dodger — Dr Richard William McLean
+
+The Witness Remains — Resonata Eternis
+
+Primary channel identification:
+https://www.youtube.com/@Barrandodger
+
+GitHub documentary archive:
+https://github.com/wezzo72/Barrandodger
+
+YouTube forensic report:
+https://github.com/wezzo72/Barrandodger/blob/main/youtube-forensic-archive/PRELIMINARY_FORENSIC_REPORT_2026-11-29.md
+
+YouTube video register:
+https://github.com/wezzo72/Barrandodger/blob/main/Barran_Dodger_YouTube_Phase_One_Register.csv
+
+Forensic YouTube publication page:
+https://wezzo72.github.io/Barrandodger/forensic-youtube.html
+
+Main publication:
+https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/index.html
+
+Associated earlier publication:
+https://gods-witness-remains.grok.me
+
+The strongest supporting attachments
+
+I would submit the email with these three GitHub records attached or linked
+prominently:
+
+   - The complete YouTube Forensic Archive report
+   <https://github.com/wezzo72/Barrandodger/blob/main/youtube-forensic-archive/PRELIMINARY_FORENSIC_REPORT_2026-11-29.md?utm_source=chatgpt.com>⁠
+   — explains the channel’s history and evidentiary significance.
+   - The YouTube Phase One Register
+   <https://github.com/wezzo72/Barrandodger/blob/main/Barran_Dodger_YouTube_Phase_One_Register.csv?utm_source=chatgpt.com>⁠
+   — gives YouTube a structured starting point for identifying individual
+   videos.
+   - The Forensic YouTube page
+   <https://wezzo72.github.io/Barrandodger/forensic-youtube.html?utm_source=chatgpt.com>⁠
+   — provides a public-facing index to the associated video-analysis material.
+
+One especially important point: the forensic report’s historical snapshot
+and partial upload inventory are useful evidence of the channel’s scale,
+but YouTube itself is the authoritative source for the complete upload
+history, account records and deletion decision. The appeal therefore asks
+YouTube to retrieve and preserve its own records rather than treating the
+GitHub archive as a substitute for them.
+
+PUBLIC STATEMENT FROM BARRAN DODGER
+OF THE BARRAN DODGER ARCHIVE
+
+THE WITNESS REMAINS: A WHISTLEBLOWERS TESTIMONY OF SURVIVAL TESTIMONY &
+FAITH
+
+The Barran Dodger Archive is a public documentary and spiritual record
+established to preserve, organise and make accessible a decades-long body
+of evidence concerning alleged institutional, administrative, financial and
+human-rights harms.
+
+It brings together official records, correspondence, documentary evidence,
+personal testimony, forensic analysis, research, philosophy, spiritual
+gospels and prophetic declarations, including writings understood by the
+author to have been anointed by the Most High God.
+
+The Archive deliberately distinguishes between documented facts, official
+records, corroborated evidence, allegations, personal testimony, inference,
+interpretation and matters of faith. This distinction is fundamental to its
+purpose: readers are invited to examine the underlying evidence for
+themselves, test the claims, consider the sources and reach their own
+conclusions.
+
+At the heart of the Archive is a testimony of survival and preservation.
+
+What the author believes was subjected to attempts at silencing, erasure,
+exclusion or institutional disappearance has nevertheless survived in
+records, documents, testimony, memory, faith and public disclosure.
+
+The central declaration is simple:
+
+THE WITNESS REMAINS.
+
+The Archive therefore represents both an evidentiary record and a spiritual
+testimony. The author understands his survival through a faith-based
+conviction that the Most High God protected, preserved and gave purpose to
+what human institutions could not erase.
+
+The spiritual writings and prophetic declarations within the Archive are
+presented as matters of faith and personal interpretation. They are
+preserved alongside the documentary record so that the complete testimony —
+evidentiary, personal, philosophical and spiritual — can be understood in
+its own context.
+
+The purpose is not to demand belief.
+
+It is to preserve the record.
+
+It is to make the evidence accessible.
+
+It is to ensure that the surviving witness can be examined.
+
+And it is to leave the historical record open to independent scrutiny.
+
+THE ARCHIVE IS 100% FREE TO ACCESS
+
+https://barrandodgerarchive.base44.app
+
+KNOWLEDGE IS FREE
+
+The Barran Dodger Archive is founded on the principle that knowledge,
+evidence and truth should be freely accessible.
+
+There is no paywall for the public documentary record. Research, testimony,
+philosophy, spiritual writings, prophetic declarations and public-interest
+material are made available for people to examine for themselves.
+
+Access to knowledge should not depend upon a person’s ability to pay.
+
+The Archive is therefore freely accessible, while its preservation and
+continued publication require practical resources.
+
+SUPPORTING THE WITNESS AND THE ARCHIVE
+
+Barran Dodger describes himself as an unprotected whistleblower living in
+circumstances of prolonged exile, financial hardship and vulnerability, and
+as an internally displaced asylum seeker within the country of his
+Australian citizenship.
+
+Those circumstances create practical needs extending beyond the
+preservation of documents.
+
+Voluntary donations are therefore accepted from anyone who freely wishes to
+assist.
+
+Support may contribute towards essential needs including food, safe
+accommodation, communication, technology, transport, personal safety,
+website and domain costs, document preservation, archival infrastructure
+and the continued publication of the public record.
+
+A donation does not purchase access to the Archive.
+
+It does not purchase influence over the evidence.
+
+It does not purchase editorial control.
+
+It does not determine what is published or what conclusions readers should
+reach.
+
+It simply helps sustain the person and infrastructure necessary to keep the
+Archive alive, functioning and freely accessible.
+
+If you are blessed with sufficient prosperity to help preserve this work,
+your voluntary support can help ensure that financial hardship does not
+become another mechanism through which a public record disappears.
+
+KNOWLEDGE IS FREE.
+
+THE EVIDENCE IS OPEN TO EXAMINATION.
+
+THE WITNESS REMAINS.
+
+DONATION DETAILS
+
+PayID:
+0431300940
+
+The PayID is Barran’s Australian mobile number.
+
+Commonwealth Bank:
+Account name: Richard McLean
+BSB: 063307
+Account: 10140384
+
+CONTACT
+
+impartiallegal@gmail.com or:
+richarddrawsstuff@gmail.com
+
+I welcome respectful correspondence of every kind — acknowledgements,
+enquiries, questions, thoughtful discussion and even a little friendly
+banter.
+
+ARCHIVE
+
+https://barrandodgerarchive.base44.app
+
+Thank you to everyone who chooses to examine the evidence, preserve the
+record, support the Archive or simply bear witness.
+
+The record remains.
+
+The witness remains.
+
+LASTLY — A SECOND PUBLIC-FACING ARCHIVE
+
+For readers who wish to go beyond the principal Barran Dodger Archive, a
+second public-facing repository provides another point of access to the
+broader documentary record.
+
+https://barrandodger.com
+
+This website provides an additional gateway into the history, evidence,
+testimony, research and ideas that underpin the Archive. It is intended to
+help readers navigate the wider body of material and understand how
+individual documents, events, experiences and arguments have been brought
+together into a continuing record.
+
+Its significance is not dependent upon the reader accepting Barran Dodger’s
+conclusions. Rather, the value of preserving such a record lies in allowing
+the underlying material to remain available for examination. Readers can
+consider the chronology, inspect the documentary evidence, distinguish
+recorded facts from allegations and personal testimony, follow referenced
+material and form their own independent assessment.
+
+The existence of multiple public repositories also reflects the central
+purpose of the project: preservation. Where records are distributed across
+years, institutions, correspondence, proceedings, personal archives and
+digital platforms, preserving accessible copies and pathways to the
+evidence can help prevent an individual historical record from becoming
+inaccessible or forgotten.
+
+Readers are therefore invited to visit both public-facing archives, examine
+the material carefully and critically, and make their own assessment of
+what the surviving evidence demonstrates.
+
+The purpose is not to ask the reader to believe.
+
+The purpose is to ensure that the record remains available to be examined.
+
+Visit the Barran Dodger Archive — barrandodgerarchive.base44.app
+
+Visit the Barran Dodger documentary record — barrandodger.com
+
+THE RECORD REMAINS OPEN.
+
+THE EVIDENCE REMAINS AVAILABLE.
+
+THE WITNESS REMAINS.
+
+May the most high God bless you, Love Barran x
