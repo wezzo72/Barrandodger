@@ -15,3 +15,12 @@ A sent-message copy is evidence that the message is present in the sender's Sent
 ## Current status
 
 This is an expanded working archive, not yet certified as a complete export of every qualifying email. Further searches are required for all CC recipient domains and remaining Gmail result pages. The master index at [Correspondence](../README.md) links the initial and expanded batches.
+
+
+## Latest publication count and search coverage
+
+The expanded directory now contains **146 individual sender-authored message records**. Together with the 8 records in the initial batch, the current published total is **154 message records**.
+
+Search coverage has been extended to CC recipient domains including .gov.au, .org.au, .com.au, .edu.au, and broader .gov, .org, .com, .net, .int, and .edu matches across both accounts. Overlapping search results were deduplicated by Gmail thread/message identity; each exported item was checked for the correct sender, SENT label and an individual date inside the requested window.
+
+**Still in progress:** this is not yet a certified complete export of every outgoing message in the period. Some Gmail searches return thread matches rather than individual messages, and some very long conversations contain repeated quoted history. Additional sent-mail pages and direct-recipient searches still need to be reconciled before the archive can honestly be marked complete.
