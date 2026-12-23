@@ -14,3 +14,8 @@ The owner expressly authorised unredacted public publication. The repository is 
 Each Markdown record preserves the sender-authored message body and available Gmail metadata. Messages are presented as correspondence, not as independent findings. A sent-mail copy establishes that a message appears in the sender's Sent record; it does not by itself prove successful delivery, receipt by a named person, reading, agreement or the truth of allegations in the message.
 
 Automated delivery failures, bounce notices and messages authored by other senders are not treated as the user's declarations. The date range applies to each individual message, not merely to the date of its containing Gmail thread.
+
+
+## Latest publication count
+
+As of this update, the two directories contain **154 individual sender-authored message records**: 8 in the initial batch and 146 in the expanded directory. This is a count of published message files, not a claim that the full Gmail export is complete.
