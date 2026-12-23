@@ -16,3 +16,12 @@ The text below is preserved as correspondence, not adopted as an independent fin
 Individual messages are being added as dated Markdown records in this directory. Each record includes available sender, recipient, CC/BCC, subject, timestamp and Gmail source link metadata.
 
 **Privacy:** The owner has expressly authorised public, unredacted publication of this correspondence. The repository is public and its contents may be copied, indexed, downloaded and retained by third parties.
+
+
+## Publication status — initial batch
+
+The initial publication batch contains nine sender-authored message records selected from the two connected Gmail accounts. It is **not yet a complete export of every qualifying message** in the six-month period. Further retrieval was interrupted by Gmail service rate limiting; additional batches should be appended after access resumes.
+
+The current records include correspondence concerning YouTube channel preservation and data recovery, xAI/Grok archive concerns, independent intellectual-estate valuation enquiries, a public appeal, NDIS/provider complaints, and a formal emergency demand concerning access to funds, food and legal representation.
+
+Automated delivery failures and bounce notices have not been presented as evidence of receipt. Some long email bodies contain quoted prior correspondence; where so, the source text is retained as returned by Gmail.
