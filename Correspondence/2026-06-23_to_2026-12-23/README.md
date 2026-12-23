@@ -34,3 +34,8 @@ A further 19 non-empty sender-authored message records have now been added, brin
 ## Completion status
 
 This remains an in-progress export. The Gmail search currently reports a lower-bound estimate of 201 matching threads for each connected account, but those thread results include delivery notices, automated replies, repeated conversations and messages from other senders. A thread count is not a count of unique authored declarations. Remaining pages and relevant sender-authored messages still need to be inspected and added. The archive will be marked complete only after the date range and both accounts have been systematically checked.
+
+
+## Expanded archive
+
+The subsequent correspondence records are organised in the adjacent directory named [2026-06-23_to-2026-12-23](../2026-06-23_to-2026-12-23/README.md). The master index is [Correspondence/README.md](../README.md). Please use the master index to navigate both batches.
