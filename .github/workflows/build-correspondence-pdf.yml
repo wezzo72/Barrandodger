@@ -1,0 +1,31 @@
+name: Build public correspondence PDF
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Correspondence/2026-06-23_to-2026-12-23/*.md'
+      - 'tools/build_correspondence_pdf.py'
+      - '.github/workflows/build-correspondence-pdf.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install reportlab
+      - run: python tools/build_correspondence_pdf.py
+      - name: Commit generated PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Correspondence/2026-06-23_to-2026-12-23/*.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Build public correspondence archive PDF"
+            git push
+          fi
