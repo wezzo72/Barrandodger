@@ -25,3 +25,12 @@ The initial publication batch contains nine sender-authored message records sele
 The current records include correspondence concerning YouTube channel preservation and data recovery, xAI/Grok archive concerns, independent intellectual-estate valuation enquiries, a public appeal, NDIS/provider complaints, and a formal emergency demand concerning access to funds, food and legal representation.
 
 Automated delivery failures and bounce notices have not been presented as evidence of receipt. Some long email bodies contain quoted prior correspondence; where so, the source text is retained as returned by Gmail.
+
+
+## Additional publication batch
+
+A further 19 non-empty sender-authored message records have now been added, bringing the current published set to **28 message records**. The added material includes the formal House of Representatives petition-record request, police safeguarding report and related submission, correspondence with Central Coast Council, NSW Trustee and Guardian, Apple, and personal/support communications. Large original bodies have been retained as returned by Gmail, including quoted chains where present.
+
+## Completion status
+
+This remains an in-progress export. The Gmail search currently reports a lower-bound estimate of 201 matching threads for each connected account, but those thread results include delivery notices, automated replies, repeated conversations and messages from other senders. A thread count is not a count of unique authored declarations. Remaining pages and relevant sender-authored messages still need to be inspected and added. The archive will be marked complete only after the date range and both accounts have been systematically checked.
