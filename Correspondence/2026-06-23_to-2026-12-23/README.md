@@ -24,3 +24,8 @@ The expanded directory now contains **146 individual sender-authored message rec
 Search coverage has been extended to CC recipient domains including .gov.au, .org.au, .com.au, .edu.au, and broader .gov, .org, .com, .net, .int, and .edu matches across both accounts. Overlapping search results were deduplicated by Gmail thread/message identity; each exported item was checked for the correct sender, SENT label and an individual date inside the requested window.
 
 **Still in progress:** this is not yet a certified complete export of every outgoing message in the period. Some Gmail searches return thread matches rather than individual messages, and some very long conversations contain repeated quoted history. Additional sent-mail pages and direct-recipient searches still need to be reconciled before the archive can honestly be marked complete.
+
+
+## Latest additions
+
+The expanded directory now contains **147 individual sender-authored message records**. The latest addition includes a Human Rights Watch correspondence thread. The combined published count across both directories is **155 message records**. The archive remains in progress pending reconciliation of remaining sent-mail result pages and direct-recipient searches.
