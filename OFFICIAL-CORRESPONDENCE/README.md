@@ -215,3 +215,8 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 
 
 - [Historical 2019–2020 AHPRA, NDIS and OVIC threads](HISTORICAL/2019-2020-AHPRA-NDIS-OVIC-threads.md): three selected full-thread body captures retrieved 23 December 2026 (AHPRA 3 messages; NDIS 1; OVIC 1). AHPRA includes an agency response; NDIS and OVIC have no reply located in the retrieved thread only. Not a complete historical export.
+
+
+## 24 December 2026 Gmail continuation
+
+- [Gmail continuation batch — 24 December 2026](2026/2026-12-24-gmail-continuation-batch.md): domain-neutral sent search for 22–24 December returned 5 thread summaries against an estimate of 6, with no continuation token. Five distinct thread IDs / 201 Gmail messages were inventoried; three full threads opened. Full IBAC automated acknowledgement and YouTube Legal procedural response texts were preserved. Multiple delivery failures/delays were separated from institutional replies. One estimated result remains unaccounted for; attachments and wider historical coverage remain outstanding. No completeness claim.
