@@ -220,3 +220,8 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 ## 24 December 2026 Gmail continuation
 
 - [Gmail continuation batch — 24 December 2026](2026/2026-12-24-gmail-continuation-batch.md): domain-neutral sent search for 22–24 December returned 5 thread summaries against an estimate of 6, with no continuation token. Five distinct thread IDs / 201 Gmail messages were inventoried; three full threads opened. Full IBAC automated acknowledgement and YouTube Legal procedural response texts were preserved. Multiple delivery failures/delays were separated from institutional replies. One estimated result remains unaccounted for; attachments and wider historical coverage remain outstanding. No completeness claim.
+
+
+## 25 December 2026 Gmail continuation
+
+- [Gmail continuation batch — 25 December 2026](2026/2026-12-25-gmail-continuation-batch.md): domain-neutral sent search for 24–25 December returned 2 threads (estimate 2; no continuation token). Two distinct thread IDs / 46 Gmail messages represented. Opened both full threads. One is a 44-message multi-recipient appeal with temporary delivery failures reported for some recipients; final delivery outcome remains unknown. The other is a two-message xAI collaboration proposal followed by an automated unmonitored-mailbox notice and sales contact route, not a substantive response. Attachments were not downloaded. Cross-batch deduplication and all earlier historical coverage remain outstanding. No completeness claim.
