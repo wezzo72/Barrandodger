@@ -20,3 +20,13 @@
 ## Classification safeguards
 
 A response is assessed only within the retrieved thread. “No identifiable response in this thread” does not prove that no response exists elsewhere. Delivery failures and delays are not counted as recipient non-response. Acknowledgements and referrals are not treated as completed action. Allegations remain attributed to the author unless independently corroborated.
+
+
+## Supplemental entries E-013 to E-016
+
+| Ref | Date | Organisation | Subject | Messages | Response assessment | Thread record |
+|---|---|---|---|---:|---|---|
+| E-013 | 2026-12-24 | NSW Trustee and Guardian; Disability Advocacy NSW; NSW Ombudsman | URGENT: Confirmation of Thursday's $150 Payment, Receipt of Correspondence and Immediate Assistance Required | 2 messages | DELIVERY FAILURE | [Open](email-archive/email-threads/2026-12-24-payment-assistance-and-receipt.md) |
+| E-014 | 2026-12-23 | NSW Trustee and Guardian; NDIS Commission; NDIS review contacts | URGENT FORMAL DEMAND FOR IMMEDIATE RELEASE OF FUNDS | 1 message | NO IDENTIFIABLE RESPONSE IN THIS THREAD | [Open](email-archive/email-threads/2026-12-23-funds-release-request.md) |
+| E-015 | 2026-12-24 | Australian Human Rights Commission; Federal Parliament; ACT Legislative Assembly; Disability Advocacy NSW | Automatic reply: Pass onto Phillip Glass who had blocked me - exactly the point!! | 5 messages | RECIPIENT ACKNOWLEDGEMENT | [Open](email-archive/email-threads/2026-12-24-forward-to-trustee.md) |
+| E-016 | 2026-12-23 | NSW Ombudsman | Message Received By NSW Ombudsman | 1 message | RECIPIENT ACKNOWLEDGEMENT | [Open](email-archive/email-threads/2026-12-23-nsw-ombudsman-receipt.md) |
