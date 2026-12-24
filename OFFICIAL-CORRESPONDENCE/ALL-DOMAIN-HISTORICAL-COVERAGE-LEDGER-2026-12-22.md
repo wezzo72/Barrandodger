@@ -49,3 +49,8 @@ The 2019 results establish that a 2020–2026-only scope would omit earlier corr
 ## Pagination advanced on 23 December 2026
 
 A fresh first-page query was followed by the returned `nextPageToken` for each of these partitions: `in:sent after:2026/12/01 before:2026/12/16` (page 2: 50 rows; another token present) and `in:sent before:2020/01/01` (page 2: 50 rows; another token present). Page 2 is recorded in `INVENTORY/2026-12-23-pagination-page-02.md`. These are additional discovery rows, not deduplicated totals or full-body records.
+
+
+## 25 December 2026 date-partition check
+
+Query: `in:sent after:2026/12/24 before:2026/12/26`. Gmail returned 2 thread summaries (estimate 2), no continuation token. Two distinct IDs were opened: a 44-message multi-recipient appeal/delivery-status thread and a two-message xAI proposal thread. The latter received only an automated unmonitored-mailbox notice. This date window's returned set was retrieved, but the wider 2026 and historical searches remain incomplete. Attachment bytes and cross-batch deduplication remain outstanding.
