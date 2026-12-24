@@ -54,3 +54,12 @@ These are discovery examples only. They have not yet been individually retrieved
 10. Verify every uploaded file and publish exact GitHub paths.
 
 No individual email PDFs, original attachments, completed register, master report or checksum manifest are claimed to have been created by this initial discovery step.
+
+
+## Update — 24 December 2026, later retrieval pass
+
+A further focused pass retrieved four additional threads (9 individual messages), including an urgent payment confirmation request with a delivery failure to the NSW Trustee and Guardian contact, an urgent funds-release request, four automatic acknowledgements/service-status notices in a copied escalation thread, and an NSW Ombudsman automatic receipt.
+
+The selected retrieved subset now contains **16 threads and 73 individual messages**. Sixteen public-facing Markdown thread records are present in `email-archive/email-threads/`. The master CSV and Markdown register contain 16 thread-level entries. The master report includes the supplemental findings.
+
+**Still not complete:** exhaustive pagination of all sent/CC/BCC searches; full retrieval of every relevant thread; one-PDF-per-message output; complete original attachment export; verified SHA-256 checksums; and a complete individual-message register. The repository is public. The published records are public-facing text derivatives with limited redactions, not raw EML/RFC822 originals. Do not treat the current subset as a complete six-month forensic export.
