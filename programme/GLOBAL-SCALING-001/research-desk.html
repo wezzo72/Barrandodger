@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research desk — The Witness Remains</title>
+<meta name="description" content="A page-title search of this website. It is not Grok, not an independent examiner, and not a finding.">
+<link rel="canonical" href="https://gods-witness-remains.grok.me/research-desk.html">
+<link rel="stylesheet" href="/estate-shell.css">
+<style>
+body{margin:0;background:#07080c;color:#f4efe4}
+.wrap{max-width:42rem;margin:0 auto;padding:1rem 1rem 4rem}
+h1,h2{font-family:Georgia,serif;color:#e4c98a;line-height:1.12}
+h1{font-size:2rem}
+p,li{font:1.05rem/1.6 Georgia,serif}
+a{color:#e4c98a}
+label{display:block;font:700 .78rem/1.3 sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#e4c98a}
+input{width:100%;box-sizing:border-box;margin:.4rem 0 1rem;min-height:2.8rem;padding:.4rem .7rem;background:#120e0c;color:#f7f1e6;border:1px solid rgba(228,201,138,.45);font:1rem/1.4 Georgia,serif}
+.result{display:block;padding:.7rem 0;border-bottom:1px solid rgba(228,201,138,.25);color:#f4efe4;text-decoration:none}
+.result strong{display:block;font-family:Georgia,serif;color:#e4c98a}
+.note{border-left:3px solid #8c2f2f;padding-left:.8rem}
+</style>
+</head>
+<body>
+<script src="/nav/global-nav.js" defer></script>
+<main class="wrap">
+<p><a href="/global-scaling-programme/xai-twr-001.html">Initiative XAI-TWR-001</a></p>
+<h1>The research desk</h1>
+<p class="note">This page searches the titles already listed in this website’s page index. It does not call Grok. It does not read the inside of a PDF. It is not an independent examiner, and a search result is not a finding. xAI and X have not endorsed this desk.</p>
+<label for="q">Search the page titles</label>
+<input id="q" type="search" placeholder="Try a name, a date, or a title" autocomplete="off">
+<p id="count"></p>
+<div id="out"></div>
+<h2>How to read a result</h2>
+<ul>
+<li><strong>Documented record.</strong> A page that points at an identifiable source. The page is not the conclusion.</li>
+<li><strong>Testimony.</strong> The author’s account.</li>
+<li><strong>Allegation.</strong> Not a finding.</li>
+<li><strong>Analysis.</strong> An interpretation, including anything written with an AI assistant.</li>
+<li><strong>Faith.</strong> Spiritual writing. Not an official decision.</li>
+</ul>
+<p>What this desk cannot do: answer a question in its own words, compare two documents, detect a contradiction, translate a file, or tell you that a claim has been independently verified. Those tasks need the original document, and some of them need a tool this site does not yet have.</p>
+</main>
+<script>
+var list = [];
+var q = document.getElementById("q");
+var out = document.getElementById("out");
+var count = document.getElementById("count");
+function show(items) {
+  count.textContent = items.length + " title" + (items.length === 1 ? "" : "s") + " in this index match. The index has " + list.length + " titles. A missing title is not proof the document does not exist.";
+  out.innerHTML = "";
+  items.slice(0, 40).forEach(function (item) {
+    var a = document.createElement("a");
+    a.className = "result";
+    a.href = item.h;
+    var s = document.createElement("strong");
+    s.textContent = item.t;
+    var p = document.createElement("span");
+    p.textContent = item.h;
+    a.appendChild(s);
+    a.appendChild(p);
+    out.appendChild(a);
+  });
+}
+q.addEventListener("input", function () {
+  var needle = q.value.trim().toLowerCase();
+  if (needle.length < 2) { out.innerHTML = ""; count.textContent = "Type at least two letters."; return; }
+  show(list.filter(function (item) {
+    return (item.t + " " + item.h).toLowerCase().indexOf(needle) !== -1;
+  }));
+});
+fetch("/nav/pages.json").then(function (r) { return r.json(); }).then(function (data) {
+  list = data;
+  count.textContent = "The index is loaded. " + list.length + " titles. Nothing has been searched yet.";
+}).catch(function () {
+  count.textContent = "The page index did not load. The desk cannot search what it cannot read.";
+});
+</script>
+</body>
+</html>
