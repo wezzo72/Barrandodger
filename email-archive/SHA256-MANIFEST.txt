@@ -1,0 +1,5 @@
+SHA-256 MANIFEST — NOT YET GENERATED
+
+The connected execution environment used for this publication step did not expose a SHA-256 hashing function or a binary attachment-export route. No SHA-256 values are invented. GitHub commit/blob identifiers are not SHA-256 hashes of the files and must not be substituted.
+
+Files currently published as public-facing text derivatives are listed in MASTER-EVIDENCE-REGISTER.csv and the repository README. Their exact content must be downloaded and hashed in a SHA-256-capable environment before this manifest can be completed.
