@@ -116,3 +116,24 @@ The published thread records are text derivatives created from Gmail PLAIN_TEXT 
 
 **Preservation First. Examination Second. Conclusion Last.**  
 **Time is the witness. Truth is the judge.**
+
+
+## Supplemental retrieval — 23–24 December 2026
+
+Four additional threads were retrieved, adding **9 individual messages** and bringing the selected retrieved subset to **16 threads and 73 messages**. These are still a selected subset, not a complete mailbox export.
+
+- **24 December — urgent $150 payment confirmation:** the original request sought confirmation of the scheduled payment and explained practical barriers to attending the bank and making calls. A delivery-status notice states that the message to the NSW Trustee and Guardian contact was rejected by the recipient server. The thread therefore documents a delivery failure, not a recipient's failure to answer a delivered email.
+- **23 December — urgent funds-release request:** a one-message request to the NSW Trustee and Guardian and NDIS-related addresses sought access to funds for food, medication and essential items. No reply appears in that one-message thread.
+- **24 December — copied escalation:** automatic acknowledgements from the Australian Human Rights Commission, two federal MPs, the ACT Legislative Assembly and Disability Advocacy NSW confirm receipt or holiday closure/triage. DANSW's automatic notice also states that some referral categories are temporarily closed. These are acknowledgements and service-status notices, not substantive case decisions.
+- **23 December — NSW Ombudsman:** the automatic receipt states that the email was forwarded for action and explains that copied multi-party emails may be treated as information only rather than answered unless a response is warranted. This is an acknowledgement, not a finding or completed investigation.
+
+### Updated subset totals
+
+- **Retrieved threads:** 16
+- **Individual messages in those threads:** 73
+- **Thread Markdown records published:** 16
+- **Individual PDFs:** 0
+- **Original attachments exported:** 0
+- **SHA-256 checksums:** 0
+
+All totals above apply only to the selected retrieved threads. The complete six-month retrieval remains outstanding.
