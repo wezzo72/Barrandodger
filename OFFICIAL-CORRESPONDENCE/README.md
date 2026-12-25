@@ -225,3 +225,10 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 ## 25 December 2026 Gmail continuation
 
 - [Gmail continuation batch — 25 December 2026](2026/2026-12-25-gmail-continuation-batch.md): domain-neutral sent search for 24–25 December returned 2 threads (estimate 2; no continuation token). Two distinct thread IDs / 46 Gmail messages represented. Opened both full threads. One is a 44-message multi-recipient appeal with temporary delivery failures reported for some recipients; final delivery outcome remains unknown. The other is a two-message xAI collaboration proposal followed by an automated unmonitored-mailbox notice and sales contact route, not a substantive response. Attachments were not downloaded. Cross-batch deduplication and all earlier historical coverage remain outstanding. No completeness claim.
+
+
+## 26 December 2026 continuation
+
+- [26 December all-domain Gmail continuation](2026/2026-12-26-gmail-continuation.md): fresh 24–26 December query returned four threads (119 total thread messages), with no continuation token. The threads include multi-recipient appeals and delivery notices, an xAI support acknowledgement/referral, and an automated unmonitored-mailbox response. This is a thread-level retrieval count, not a count of unique complaints.
+- [AHPRA notification 00415796 — full 2019 thread](HISTORICAL/2019-AHPRA-notification-00415796-full-thread.md): three messages preserved with contact details redacted. AHPRA confirmed Board consideration and arranged a meeting; the written Board outcome is not in this thread.
+- The 2019 annual sent query returned 50 threads on page one and one on page two; the second page had no continuation token. This exhausts pagination for that exact query, not classification of all 51 threads.
