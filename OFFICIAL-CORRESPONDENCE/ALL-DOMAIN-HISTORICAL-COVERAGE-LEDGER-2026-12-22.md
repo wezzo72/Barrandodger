@@ -54,3 +54,17 @@ A fresh first-page query was followed by the returned `nextPageToken` for each o
 ## 25 December 2026 date-partition check
 
 Query: `in:sent after:2026/12/24 before:2026/12/26`. Gmail returned 2 thread summaries (estimate 2), no continuation token. Two distinct IDs were opened: a 44-message multi-recipient appeal/delivery-status thread and a two-message xAI proposal thread. The latter received only an automated unmonitored-mailbox notice. This date window's returned set was retrieved, but the wider 2026 and historical searches remain incomplete. Attachment bytes and cross-batch deduplication remain outstanding.
+
+
+## 26 December 2026 continuation
+
+| Query | Page 1 | Page 2 | Estimate | Continuation after final page | Status |
+|---|---:|---:|---:|---|---|
+| `in:sent after:2026/12/24 before:2026/12/27` | 4 | — | 4 | No | Exact date-window result set retrieved; 4 thread IDs, 119 thread messages total |
+| `in:sent after:2019/01/01 before:2020/01/01` | 50 | 1 | 51 | No | Exact 2019 annual result set paginated to exhaustion; 51 rows, screening and deduplication against existing records remain |
+
+The 2026 date-window result includes entire threads that matched messages within the period, including one thread whose first message dates to 21 December. Thread IDs: `1a2ad25c17f83c7f`, `1a2ac144f38b47e8`, `1a29a94d685c1de0`, `1a2a59966c3394ef`. Their Gmail messageCount values sum to 119. This is not a unique correspondence count.
+
+The 2019 annual search's page two contained one additional thread (`169569ff8f89869c`), one message dated 7 March 2019. No further token was returned. AHPRA thread `16e0ed2516f23ae9` (3 messages) was reopened and preserved in `HISTORICAL/2019-AHPRA-notification-00415796-full-thread.md`; it may overlap existing historical entries and must be deduplicated by thread ID.
+
+**Current status:** 2019 exact annual query paginated to exhaustion, but its 51 rows are not all classified. 2026 exact recent date window paginated to exhaustion, but the annual 2026 history remains incomplete. Other years and attachment recovery remain outstanding.
