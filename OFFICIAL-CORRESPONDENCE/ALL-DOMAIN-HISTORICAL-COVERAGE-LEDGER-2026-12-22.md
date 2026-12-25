@@ -68,3 +68,13 @@ The 2026 date-window result includes entire threads that matched messages within
 The 2019 annual search's page two contained one additional thread (`169569ff8f89869c`), one message dated 7 March 2019. No further token was returned. AHPRA thread `16e0ed2516f23ae9` (3 messages) was reopened and preserved in `HISTORICAL/2019-AHPRA-notification-00415796-full-thread.md`; it may overlap existing historical entries and must be deduplicated by thread ID.
 
 **Current status:** 2019 exact annual query paginated to exhaustion, but its 51 rows are not all classified. 2026 exact recent date window paginated to exhaustion, but the annual 2026 history remains incomplete. Other years and attachment recovery remain outstanding.
+
+
+## Additional 2019 historical threads opened — 26 December 2026
+
+Three 2019 candidate threads from the annual paginated search were opened and preserved in `HISTORICAL/2019-NDIS-and-NHPOPC-correspondence.md`:
+- `16d61fa2b8eca63c`: NDIS emergency request to remove a residential address from a public provider listing; one sent message, no reply in this thread.
+- `16eb985f16749273`: NHPOPC complaint follow-up; thread includes the office's request for further information and sender's request for an extension. Partial procedural response, no final disposition in this thread.
+- `16d041edaef13367`: NDIS Commission provider details update; one sent message, no reply in this thread.
+
+Public copy redacts the residential address, phone numbers, provider registration identifier and email addresses. The raw Gmail records remain the source. These IDs should be reconciled against prior batches; they are not assumed to be new unique threads.
