@@ -376,3 +376,62 @@ The reconstruction must retain these as separate items, with each original PDF/E
 The catalogue contains many similarly named forensic-analysis cards, some with repeated numbering or titles that refer to the same video topic but have different report numbers and descriptions. These must remain separate entries unless the source files themselves are compared. The catalogue’s reported corroboration counts, download counts, blockchain claims and legal conclusions are descriptions of the publications’ own assertions; they are not independently verified by this page inspection.
 
 The current live Bookstore has now been inspected through line 1,536 of 2,726. Approximately 1,190 lines remain uninspected.
+
+
+## Sixth live catalogue pass — lines 1,536–1,761
+
+The sixth pass inspected the live Bookstore through line 1,761. The catalogue continues with essays, evidence templates, institutional-analysis works, forensic commands and documentary synthesis publications.
+
+Additional titles and entries observed in source order:
+
+- 11 14 Ten Essays Barran Dodger Persecution.
+- 01 20 Essay Persecution Without Process.
+- 01 20 Forensic Evidence Report Targeting.
+- 01 20 Ten Essays Barran Dodger Persecution.
+- 01 24 Forensic Evidence Template Persecution.
+- 01 24 Forensic Template Deployment.
+- 10 13 documentary forensic audit.
+- 21.07.20224 Essay on V2K Audio Harassment and Its Link to Human Made Structures corroborated with technological evidence copy.
+- Notice of service doctrine complicity.
+- Political forensic.
+- Political forensic docs.
+- Special forces were called in forensic proof.
+- State terrorism forensic analysis.
+- Taxpayer forensic accounting report.
+- The martyrdom doctrine.
+- They called you crazy forensic analysis.
+- They used to whisper forensic analysis.
+- Theyre about to be behind bars forensic analysis.
+- Thousand fell forensic analysis.
+- Un grade academic monograph.
+- Video forensic analysis.
+- Wait theyre listening forensic.
+- When wrong people get nervous forensic report.
+- You built a bonfire forensic analysis.
+- Youtube forensic analysis.
+- A Forensic Reverse Engineering of the Hidden Operational Directive.
+- ACADEMIC ESSAY Torture Targeted Killing Terrorism 2026.
+- Acbiu essay MASTER COMMAND visual art body of work.
+- After forensic statement.
+- AI forensic response cosmic law.
+- All Gospels One Witness Forensic Interfaith Thesis.
+- April mclean forensic record.
+- ARCHIVAL FORENSIC COMMAND and FINAL LETTER.
+- Aura shift forensic report.
+- Barran Dodger A Forensic Documentary Record and Structural Narrative Analysis.
+- Barran Dodger Complete Forensic Public Interest Disclosure.
+- Barran Dodger Forensic Register with Source Links.
+- Barran Dodger Master Forensic Command and Report Draft 01.
+- Barran Dodger Undeniable Forensic Sovereign Witness Master Record.
+- Beautiful menace forensic report.
+
+### Important catalogue structure notes
+
+- The current Bookstore is not organised only by publication date or genre. It interleaves older correspondence, author-prepared analyses, forensic templates, government-record descriptions, theological works and documentary narratives.
+- Several entries explicitly identify themselves as instructions, templates, draft reports, finding aids or author-prepared examinations rather than completed independent investigations. These labels are part of the source and must be retained.
+- The “ARCHIVAL FORENSIC COMMAND and FINAL LETTER” description expressly says the examination must not begin by assuming that a conspiracy, psychological operation, humiliation campaign, coordinated targeting or deliberate silencing existed. This qualification must be preserved if the catalogue description is carried into the reconstruction.
+- “Barran Dodger Master Forensic Command and Report Draft 01” explicitly distinguishes an instruction from an existing draft and says verification against original records remains outstanding.
+- The Bookstore includes a separate “Barran Dodger Complete Forensic Public Interest Disclosure” and “Barran Dodger Forensic Register with Source Links”; these should not be conflated with the Master Evidence Gateway or with a statutory determination.
+- Most older cards still display PDFEPUB as adjacent text in the extracted browser view. Exact source anchors and asset URLs remain to be extracted.
+
+The current live Bookstore has now been inspected through line 1,761 of 2,726. Approximately 965 lines remain uninspected.
