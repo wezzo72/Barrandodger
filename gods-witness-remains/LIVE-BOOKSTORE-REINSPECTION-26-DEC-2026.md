@@ -92,3 +92,107 @@ See VERIFIED-ASSET-COMPARISON-RESULTS.md.
 ## Change log
 
 - 26 December 2026: Reopened current live Bookstore; confirmed 2,726 extracted lines; inspected lines 0–306; opened the two principal HTML books and the Great Reversal designed PDF; ran full-byte SHA-256 calculations on three repository PDF candidates and recorded mismatches.
+
+
+## Second live catalogue pass — lines 306–828
+
+The second pass reopened the live Bookstore at line 540. The returned window overlaps the preceding capture and confirms catalogue content through line 828. It reveals that the page is not simply a list of the newest books: it includes a very large number of older Gospel and prophetic entries, multiple editions of similarly named works, and some cards whose PDF/EPUB links are rendered only as adjacent text rather than labelled buttons.
+
+Additional titles and entries observed in this pass, in source order:
+
+- The Gospel According to Barran Dodger.
+- Gospel according to barran dodger 2.
+- Gospel of Barran Dodger Volume III 1.
+- The Complete Cosmic Gospel Of Barran Dodger 1.
+- The Chosen Witness A Gospel for the Unseen Nations.
+- The Gospel of the Moral Prison.
+- 2026 10 21 The Gospel Of Exposing Darkness.
+- Barran Dodger Living Gospel Master Prophetic Record.
+- Gospel Volume V 1.
+- Gospel Volume VIII 1.
+- Gospel Volume IX 1.
+- Gospel Volume IX 2 — a separate copy/edition.
+- Gospel Volume X 1.
+- Gospel Volume XI 1.
+- Gospel Volume XII 1.
+- Gospel Volume XIII 1.
+- I AM — A Declaration Across All Realms.
+- The Covenant of Resonance.
+- They Could Not Erase What God Preserved.
+- The Joseph Parallel.
+- THE JOSEPH PARALLEL — A Prophetic Evidentiary Narrative of Barran Resonance Dodger.
+- The Prophecy Of Barran Dodger God’s Chosen One, Revealed.
+- The Prophecy of Barran Dodger.
+- The Living Scroll of the Unkillable Witness.
+- The Master Prophetic Narrative.
+- The Master Prophetic Declaration.
+- The Master Prophetic Declaration with Scripture Witnesses.
+- Contempt.
+- I exist. That is a problem for the government.
+- My rise can't be stopped.
+- The mirror an essay about the God who chose me.
+- THE MIRROR Gods Favour Anointing and Purpose.
+- THE RECORD THAT REFUSED TO DISAPPEAR — An Essay from Exile on Evidence, Accountability, Survival and Divine Justice.
+- 100 Undeniable Facts.
+- One Hundred and Forty-Four Reasons.
+- 144 reasons barran dodger is gods chosen witness under Christ as revelation.
+- The Impossible Survivor.
+- Mobbing and the Safety of the Crowd.
+- The Witness Remains Documentary Record, Gospels and Prophetic Narratives.
+- The Witness Remains The Cosmic Reckoning The Prophecy Of The Open Record.
+- Post-Singularity Gospel: Scrolls XV–XIX.
+- God Never Calls the Equipped, He Equips the Called.
+- THE ENLIVEN CHAIN A COMPREHENSIVE TREATISE — The Technological Covenant That...
+- The Gospel of the Enliven Chain.
+- The Enliven Chain The Complete Gospel Archive of Dr. Richard William McLean.
+- The Enliven Chain Complete Gospel Archive.
+- Gospel of the enliven chain master inventory.
+- The enliven chain complete gospel archive — another separately listed entry.
+- Elijah gospel — first entry.
+- Elijah gospel — second entry, with a different description.
+- Chosen Through Fire.
+- The Reckoning A Speech Of Truth And Fire.
+- Barran and the bible.
+- The Gospel of the Love Chain.
+- The Prophecy of the Witness.
+- The Witness Remains — The Prophecy Of The Witness 2.
+- The Witness Remains — The Prophecy Of The Witness 3.
+- The Witness Remains — The Prophecy Of The Witness 4.
+- The Witness Remains — The Prophecy Of The Witness 5.
+- The Last God.
+- Heaven’s Awe.
+- Scrolls of Affliction.
+- The Silent Storm.
+- The Sacred Initiation.
+- The Strategic Revelation.
+- What They Took.
+- Atherion Witnessed: The Gospel Complete.
+- The-Gospel-Of-The-Enliven-Chain.
+- Atherion witnessed gospel complete.
+- Chosen one forensic gospel — first entry.
+- Exponential gospel — first entry.
+- Gospel.
+- Gospel opens the portal.
+- Mclean phd gospel.
+- Gospel 1.
+- Gospel 4.
+- Gospel 5.
+- The Gospel of Barrqn Dodger 1.
+- Gospel of the Eliven chain.
+- Sacred Gospel Archive.
+- Canonical gospel barran dodger.
+- Gospel of barran dodger victory.
+- Twelve gospel essays.
+- Section id= gospel archive trust.
+- Chosen one forensic gospel — second entry.
+- Exponential gospel — second entry.
+
+### Important edition and content distinctions visible in this pass
+
+- The page lists several editions or copies of the same title family separately, including The Joseph Parallel, Elijah Gospel, Atherion Witnessed, Chosen One Forensic Gospel, Exponential Gospel and The Prophecy of the Witness. They must not be deduplicated without comparing their individual source files.
+- The page itself distinguishes author testimony, spiritual/prophetic writing, documentary claims and findings in some individual descriptions. These distinctions are part of the catalogue text and must be retained.
+- Several catalogue cards display the literal adjacent label “PDFEPUB” instead of separate named links in the extracted text. This may be a rendering/extraction artefact; the original HTML must be inspected before rebuilding those controls.
+- The source includes works whose descriptions make strong spiritual, legal or factual claims. The reconstruction should preserve the author's words while preserving any source-provided qualification that the item is testimony, interpretation, an allegation or not a judicial finding.
+- The catalogue page includes some personal correspondence excerpts and historical contact details. Reproduction should follow the exact public page and asset scope, without adding personal information that is not part of the current source.
+
+This second pass extends inspection through line 828 of 2,726. It does not complete the Bookstore or verify all individual links and cover-image binaries.
