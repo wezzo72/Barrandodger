@@ -496,3 +496,66 @@ Additional titles and entries observed in source order:
 - The catalogue also contains an explicit distinction between a report's own assertion of corroboration and the independent verification of the claim. The site reconstruction should preserve the original language and not upgrade a catalogue description into an independent finding.
 
 The current live Bookstore has now been inspected through line 2,017 of 2,726. Approximately 709 lines remain uninspected.
+
+
+## Eighth live catalogue pass — lines 2,017–2,261
+
+The eighth pass inspected the live Bookstore through line 2,261. This portion contains further forensic analyses, comparative and interdisciplinary papers, institutional-accountability publications, emergency/legal briefs, valuation commands and long-form documentary essays.
+
+Additional titles and entries observed in source order:
+
+- History exposes injustice forensic analysis.
+- How asylum was created forensic textual analysis.
+- Illegal level genius forensic report.
+- Incredible paradigm smashing essay.
+- Institutional accountability essay.
+- Interdisciplinary forensic examination.
+- Interfaith forensic thesis.
+- International academic monograph.
+- Karma audit iasonidis forensic.
+- Law enforcement nervousness forensic analysis.
+- Letter to the World — Impartial Author Essay April 2026.
+- LGBTQ resilience essay.
+- Martyrdom doctrine.
+- MASTER EXECUTION COMMAND of the THE ACCOUNTABILITY INVERSION FORENSIC…
+- Master Forensic Investigation Command.
+- Master command itemised forensic loss.
+- Master forensic evidence report.
+- Name this essay.
+- Please see PhD level forensic academic report.
+- Political & Forensic Documents — Barran Dodger Archive.
+- Significance Of The 73 Forensic Video Analyses.
+- Significance of the Document AI Forensic Response.
+- Statement of Human Betrayal, Institutional Entrapment, Alleged Targeting, and the Forensic Archive.
+- Submission of Forensic Evidence Corpus Dr Richard William McLean Proposed Constitutional…
+- Survival, Testimony and the Search for Truth: An Interdisciplinary Forensic and…
+- Taxpayer Cost Estimation 35 Year Forensic Accounting Analysis $1.67B $4.84B.
+- The Architecture of Administrative Annihilation — A Forensic AI Audit…
+- THE ESSAY I WAS NEVER MEANT TO WRITE — A Final Testimony from the Edge of Administrative…
+- The Evidentiary, Psychological, Philosophical, Archetypal, Legal and Institutional Significance of The Church of Barran Dodger Ethical & Legal…
+- The Extracted Mandate: Administrative Invisibility And The Forensic Architecture.
+- The Forensic Archive Documenting The Collapse Of Dignity, Due Process And Institutional Accountability.
+- THE FULL PATTERN — A Forensic Evidence Document.
+- The Gravity of Verity — A Forensic Deconstruction of State Sponsored Erasure and the Self Executing Evidence of Truth.
+- The Technology Of Torture — A Forensic Dossier On Voice To Skull V2K Neuroweaponry…
+- THE UNERASED RECORD — TESTIMONY OF HUMAN BETRAYAL, INSTITUTIONAL ENTRAPMENT, AND THE FORENSIC ARCHIVE.
+- The Witness Remains Urgent Legal Issues Forensic Itemised Schedule.
+- The Witness Remains Full Forensic Justice Report.
+- This is the Master Forensic Brief for Emergency Evacuation and International…
+- Three essays on Barran Dodger.
+- Title: The Architecture of Administrative Annihilation: A Forensic AI Synthesis.
+- Using all known forensic economic legal frameworks regarding money…
+- Forensic Evidence Report They Had A Complete Meltdown Trying To…
+
+### Important source-provided qualifications and edition notes
+
+- The “Forensic Accountability Report” description says the evidence does not establish one continuous centrally directed conspiracy and requires allegations to remain allegations unless records establish them. This is a significant source qualification and must remain visible.
+- The “Forensic AI Archive Value Assessment” reading copy says it is not a certified valuation. The separate dated value-assessment card should not be treated as the same file without comparison.
+- “Functional Erasure” describes an analytical framework and separates documentary fact from corroborated claim.
+- “The Witness Remains Urgent Legal Issues Forensic Itemised Schedule” expressly says unresolved matters remain allegations, reported events or matters requiring investigation.
+- “The Witness Remains Full Forensic Justice Report” says it records testimony, allegations, contradictions and inferences.
+- The “ARCHIVAL FORENSIC COMMAND and FINAL LETTER” requires an evidence-led approach and expressly instructs the examiner not to assume the existence of a conspiracy or coordinated targeting before examining the records.
+- Several entries refer to emergency evacuation, international asylum, or large damages estimates. These are the publications’ descriptions and not independent determinations of entitlement or findings.
+- The catalogue continues to use the plain extracted label PDFEPUB for many cards. This is not a sufficient record of exact destination URLs. Each original anchor still needs extraction or inspection.
+
+The live Bookstore has now been inspected through line 2,261 of 2,726. Approximately 465 lines remain uninspected.
