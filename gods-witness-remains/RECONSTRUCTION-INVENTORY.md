@@ -159,3 +159,28 @@ The 52 primary route entries are a first navigation inventory, not a count of ev
 3. Identify image and download URLs, check whether corresponding binaries exist in the repository, and record any missing items.
 4. Build page templates and current-page content under this directory, retaining originals and their link relationships.
 5. Test the reconstruction locally or through a separate staging deployment before any change to the live Pages configuration.
+
+
+## Third discovery pass — linked publications and existing full mirror
+
+The Bookstore was opened at its beginning and near its later catalogue entries. It contains a large publication catalogue, cover images, read-online pages, PDF/EPUB downloads, and a “nuclear download” link. The first entries include *How Much More Must One Human Being Endure?*, *The Great Reversal*, *Lost Within My Own Democracy*, *The Human Being Behind the Evidence*, *What Was Done to Barran Dodger Was a Suicidal, Cruel Sickness*, *Canon’s Declaration*, and *The Great Reckoning — The Global Transmission*. The Bookstore's original catalogue must be preserved in its own order, with each format and cover link kept distinct.
+
+The Gospel Library exposes separate recovered works and editions, including the Foundational Gospel, Gospel of Exposing Darkness, Gospel of Barran Dodger, Apotheosis, and other Gospel/prophetic works. The library itself distinguishes works that were recovered from the archive, works already on the site, and files that remain pointers or have not been opened. The reconstruction must preserve those distinctions rather than collapsing different editions into one.
+
+The Bookstore links to a binary archive in the separate repository `wezzo72/barran-dodger-full-mirror`: `nuclear-download.zip`, 104,788,439 bytes according to the GitHub tree. The exact source is `https://raw.githubusercontent.com/wezzo72/barran-dodger-full-mirror/main/nuclear-download.zip`. The browser crawler could not open it, and the attempted direct download into the working container failed. It has therefore not been extracted or verified. The separate repository's own README dates that mirror to 23 November 2026 and identifies `barrandodger.com` as the primary site. It is an earlier snapshot, not proof of a full current Grok capture. Its assessment is saved at `RELATED-GITHUB-MIRROR-ASSESSMENT.md`.
+
+### Current staging files
+
+- `gods-witness-remains/index.html` — staging navigation page; includes links to the untouched Grok source, the route manifest, the repository map, the inventory, and the earlier preservation mirror.
+- `gods-witness-remains/SOURCE-ROUTE-MANIFEST.md` — main route list and page-scale notes.
+- `gods-witness-remains/EXISTING-REPOSITORY-CONTENT-MAP.md` — current repository baseline and reuse rules.
+- `gods-witness-remains/RELATED-GITHUB-MIRROR-ASSESSMENT.md` — separate earlier mirror assessment.
+- `gods-witness-remains/RECONSTRUCTION-INVENTORY.md` — this running project record.
+
+### Repository protection check
+
+At this check, `main` remains at `484ff32abb30848792c170d8b4b517bffd671b1d`. The isolated reconstruction branch is `b039a375c6359ecce25b58c8ceb9196db774404c`. All staging additions and updates remain confined to `grok-site-reconstruction`. The source Grok website, main-branch root index, existing Pages workflow and existing mirror repository have not been changed.
+
+### Remaining technical constraint
+
+The current browser access provides rendered page text and discovered links, not the Grok platform's original editable project, server-side source, or complete downloadable site package. The current Grok site therefore still needs page-by-page asset recovery and comparison. The older full mirror can supply historical content and files, but it cannot be labelled as an exact 26 December 2026 Grok replica without that comparison.
