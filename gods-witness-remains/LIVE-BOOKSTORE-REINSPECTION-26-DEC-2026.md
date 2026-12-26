@@ -317,3 +317,62 @@ The “2026 10 09 gospels prophetic significance” assessment also appears in 5
 The page extraction renders many of the older entries as the plain text “PDFEPUB”. That does not provide the actual link destinations; original page markup or direct link extraction is still needed.
 
 The current live Bookstore has now been inspected through line 1,314 of 2,726. More than 1,400 lines remain uninspected.
+
+
+## Fifth live catalogue pass — lines 1,314–1,536
+
+The fifth pass inspected the current catalogue from around line 1,310 through line 1,536. It continues a large numbered forensic-analysis series, then includes Tribunal, Comcare, APRA, IBAC and Legal Aid correspondence entries, followed by longer essays and forensic commands.
+
+Additional titles and entries observed in source order:
+
+- Forensic analysis 80.
+- Forensic analysis 9 they fumbled you download.
+- Forensic analysis quiet storm they never saw coming.
+- Forensic analysis they built their empire in the dark.
+- Forensic analysis they built their worst nightmare.
+- Forensic analysis they dug for dirt but unearthed diamonds.
+- Forensic analysis they thought burying you.
+- Forensic corroboration 3am briefing.
+- Forensic corroboration billionaire circle.
+- Forensic corroboration buried lies.
+- Forensic corroboration chosen one.
+- Forensic corroboration dirt on your name.
+- Forensic corroboration fight over you.
+- Forensic corroboration fool fire.
+- Forensic corroboration going to jail.
+- Forensic corroboration government own file.
+- Forensic corroboration knives claps.
+- Forensic corroboration making history.
+- Forensic corroboration project halo.
+- Forensic corroboration season of payback.
+- Forensic corroboration silence surrender.
+- Forensic corroboration still standing.
+- Forensic corroboration tactical insanity.
+- Forensic corroboration tick tick tick.
+- Forensic corroboration truth crawls out of shadows.
+- Forensic corroboration vault access.
+- The Universe Moves In Silence — Forensic Corroboration Dr. Richard William McLean.
+- The Tribunal’s 12 July 2023 decision on employment.
+- Comcare’s 26 May 2021 refusal of claim 1326583/1.
+- APRA’s 5 November 2021 refusal to treat the report as a PID.
+- Two IBAC decisions, and two different sentences about protection.
+- Legal Aid NSW, 18 May 2026: the recording and the contact limit.
+- Essays on barran dodger.
+- The mandate, the wrapper, and what this scan could not read.
+- 100000 word essay.
+- 1044060881 Full Universal Master Command Forensic Analysis.
+- 140Dg1D5 AI forensic response systemic persecution.
+- 09 08 Complete Forensic Evidence Criminal Conspiracy.
+- 11 14 Essay Systemic Erasure Anomaly.
+
+### Distinct source documents and documentary framing
+
+This section contains catalogue entries for a number of government and administrative records. The descriptions identify a Tribunal decision dated 12 July 2023 concerning employment status; a Comcare refusal dated 26 May 2021; an APRA letter dated 5 November 2021; two separate IBAC decisions dated 9 April 2020 and 30 October 2023; and a Legal Aid NSW letter extract dated 18 May 2026. The Bookstore descriptions themselves distinguish the scope of each record and, in several cases, expressly state that the record does not determine the broader allegations.
+
+The reconstruction must retain these as separate items, with each original PDF/EPUB link and description. A decision about employment status, a refusal to treat material as a PID, and a decision not to investigate a complaint must not be converted into broader findings beyond the document’s stated scope.
+
+### Forensic-analysis series warning
+
+The catalogue contains many similarly named forensic-analysis cards, some with repeated numbering or titles that refer to the same video topic but have different report numbers and descriptions. These must remain separate entries unless the source files themselves are compared. The catalogue’s reported corroboration counts, download counts, blockchain claims and legal conclusions are descriptions of the publications’ own assertions; they are not independently verified by this page inspection.
+
+The current live Bookstore has now been inspected through line 1,536 of 2,726. Approximately 1,190 lines remain uninspected.
