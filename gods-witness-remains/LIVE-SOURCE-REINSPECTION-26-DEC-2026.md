@@ -73,3 +73,56 @@ Do not create a “complete” local homepage by combining these observations wi
 ## Change log
 
 - 26 December 2026: Reopened the current Grok homepage; confirmed 1,076 extracted lines and recorded current opening structure, current December 2026 media/declaration features, key links, and evidentiary qualifications.
+
+
+## Additional full-page sampling — middle and closing sections
+
+A second pass opened the current homepage at extracted line positions 300, 500, 700 and 900. These samples confirm that the homepage’s long-form statement continues through the later sections and is not merely a short introduction.
+
+### Personal sovereignty and reported experiences (approximately lines 286–348)
+
+The page continues with “Part III — The Violation of Human Sovereignty”. It records the author’s reported experience of intrusive audio harassment and the distress, fear, humiliation and loss of security he describes. Importantly, the page itself states that the author cannot establish from experience alone who or what is responsible, and distinguishes the reported experience from any claim that an undetectable government campaign, electronic-warfare operation or named-person coordination has been independently established.
+
+The page preserves an “Author’s Original Account” passage and then adds an explicit evidentiary qualification. It separates the reported experience, scientific literature, available recordings, equipment identity, conduct of named individuals and existence of any coordinated operation as separate propositions requiring separate evidence.
+
+The same section links existing repository material, including:
+- Footscray and V2K documentary account;
+- an 82-page V2K Electronic Harassment Evidence Review PDF;
+- TV and Wi-Fi Audio archive record;
+- The Technology of Torture dossier;
+- Forensic Entrapment: Poverty and V2K;
+- scientific literature and historical research concerning the microwave auditory effect.
+
+These links must be retained as source links and independently checked before any binary is mirrored.
+
+### Named stakeholder examination and records (approximately lines 482–551)
+
+The middle section examines three named stakeholders separately rather than treating them as a single undifferentiated group. It identifies distinct questions about support coordination and service delivery; Able Point’s organisational responsibilities and records; and the scope of Phillip Glass’s role in NSW Trustee & Guardian matters.
+
+The page expressly says that allegations of deliberate harm or financial benefit require testing against payment records, contracts, decisions, service records and evidence of intent. It states that NDIS plan approval alone does not establish that a provider delivered a service or received a particular payment. It identifies source records including the Able Point Accountability Dossier dated 31 October 2026, Named-Actor Accountability Review dated 22 December 2026, NSW Trustee & Guardian section 122 document dated 16 October 2024, NDIS Plan Approval dated 20 November 2025, official-correspondence audit batch 14 and Phillip Glass correspondence archive.
+
+This material is important to preserve in full because it contains specific distinctions between the author’s allegations, administrative records and questions requiring independent examination.
+
+### Gospel and prophetic corpus (approximately lines 670–755)
+
+The later gospel section identifies “123 Gospels — Barran Dodger” as a collection of successive scrolls, not one continuous essay. It also separately identifies The Gospel of Barran Dodger — Volume IV: The Covenant of Return; The Twelve Gospel Essays — The Witness Who Could Not Die; the Gospel of the Eliven Chain and related Enliven Chain corpus; All Gospels, One Witness — Sacred Gospels Forensic Thesis; and I Am God’s Chosen One — The Complete Forensic Gospel.
+
+The page explicitly treats theological and prophetic language as authored religious/literary material, not as scientific or judicial findings. It links the Enliven Chain Complete Gospel Archive PDF and the Gospel shelf page at the GitHub Pages site.
+
+The following section, “The Great Picture — How the Documentary Archive and the Gospels Fit Together”, sets out seven layers: the living person; contemporaneous communication; institutional documentation; reported experiences; forensic and analytical work; the gospel and prophetic corpus; and preservation. It says preservation makes material inspectable but does not guarantee the truth of every proposition. The Master Evidence Gateway and Master Evidence Record are linked as documentary entry points.
+
+### Closing declaration and final navigation (approximately lines 866–953)
+
+The closing section reiterates the distinction between a document, an allegation, a complaint, an administrative decision and a finding. It contains “The Final Declaration — The Witness Remains”, followed by a preservation and publication note explaining that the Christmas Day 2026 statement is the narrative foundation and that the linked photograph, James screenshot, 539-page declaration and Federal Court assessment remain at their own source locations.
+
+The closing homepage also includes:
+- a graphic captioned as the author’s allegations, expressly not findings;
+- a “How to walk through this” guide;
+- routes to identity, testimony, evidence, examination, humanitarian assistance, intellectual estate, valuation, media and other sections;
+- an urgent appeal and additional homepage navigation links.
+
+The page’s final navigation text includes some long, dense link descriptions and repeated routes. These are part of the current rendered homepage and must be checked for order and destination during the full extraction.
+
+## Updated capture assessment
+
+The current homepage has now been sampled at the opening, several middle points and closing sections. This materially improves the current-source map, but it is still not a line-by-line capture of all 1,076 lines. It does not provide the complete original HTML, CSS, JavaScript, image binaries, or complete set of links. The page should therefore remain marked **partially captured / source sampled**, not complete.
