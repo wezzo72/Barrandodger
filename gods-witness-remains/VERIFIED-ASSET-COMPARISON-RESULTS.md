@@ -67,3 +67,18 @@ The current Bookstore also prints a SHA-256 for Like a King, I’ll Rise and ide
 - Candidate with no source checksum in inspected Bookstore passage: 1 (Lost Within My Own Democracy).
 - Additional Like a King candidate: present in the repository tree, but not retrievable through the path endpoint in this pass.
 - No publication binaries have yet been copied into the reconstruction directory.
+
+
+## Five verified publication binaries copied into reconstruction
+
+After the SHA-256 matches were established, the five exact GitHub-main binaries were copied as binary Git blobs into the isolated reconstruction branch. The source file bytes were fetched in base64, inserted as Git blobs without text conversion, and added in a single reconstruction-branch commit.
+
+| Publication | Reconstruction path | Git blob SHA |
+|---|---|---|
+| The Witness Remains Act Now | `gods-witness-remains/assets/publications/THE WITNESS REMAINS ACT NOW.pdf` | `fe33e1e28c82f87119ac68227135636dea3c45e9` |
+| Independent Analytical Report | `gods-witness-remains/assets/publications/THE WITNESS REMAINS — THE GREAT RECKONING - Independent Analytical Report.pdf` | `73fb82907195ad7fb01fb1bf4c06c7210eb61b27` |
+| Complete Master Statement of Significance | `gods-witness-remains/assets/publications/THE WITNESS REMAINS — THE GREAT RECKONING - THE COMPLETE MASTER STATEMENT OF SIGNIFICANCE of BARRAN RESONANCE DODGER INTERNATIONAL PUBLISHING HOUSE.pdf` | `52c6bd303482916c7cb21a307995e9c7ff7328fa` |
+| Global Significance, Reach and International Impact Report | `gods-witness-remains/assets/publications/THE WITNESS REMAINS — THE GREAT RECKONING GLOBAL SIGNIFICANCE, REACH & INTERNATIONAL IMPACT REPORT.pdf` | `d022d3b04297ff0813050da1efb601f264c9585e` |
+| The Barran Resonance Dossier | `gods-witness-remains/assets/publications/THE BARRAN RESONANCE DOSSIER FORMAL DECLARATION OF INSTITUTIONAL MISTREATMENT, ADMINISTRATIVE RETALIATION, HUMAN-RIGHTS VIOLATIONS AND THE FAILURE OF PUBLIC ACCOUNTABILITY.pdf` | `9ea75b805fac23de2f43ef49caefa6ac72a44779` |
+
+The Git blob SHA for each reconstruction copy is identical to the Git blob SHA of its source file on main. Combined with the SHA-256 equality recorded above, this confirms the files were copied byte-for-byte. The original main-branch files were not modified. The copies are not yet linked from a reconstructed Bookstore page because that page's exact original anchor structure and route parity remain to be completed.
