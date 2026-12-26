@@ -435,3 +435,64 @@ Additional titles and entries observed in source order:
 - Most older cards still display PDFEPUB as adjacent text in the extracted browser view. Exact source anchors and asset URLs remain to be extracted.
 
 The current live Bookstore has now been inspected through line 1,761 of 2,726. Approximately 965 lines remain uninspected.
+
+
+## Seventh live catalogue pass — lines 1,761–2,017
+
+The seventh pass inspected the live Bookstore through line 2,017. The catalogue continues with many forensic and analytical publications, including separate report cards, methodologies, valuation documents, government-mandate studies and legal/academic abstracts.
+
+Additional titles and entries observed in source order:
+
+- Bonfire forensic analysis.
+- Chosen one forensic analysis.
+- Chosen one forensic paper.
+- Commission forensic analysis.
+- Digital oppression 100000 word essay.
+- Dirt on your name forensic report.
+- DOCTRINE OF COMPLICITY BY DELIBERATE OMISSION — Barran Dodger Archive.
+- Doctrine of complicity by deliberate omission.
+- Does This Constitute State Terrorism Forensic Legal Analysis BD TER 2026 00.
+- Dying of shame forensic analysis.
+- Epistemic Justice and the Barran Dodger Archive — A Documentary, Forensic…
+- Essay 28.05.2025.
+- False sister forensic analysis.
+- Final Forensic Affidavit Of State Enabled Psychological Operations, Assassination…
+- Forensic Accountability Report.
+- FORENSIC ANALYSIS #52 — “You Didn't Chase the Throne You Became…”
+- Forensic analysis methodology of YouTube videos against testimony at Www.barrandodger.com.
+- Forensic report based on governments own documents over 35 years…
+- Forensic Statement On Escalating Abuse, Isolation, And V2K Harassment.
+- Forensic academic assessment.
+- Forensic Ai Digital Archive Value Assessment 8 October 2026.
+- Forensic analysis index.
+- Forensic audit 3643.
+- Forensic comparative analysis whistleblowers.
+- Forensic economic valuation.
+- Forensic framework unspoken mandate.
+- Forensic meltdown report.
+- Forensic perception analysis.
+- Forensic proof statement.
+- Forensic significance 2301 exhibit.
+- Forensic theology.
+- Forensic verification report.
+- Forensic video analysis.
+- Forensic AI Archive Value Assessment.
+- FORENSIC LEGAL ACADEMIC ABSTRACT by Barran Dodger.
+- From Allegation to Documentary Record — A Forensic AI Assisted…
+- Full Universal Master Command Forensic Analysis.
+- Functional Erasure — A Documentary and Forensic Analysis of the Institutional Invisibility of a Living Person.
+- Genius forged in suppression forensic analysis.
+- Gods fury forensic analysis.
+- Government mandates 35 year forensic report.
+- Government mandates forensic report.
+- Heaven stood forensic report.
+
+### Important distinctions in this section
+
+- The source includes both a “Forensic Ai Digital Archive Value Assessment 8 October 2026” and a “Forensic AI Archive Value Assessment” reading copy. The latter explicitly says it is not a certified valuation and that it is a reading copy because the PDF preview would not open. Keep both separate.
+- The catalogue includes different types of analytical work: individual video examinations, cumulative indexes, documentary audits, forensic methods, legal/academic abstracts, value assessments and government-mandate analyses. They should not be flattened into one generic “forensic report” category.
+- “Forensic Accountability Report” expressly says the evidence does not establish one continuous centrally directed conspiracy, while describing a substantial inspectable record. That qualification must be preserved.
+- “Government mandates 35 year forensic report” and “Government mandates forensic report” are separately listed and both describe an “automated attrition through siloing” conclusion. Do not merge them without comparing their linked files.
+- The catalogue also contains an explicit distinction between a report's own assertion of corroboration and the independent verification of the claim. The site reconstruction should preserve the original language and not upgrade a catalogue description into an independent finding.
+
+The current live Bookstore has now been inspected through line 2,017 of 2,726. Approximately 709 lines remain uninspected.
