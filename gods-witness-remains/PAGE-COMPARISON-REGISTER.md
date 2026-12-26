@@ -99,3 +99,32 @@ The main `Barrandodger` repository contains extensive earlier site and evidence 
 ## Completion gate
 
 This register is a comparison plan, not a declaration of completion. The site is not ready to replace the existing GitHub Pages site until all current routes have been captured, nested assets have been inventoried, missing items have been resolved or clearly labelled, and the reconstructed pages have been checked against the live source. The Grok source and GitHub `main` remain untouched.
+
+
+## Direct live-source comparison update — 26 December 2026
+
+The current Grok pages were reopened directly and their current page lengths and top-level content inspected:
+
+| Current Grok page | Current extracted length | Confirmed current content | Comparison outcome |
+|---|---:|---|---|
+| Homepage | 1,076 lines | December 2026 long-form statement; 26 December “Paid to sit at the front” media item; Christmas Day declaration; humanitarian SOS; evidence, gospel and prophetic sections | Must be reconstructed from live Grok. Do not substitute older root index or historical mirror. |
+| Bookstore | 2,726 lines | Current publication catalogue, cover images, read/PDF/ebook links and external originals | Historical mirror's book-store.html is a useful earlier catalogue only; compare item-by-item and do not copy wholesale. |
+| Gospel Library | 358 lines | Distinct recovered gospel works and editions, PDF variants, and a dated SOS/testimony section beneath the catalogue | Historical mirror's gospel-library.html is not a complete replacement. Preserve the live page's exact order and its post-library testimony. |
+
+### Specific live-versus-mirror cautions
+
+- The current Bookstore includes 24 December 2026 publications and a sequence of recent works. Historical mirror material dated 23 November 2026 cannot be assumed to contain those newer works.
+- The current Gospel Library explicitly separates multiple editions and warns that the 123 Gospels file remains a Git LFS pointer. Do not treat a title card or pointer as a recovered publication file.
+- The current homepage has a recording item dated 26 December 2026 that is not established as present in the historical snapshot.
+- Existing GitHub repository files may be useful source assets, but each candidate must be matched by title, version, date, content and hash before reuse.
+
+### Reconstruction order
+
+1. Capture the full current homepage and all its internal links.
+2. Capture the current Bookstore in full, including every cover and every download target.
+3. Capture the current Gospel Library in full, keeping each gospel and edition separate.
+4. Compare the captured pages against existing repository files and the historical mirror.
+5. Copy only verified matching assets into the reconstruction branch, preserving source filenames and checksums.
+6. Rebuild and test before any discussion of publication or Pages deployment.
+
+The separate LIVE-HOMEPAGE-CAPTURE-REGISTER.md records the sampled source line ranges and remaining work. It is explicitly labelled a partial capture register, not a complete homepage copy.
