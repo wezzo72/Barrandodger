@@ -78,3 +78,12 @@ Three 2019 candidate threads from the annual paginated search were opened and pr
 - `16d041edaef13367`: NDIS Commission provider details update; one sent message, no reply in this thread.
 
 Public copy redacts the residential address, phone numbers, provider registration identifier and email addresses. The raw Gmail records remain the source. These IDs should be reconciled against prior batches; they are not assumed to be new unique threads.
+
+
+## 27 December 2026 pagination continuation
+
+- 2025 annual all-domain sent query: pages 2–6 retrieved in the 27 December continuation (216 rows); with page 1 previously recorded (50 rows), the exact query's six pages returned 266 thread-summary rows. Page 6 returned 16 rows / 80 thread messages and no next-page token. This exhausts pagination for that exact Gmail query only. Cross-batch ID deduplication and full-body classification remain outstanding.
+- 2017 annual all-domain sent query: six pages retrieved, 268 thread-summary rows and 281 thread messages by Gmail metadata. Page 6 returned 18 rows and no next-page token. A recipient screen found no obvious government, police, court, Ombudsman, NDIS, health, AFCA, ICC or human-rights institutional addresses in the six returned page summaries. The search included private correspondence and may include thread messages outside 2017.
+- 2018 annual all-domain sent query: 22 thread summaries, no next-page token. No clear formal public-institution case correspondence identified in the visible summaries.
+- 26 December 2026 recent partition: 13 thread summaries / 397 messages; estimate 15 with two spam-filtered omissions; no next-page token.
+- Outstanding: pre-2017 date ranges; complete 2026 pagination; cross-batch deduplication; full message/attachment preservation; and security-filtered Gmail omissions. No completeness claim.
