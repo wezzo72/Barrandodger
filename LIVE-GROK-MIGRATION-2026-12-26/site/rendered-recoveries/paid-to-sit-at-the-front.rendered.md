@@ -22,10 +22,10 @@ The recording does not name her. It does not name him. It does not, by itself, p
 
 ## Links shown on the live page
 
-- [Paid to sit at the front — original recording](https://drive.google.com/)
-- [Open the Drive original](https://drive.google.com/)
-- [Download the preserved copy](https://github.com/)
-- [The release](https://github.com/)
+- [Paid to sit at the front — original recording](https://drive.google.com/file/d/1jim_CaohzdE0BVAfG1TawCqVRh9-2Vrr/preview)
+- [Open the Drive original](https://drive.google.com/file/d/1jim_CaohzdE0BVAfG1TawCqVRh9-2Vrr/view?usp=drivesdk)
+- [Download the preserved copy](https://github.com/wezzo72/Barrandodger/releases/download/publish-media-2026-12-26/IMG_0292.mp4)
+- [The release](https://github.com/wezzo72/Barrandodger/releases/tag/publish-media-2026-12-26)
 
 The page lists the supplied filename as `IMG_0292.mp4`.
 
