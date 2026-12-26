@@ -447,3 +447,13 @@ These are the party's copies. They are not court findings.
 ## Recounted 4 October 2026
 
 Added beside the forty-eight of 20 September 2026, which are not removed. `docs/official-drive/` now holds 95 PDFs. The repository tree holds 5,583 files, including 2,840 PDFs and 1,813 HTML files. The barrandodger.com preservation copy remains 660 indexed pages. Shelves and links: [holdings-4-october-2026.html](holdings-4-october-2026.html). A filename is not a finding.
+
+
+---
+
+## New public evidence report — 27 December 2026
+
+- [The Great Reckoning — Able Point Full Evidence & Accountability Report (HTML)](https://wezzo72.github.io/Barrandodger/able-point-full-evidence-accountability-report.html)
+- [Full report source (Markdown)](https://github.com/wezzo72/Barrandodger/blob/main/FORENSIC-REPORTS/2026-12-27-THE-GREAT-RECKONING-ABLE-POINT-FULL-EVIDENCE-ACCOUNTABILITY-REPORT.md)
+
+This is a documentary finding aid and request for independent examination, not a court judgment or independent finding.
