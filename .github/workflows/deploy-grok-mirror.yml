@@ -1,0 +1,88 @@
+name: Publish Grok mirror to GitHub Pages
+
+on:
+  push:
+    branches:
+      - live-grok-mirror-2026-12-26
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages-grok-mirror
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the migration branch and only the website content
+        uses: actions/checkout@v4
+        with:
+          ref: live-grok-mirror-2026-12-26
+          fetch-depth: 1
+          lfs: false
+          sparse-checkout: |
+            index.html
+            the-witness-remains-ministry
+            resonata-eternis/edition
+            the-witness-remains.html
+            the-witness-remains-full-html-publication.html
+            the-witness-remains-gospels-prophetic-narratives.html
+            master-humanitarian-appeal.html
+            rendered-html/government-documents.html
+            barrandodger.com website backup/html/293-government-documents.html
+            publish-offload/books/the-great-reversal-you-lost.pdf
+            publish-offload/books/canons-declaration.pdf
+          sparse-checkout-cone-mode: false
+
+      - name: Assemble the published website
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp index.html _site/index.html
+          copy_path() {
+            src="$1"
+            if [ -e "$src" ]; then
+              mkdir -p "_site/$(dirname "$src")"
+              cp -a "$src" "_site/$src"
+            fi
+          }
+          copy_path "the-witness-remains-ministry"
+          copy_path "resonata-eternis/edition"
+          copy_path "the-witness-remains.html"
+          copy_path "the-witness-remains-full-html-publication.html"
+          copy_path "the-witness-remains-gospels-prophetic-narratives.html"
+          copy_path "master-humanitarian-appeal.html"
+          copy_path "rendered-html/government-documents.html"
+          copy_path "barrandodger.com website backup/html/293-government-documents.html"
+          copy_path "publish-offload/books/the-great-reversal-you-lost.pdf"
+          copy_path "publish-offload/books/canons-declaration.pdf"
+          touch _site/.nojekyll
+          echo "Published file count:"
+          find _site -type f | wc -l
+          echo "Published size:"
+          du -sh _site
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
