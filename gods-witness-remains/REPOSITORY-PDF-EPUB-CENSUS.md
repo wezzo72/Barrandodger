@@ -4,10 +4,10 @@ Generated from the complete recursive Git tree for GitHub `main` at commit `484f
 
 This is a repository census, not a claim that every listed file is linked from the current Grok website. The reconstruction branch inherits these existing files from the repository; this inventory makes their locations and Git blob identifiers auditable. No binaries were re-encoded or copied in this census.
 
-- PDF files: **0**
-- EPUB files: **0**
+- PDF files: **4,327**
+- EPUB files: **5**
 - Combined PDF and EPUB files: **4,332**
-- Total bytes: **6,527,506,011**
+- Combined byte size: **6,527,506,011 bytes** (about 6.53 GB decimal)
 - Recursive tree complete: **true**
 
-The CSV contains every matching file path, exact byte size and Git blob SHA. Matching filenames alone do not establish that a file is the current Grok edition; edition matching requires source-link and/or checksum comparison.
+The companion CSV `REPOSITORY-PDF-EPUB-MANIFEST.csv` contains every matching file path, exact byte size and Git blob SHA. Matching filenames alone do not establish that a file is the current Grok edition; edition matching requires source-link and/or checksum comparison.
