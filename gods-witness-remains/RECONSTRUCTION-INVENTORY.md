@@ -132,3 +132,30 @@ A browser-visible crawl can recover the public rendered text and links that are 
 
 - 26 December 2026: Created isolated `grok-site-reconstruction` branch from the current `main` head.
 - 26 December 2026: Added this initial source inventory. No source-site changes, no edits to `main`, and no changes to the existing Pages deployment.
+
+
+## Second crawl and staging work — 26 December 2026
+
+The homepage navigation was followed through the remaining entries. The expanded route manifest now records the observed canonical URLs and extracted page sizes for the main pages and selected linked books/documents. It is saved at `gods-witness-remains/SOURCE-ROUTE-MANIFEST.md`.
+
+A staging navigation page was created at `gods-witness-remains/index.html`. It lists 52 primary source destinations and opens the original Grok pages in a new tab. It is deliberately labelled as a staging index, not an offline replica. It is not deployed and does not replace the root website.
+
+The repository's recursive tree was recounted from the GitHub API: 8,395 total entries; 2,144 HTML files; 4 CSS files; 50 JavaScript files; 76 JSON files; 3 XML files; 4,327 PDFs; 5 EPUBs; 5 MP4s; 18 MP3s; 49 PNGs; 52 JPGs; 3 JPEGs; and 1 SVG. Counts are by filename extension and do not establish that every binary is readable, complete, current, or related to the Grok site.
+
+The 52 primary route entries are a first navigation inventory, not a count of every nested page. The largest pages identified include the Government Record (4,608 extracted lines), Complete Record (3,813), Bookstore (2,726), and Ordained by God? (22,661). These large pages and their outgoing links require further segmented capture and content comparison.
+
+### Current branch and preservation verification
+
+- `main` currently points to `484ff32abb30848792c170d8b4b517bffd671b1d`.
+- `grok-site-reconstruction` currently points to `e9f584d8f3285d09db7b25c937304cdc83bc54eb`.
+- The new staging index, route manifest, repository map, and inventory are all confined to the reconstruction branch.
+- The root `index.html`, existing main-branch workflows, and existing Pages publication path have not been changed by this work.
+- The Grok source site remains untouched.
+
+### Next work queue
+
+1. Capture nested destinations from the large catalogue, record, government register, Gospel library and long-form book pages.
+2. Compare current Grok pages to same-topic repository files and label exact matches, earlier editions, and unique current content.
+3. Identify image and download URLs, check whether corresponding binaries exist in the repository, and record any missing items.
+4. Build page templates and current-page content under this directory, retaining originals and their link relationships.
+5. Test the reconstruction locally or through a separate staging deployment before any change to the live Pages configuration.
