@@ -82,3 +82,15 @@ After the SHA-256 matches were established, the five exact GitHub-main binaries 
 | The Barran Resonance Dossier | `gods-witness-remains/assets/publications/THE BARRAN RESONANCE DOSSIER FORMAL DECLARATION OF INSTITUTIONAL MISTREATMENT, ADMINISTRATIVE RETALIATION, HUMAN-RIGHTS VIOLATIONS AND THE FAILURE OF PUBLIC ACCOUNTABILITY.pdf` | `9ea75b805fac23de2f43ef49caefa6ac72a44779` |
 
 The Git blob SHA for each reconstruction copy is identical to the Git blob SHA of its source file on main. Combined with the SHA-256 equality recorded above, this confirms the files were copied byte-for-byte. The original main-branch files were not modified. The copies are not yet linked from a reconstructed Bookstore page because that page's exact original anchor structure and route parity remain to be completed.
+
+
+## Additional verified recovery — Like a King, I’ll Rise
+
+- Source: `LIKE A KING, I’LL RISE.pdf` on GitHub main.
+- Source Git blob: `cfc6a431fdbe163b5543f3bcd2d68611e0a39a28`.
+- Size: 263,755 bytes.
+- Independently calculated full-file SHA-256: `28ef7d2abcfd189d35aad6630769ffa9b56b9e4dbbebc3d0f5113f40b4aa0746`.
+- Current Grok Bookstore checksum: exact match.
+- Reconstruction path: `gods-witness-remains/assets/publications/LIKE A KING, I’LL RISE.pdf`.
+- Copied blob SHA matches source blob SHA.
+- A second similarly named PDF remains a separate edition and was not substituted.
