@@ -1,0 +1,570 @@
+{
+  "schema_version": "1.0",
+  "title": "The Independent AI Investigation — Initial Research Register",
+  "edition": "The Witness Remains — Resonata Eternis",
+  "updated": "2026-12-16",
+  "method": "Incremental source inspection. Inventory metadata is not treated as document examination. Narrative findings are limited to passages actually inspected; original PDFs listed as leads remain unexamined unless separately stated.",
+  "repository_discovery": {
+    "owner": "wezzo72",
+    "repositories_returned": 23,
+    "search_scope": "Repositories returned by the connected GitHub installation search for wezzo72, first page and final continuation; includes public and private repositories surfaced by the connection.",
+    "notable_repositories": [
+      "wezzo72/Barrandodger",
+      "wezzo72/Backup",
+      "wezzo72/pdf-archive",
+      "wezzo72/barran-dodger-archive",
+      "wezzo72/barrandodger-rebuild",
+      "wezzo72/barran-dodger-ministry",
+      "wezzo72/Myaidrive",
+      "wezzo72/-church-of-barran-dodger",
+      "wezzo72/golden-witness-publishing-house",
+      "wezzo72/golden-witness-preservation",
+      "wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "wezzo72/witness-remains-books",
+      "wezzo72/barran-dodger-full-mirror",
+      "wezzo72/wezzo72.github.io",
+      "wezzo72/witness-remains-kronos",
+      "wezzo72/the-witness-remains-blockchain-registry",
+      "wezzo72/gods-witness-remains-static",
+      "wezzo72/the-witness-remains-ministry"
+    ],
+    "limitations": "Discovery confirms repository listings surfaced by the connected installation search. It does not yet establish full content access or a complete file inventory for every repository. Three private repositories were surfaced; availability of their contents must be checked at the point of use."
+  },
+  "audit_snapshot": {
+    "evidence_inventory": {
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/data/evidence-inventory.json",
+      "records": 4281,
+      "status": "All records labelled Unexamined source lead; Inventory only — content not yet individually examined.",
+      "interpretation": "File inventory only; not a count of examined, unique, authenticated or evidentially supportive documents."
+    },
+    "manuscript_content_audit": {
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/data/manuscript-content-audit.json",
+      "records": 265,
+      "fully_content_inspected_records": 30,
+      "partially_inspected_records": 55,
+      "metadata_only_records": 180,
+      "fully_inspected_breakdown": {
+        "manuscripts": 8,
+        "page_captures": 17,
+        "finding_aids": 1
+      },
+      "incremental": true
+    },
+    "complete_works_catalogue": {
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/data/complete-works-catalogue.json",
+      "entries": 391,
+      "stub_records": 26,
+      "interpretation": "Catalogue entries are not equivalent to unique complete works; duplicate/alternate relationships require reconciliation."
+    },
+    "gospel_link_discovery": {
+      "hyperlink_rows": 245,
+      "pdf_link_occurrences": 51,
+      "unique_pdf_urls": 25,
+      "source_pdf_contents_inspected_in_that_exercise": 0
+    },
+    "provenance": {
+      "finding": "Audit records printed source-PDF SHA-256 values that do not match currently linked/located PDF files for several inspected EPUB publications.",
+      "interpretation": "Version relationship unresolved. A mismatch does not by itself establish tampering, alteration or which version is authoritative."
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "tier": 1,
+      "question": "What does the archive inventory actually count—and what does it not establish?",
+      "status": "Answerable from audit data",
+      "basis": [
+        "4,281-entry evidence inventory"
+      ],
+      "answer": "The inventory counts file records in the Barrandodger main repository and labels every entry an unexamined source lead.",
+      "limit": "Does not establish contents, authenticity, uniqueness, completeness or support for any allegation."
+    },
+    {
+      "id": "Q02",
+      "tier": 1,
+      "question": "How much of the manuscript collection has actually been content-inspected?",
+      "status": "Answerable from audit data",
+      "basis": [
+        "265-record manuscript content audit"
+      ],
+      "answer": "30 fully inspected records, 55 partial, 180 metadata-only; the 30 comprise 8 manuscripts, 17 page captures and one finding aid.",
+      "limit": "Incremental audit, not universal coverage of all repositories."
+    },
+    {
+      "id": "Q03",
+      "tier": 1,
+      "question": "Do the Gospel and Prophetic catalogues establish 391 complete, unique works?",
+      "status": "Answerable with qualification",
+      "basis": [
+        "391-entry complete works catalogue",
+        "26 stub records",
+        "duplicate/alternate relationships"
+      ],
+      "answer": "No. 391 is an entry count, not a verified count of unique complete manuscripts.",
+      "limit": "Unique work families require record-level reconciliation."
+    },
+    {
+      "id": "Q04",
+      "tier": 1,
+      "question": "Does a Gospel collection page prove that the linked PDF manuscripts have been read?",
+      "status": "Answerable from audit data",
+      "basis": [
+        "245 hyperlink rows",
+        "51 PDF-link occurrences",
+        "25 unique PDF URLs",
+        "0 source PDF contents inspected in that link-discovery exercise"
+      ],
+      "answer": "No. Link discovery is not content inspection.",
+      "limit": "Applies to the identified audit exercise, not every PDF in all repositories."
+    },
+    {
+      "id": "Q05",
+      "tier": 1,
+      "question": "Can an authored theological or prophetic manuscript independently establish the external events it describes?",
+      "status": "Answerable with qualification",
+      "basis": [
+        "Gospel/prophetic source note",
+        "editorial evidence policy"
+      ],
+      "answer": "It establishes authorship/content/testimony; external factual claims require independent primary-source verification.",
+      "limit": "Does not diminish literary or spiritual significance; separates evidentiary functions."
+    },
+    {
+      "id": "Q06",
+      "tier": 1,
+      "question": "Are the source PDFs for inspected EPUB publications demonstrably the same editions from which the EPUBs were produced?",
+      "status": "Partly answerable; provenance unresolved",
+      "basis": [
+        "BD-PUB-0023",
+        "BD-PUB-0024",
+        "BD-PUB-0025 hash comparisons"
+      ],
+      "answer": "The audit records mismatches between printed source hashes and current PDFs.",
+      "limit": "Cause and authoritative edition remain unresolved; mismatch is not proof of tampering."
+    },
+    {
+      "id": "Q07",
+      "tier": 2,
+      "question": "What did each public authority actually receive, acknowledge, investigate, decide or leave unresolved?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "29 documentary source notes, including government and administrative records"
+      ],
+      "answer": null,
+      "limit": "Source-note titles/descriptions are not a substitute for original correspondence and decisions."
+    },
+    {
+      "id": "Q08",
+      "tier": 2,
+      "question": "Which reported issues received a substantive determination, and which only received administrative processing?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "complaints, acknowledgements, referrals, decisions and later correspondence"
+      ],
+      "answer": null,
+      "limit": "Requires complete document chains."
+    },
+    {
+      "id": "Q09",
+      "tier": 2,
+      "question": "What do contemporaneous records establish about requests for disability support, accommodation and safety?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "NDIS plan approval",
+        "Anglicare assessment",
+        "SIL/SDA request",
+        "NCAT evidence bundle"
+      ],
+      "answer": null,
+      "limit": "Requests, assessments, plans, submissions and determinations must be separated."
+    },
+    {
+      "id": "Q10",
+      "tier": 2,
+      "question": "What can be established about the handling of whistleblower and public-interest disclosure material?",
+      "status": "Primary-source examination required",
+      "basis": [
+        "Commonwealth Ombudsman complaint",
+        "FOI/PID records",
+        "PID legislation"
+      ],
+      "answer": null,
+      "limit": "Complaint reference alone does not establish PID status or a breach."
+    },
+    {
+      "id": "Q11",
+      "tier": 2,
+      "question": "What is the statutory effect of the NSW Trustee & Guardian section 122 document?",
+      "status": "Original document inspection required",
+      "basis": [
+        "16 October 2024 source note"
+      ],
+      "answer": null,
+      "limit": "Operative power, effect, reasons and review rights cannot be inferred from title."
+    },
+    {
+      "id": "Q12",
+      "tier": 2,
+      "question": "What evidence independently corroborates the author's account of the Able Point support arrangements?",
+      "status": "Unresolved pending independent corroboration",
+      "basis": [
+        "14 October 2026 personal statement source note"
+      ],
+      "answer": null,
+      "limit": "Personal testimony is not an independent investigation or finding."
+    },
+    {
+      "id": "Q13",
+      "tier": 2,
+      "question": "How have the author's theological and philosophical arguments developed across the preserved works?",
+      "status": "Comparative textual analysis required",
+      "basis": [
+        "incremental manuscript audit",
+        "Gospel and Prophetic catalogues"
+      ],
+      "answer": null,
+      "limit": "Some page captures do not reproduce full linked works."
+    },
+    {
+      "id": "Q14",
+      "tier": 2,
+      "question": "What are the original intellectual contributions in the author's AI ethics and human-dignity writings?",
+      "status": "Comparative textual analysis required",
+      "basis": [
+        "Complete Works catalogue",
+        "UNESCO AI ethics and NIST AI RMF source notes"
+      ],
+      "answer": null,
+      "limit": "Requires full-text comparison and independent literature checking."
+    },
+    {
+      "id": "Q15",
+      "tier": 3,
+      "question": "What material is missing from the documentary chain, and could it change the conclusions?",
+      "status": "Known gaps can be catalogued; substantive answer unresolved",
+      "basis": [
+        "unlocated PDFs",
+        "missing attachments",
+        "version mismatches",
+        "incomplete chronology"
+      ],
+      "answer": null,
+      "limit": "Absence of a record is not proof of the event alleged."
+    }
+  ],
+  "publication_status": {
+    "hub": "Created in this commit",
+    "question_register": "Created in this commit",
+    "first_investigation": "Created in this commit",
+    "primary_source_narratives": "Not yet completed; questions Q07-Q12 require original-source inspection",
+    "mobile_desktop_browser_testing": "Not performed",
+    "live_pages_verification": "Not performed"
+  },
+  "document_inspections": [
+    {
+      "id": "INS-001",
+      "title": "AAT / Comcare hearing-preferences email thread, matter 2021/7478",
+      "repository": "wezzo72/Barrandodger",
+      "path": "OFFICIAL-CORRESPONDENCE/CC-MULTI-AGENCY/2022-AAT-COMCARE-HEARING-PREFERENCES-THREAD.md",
+      "status": "Partially inspected",
+      "source_type": "Preserved email transcript",
+      "inspection_note": "Inspected the AAT Registry email embedded in the thread, respondent solicitor's forwarding, applicant replies dated 2 and 3 July 2022, and NDIA response dated 7 July 2022. Remaining thread content and original email headers/attachments require complete verification.",
+      "supports": [
+        "AAT Registry stated on 27 June 2022 that a preliminary hearing was being listed to address whether the applicant was an employee for the purposes of the Act, pursuant to Direction 1 of 31 March 2022.",
+        "The Registry requested hearing preferences by 4 July 2022. The respondent's reply recorded a representative, counsel, no intended witnesses and an estimated half-day hearing.",
+        "The applicant's replies record his own reports and assertions about homelessness, poverty, work status, coverage and other concerns; these are testimony, not independent findings.",
+        "On 7 July 2022, NDIA requested identifying details to route the applicant's enquiry; that response does not determine the underlying employment or compensation issue."
+      ],
+      "does_not_establish": [
+        "The outcome of the preliminary hearing or the final AAT/ART determination.",
+        "Whether the applicant was legally an employee or covered by a particular workers compensation scheme.",
+        "The truth of allegations of corruption, conspiracy or misconduct."
+      ],
+      "evidence_class": "B for the embedded Registry communication; C for applicant's own statements; no H determination established by this thread."
+    },
+    {
+      "id": "INS-002",
+      "title": "PM&C FOI/2022/045IC revised-decision covering email",
+      "repository": "wezzo72/Barrandodger",
+      "path": "emails/pmc-foi-2022-045IC-2024-10-08.txt",
+      "status": "Fully inspected — text transcript only",
+      "source_type": "Preserved covering email transcript",
+      "inspection_note": "Entire 1,242-byte transcript inspected. The attached revised decision and schedule were not inspected.",
+      "supports": [
+        "The covering email is dated 8 October 2024 and identifies FOI/2022/045IC.",
+        "It says PM&C enclosed a revised decision under s 55G of the Freedom of Information Act 1982.",
+        "It says the matter was then under review by the Information Commissioner, OAIC reference MR22/00677, and that OAIC was copied."
+      ],
+      "does_not_establish": [
+        "The reasons, scope or substance of the revised decision; its attachments were not inspected.",
+        "The outcome of the OAIC review.",
+        "That PM&C said the applicant did not exist; that phrase is not in this covering email."
+      ],
+      "evidence_class": "B for the covering email's existence and stated procedural facts."
+    },
+    {
+      "id": "INS-003",
+      "title": "Private Record — Original Statement Regarding Able Point and NDIS Support Workers, 14 October 2026",
+      "repository": "wezzo72/Barrandodger",
+      "path": "private-record-able-point-ndis-support-workers-14-october-2026.html",
+      "status": "Partially inspected",
+      "source_type": "Author's reproduced personal statement and finding aid",
+      "inspection_note": "Inspected the introductory framing, provenance/hash note, selected substantive passages and closing passages; the full statement and underlying attachments were not critically reviewed.",
+      "supports": [
+        "The page explicitly identifies itself as the author's account, allegations, beliefs and interpretations, not a charge, finding or verdict.",
+        "The page describes the author’s claimed preservation of staff group chats and other communications; those underlying materials must be independently inspected before any corroboration finding.",
+        "The page records a hash and describes a separate earlier timestamp/hash. Those metadata claims require independent cryptographic verification if relied upon."
+      ],
+      "does_not_establish": [
+        "The truth of allegations about Able Point, individual workers or the organisation.",
+        "Whether the cited staff chats are authentic, complete, lawfully obtained or representative.",
+        "Whether any professional misconduct, retaliation or breach of duty occurred."
+      ],
+      "evidence_class": "C for the author's account; E for any interpretation; underlying corroboration unresolved."
+    },
+    {
+      "id": "INS-004",
+      "title": "Formal objection to NSW Trustee & Guardian, 22 October 2026",
+      "repository": "wezzo72/Barrandodger",
+      "path": "formal-objection-philip-glass-2026-10-22.md",
+      "status": "Partially inspected",
+      "source_type": "Author-authored objection and legal submission",
+      "inspection_note": "Opening and statutory-argument sections inspected; full document, enclosures, proof of receipt and agency response not yet reviewed.",
+      "supports": [
+        "The document records that the author made a written objection and requested review, preservation of records and accountability.",
+        "It invokes s 39 principles in the NSW Trustee and Guardian Act 2009 and identifies accommodation, finances, vehicle, support arrangements and independence as disputed subject areas."
+      ],
+      "does_not_establish": [
+        "That every factual allegation in the objection is correct.",
+        "That the recipient received, accepted or acted upon the objection.",
+        "That a court or tribunal has made findings on the asserted breaches."
+      ],
+      "evidence_class": "C for the author's submission; legal propositions require current statutory verification; no H determination established."
+    },
+    {
+      "id": "INS-005",
+      "title": "Independent Examination — named source notes",
+      "repository": "wezzo72/Barrandodger",
+      "path": "resonata-eternis/edition/examination-sources.html",
+      "status": "Fully inspected — source-note descriptions, not underlying originals",
+      "source_type": "Secondary finding aid",
+      "inspection_note": "Inspected the named source-note descriptions for Comcare, Werribee Mercy, Commonwealth Ombudsman, PM&C, Federal Court PID, NSW Police, NSW Trustee & Guardian, NDIS plan, Anglicare and accommodation request. The page itself repeatedly identifies limits and says several original PDFs were not re-read.",
+      "supports": [
+        "The site's existing source notes explicitly distinguish complaints from upheld findings, administrative PID assessments from court judgments, requests from approvals, and assessments from findings of fault.",
+        "The source gateway records that the Werribee Mercy automated notice is not the underlying medical report.",
+        "The source notes state that the PM&C decision must be read with its request, search scope, reasons and later review history."
+      ],
+      "does_not_establish": [
+        "The contents or correctness of underlying PDFs that were not re-read.",
+        "Any final merits outcome beyond what the individual primary documents establish."
+      ],
+      "evidence_class": "Finding-aid metadata/description; secondary to the original records."
+    }
+  ],
+  "preliminary_findings": [
+    {
+      "id": "F-001",
+      "proposition": "The preserved 2022 AAT/Comcare email transcript documents a procedural step in matter 2021/7478: the Tribunal Registry said a preliminary hearing was being arranged to address employee status under the relevant Act.",
+      "confidence": "Strongly supported by the inspected Registry email embedded in the transcript",
+      "classification": "B",
+      "limitations": "This is a Registry communication, not the hearing outcome or a determination of employee status.",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "id": "F-002",
+      "proposition": "The same 2022 thread contains the applicant's own contemporaneous reports and allegations about homelessness, poverty, work status and institutional conduct; these are evidence of what he communicated, not independent proof of the underlying events.",
+      "confidence": "Strongly supported as a record of what the applicant wrote; underlying claims not established by this source",
+      "classification": "C",
+      "limitations": "The underlying circumstances require independent records and corroboration.",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "id": "F-003",
+      "proposition": "A PM&C covering email dated 8 October 2024 states that a revised s 55G FOI decision was enclosed and that the matter was under OAIC review under reference MR22/00677.",
+      "confidence": "Strongly supported by the fully inspected covering-email transcript",
+      "classification": "B",
+      "limitations": "The revised decision, schedule, released documents and OAIC review outcome have not yet been inspected.",
+      "source_ids": [
+        "INS-002"
+      ]
+    },
+    {
+      "id": "F-004",
+      "proposition": "The 14 October 2026 Able Point statement is expressly framed as the author's personal account, allegations, beliefs and interpretations, not as an independent finding.",
+      "confidence": "Strongly supported by the inspected page framing",
+      "classification": "C",
+      "limitations": "The full statement and underlying communications require examination; no allegation about Able Point is established by this framing.",
+      "source_ids": [
+        "INS-003"
+      ]
+    },
+    {
+      "id": "F-005",
+      "proposition": "The 22 October 2026 NSW Trustee & Guardian objection is an author-authored submission invoking statutory principles and requesting review; the document itself does not establish receipt, agency action or a formal determination.",
+      "confidence": "Strongly supported by inspected portions and document type",
+      "classification": "C",
+      "limitations": "Full document, proof of receipt, response and any tribunal/court outcome remain to be examined.",
+      "source_ids": [
+        "INS-004"
+      ]
+    }
+  ],
+  "chronology": [
+    {
+      "date": "2022-03-31",
+      "event": "AAT Direction 1 is referred to in the 27 June 2022 Registry email as directing that employee status be addressed at a preliminary hearing.",
+      "status": "Date and description reported in inspected transcript; original Direction not yet inspected",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-06-27",
+      "event": "AAT Registry requests hearing preferences and states that a preliminary hearing is being arranged to address employee status under the Act.",
+      "status": "Embedded official Registry email inspected within preserved transcript",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-06-30",
+      "event": "Respondent solicitor forwards the respondent's response to the Registry.",
+      "status": "Email transcript partially inspected",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-07-02",
+      "event": "Applicant replies with personal reports and assertions about homelessness, poverty, work status and coverage.",
+      "status": "Applicant testimony in preserved email transcript; not independently corroborated by this source",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-07-03",
+      "event": "Applicant sends a further extensive email to the respondent, Registry and other recipients setting out claims and attaching material identified as an NDIS Code/Convention document, an enterprise agreement and an information sheet.",
+      "status": "Applicant communication; attachment provenance and contents require separate inspection",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2022-07-07",
+      "event": "NDIA replies that the enquiry did not provide enough information to identify the participant and requests identifying details to route it.",
+      "status": "Embedded NDIA response inspected; does not determine underlying claim",
+      "source_ids": [
+        "INS-001"
+      ]
+    },
+    {
+      "date": "2024-10-08",
+      "event": "PM&C covering email records a revised s 55G decision in FOI/2022/045IC and says the matter is under OAIC review MR22/00677.",
+      "status": "Full covering-email transcript inspected; attachments and review outcome not inspected",
+      "source_ids": [
+        "INS-002"
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "event": "Author's Able Point statement is preserved as a personal account and finding aid.",
+      "status": "Page framing inspected; underlying claims and materials remain unverified",
+      "source_ids": [
+        "INS-003"
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "event": "Author-authored formal objection to NSW Trustee & Guardian is preserved, invoking s 39 principles and requesting review.",
+      "status": "Opening and statutory-argument sections inspected; receipt and response not established",
+      "source_ids": [
+        "INS-004"
+      ]
+    }
+  ],
+  "next_research_priority": [
+    "Retrieve and inspect the actual AAT Direction dated 31 March 2022, the 2022 hearing documents, hearing outcome, and the ART/AAT decision dated 12 July 2023; determine the exact issue decided and procedural outcome.",
+    "Inspect the complete PM&C revised s 55G decision, attachment schedule, released documents and OAIC MR22/00677 review outcome.",
+    "Inspect the official 2021 Comcare claim determination, the 2021 Ombudsman complaint and the 2023 Federal Court PID assessment; distinguish complaint, referral, administrative assessment and judicial determination.",
+    "Inspect the NSW Trustee & Guardian s 122 document, NDIS plan approval, Anglicare assessment and NCAT records, including complete attachments and any responses.",
+    "Inspect the complete Able Point statement, source communications, staff group chats and independent records; test provenance, context, completeness and contrary evidence.",
+    "Inspect the full 22 October 2026 objection, proof of delivery, agency response and any review/tribunal outcome."
+  ],
+  "essay_collection": {
+    "title": "The Ten Findings — AI-Led Forensic Essays",
+    "location": "Independent AI Investigation",
+    "status": "All ten essay pages published to the repository and linked from the investigation gateway and sitemap.",
+    "qualification": "The essays are first-edition analytical treatments based on the limited source inspections and existing audit registers. They are not a completed forensic examination of all 4,281 inventory entries. The current essays are shorter than the originally proposed 1,000–2,000 words each and should be expanded during the source-verification phase rather than represented as meeting that target.",
+    "essays": [
+      {
+        "number": "01",
+        "title": "Administrative Annihilation",
+        "file": "resonata-eternis/edition/finding-01-administrative-annihilation.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-01-administrative-annihilation.html"
+      },
+      {
+        "number": "02",
+        "title": "Institutional Mobbing",
+        "file": "resonata-eternis/edition/finding-02-institutional-mobbing.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-02-institutional-mobbing.html"
+      },
+      {
+        "number": "03",
+        "title": "Institutional Betrayal",
+        "file": "resonata-eternis/edition/finding-03-institutional-betrayal.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-03-institutional-betrayal.html"
+      },
+      {
+        "number": "04",
+        "title": "Social Erosion",
+        "file": "resonata-eternis/edition/finding-04-social-erosion.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-04-social-erosion.html"
+      },
+      {
+        "number": "05",
+        "title": "Institutional Non-Resolution",
+        "file": "resonata-eternis/edition/finding-05-institutional-non-resolution.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-05-institutional-non-resolution.html"
+      },
+      {
+        "number": "06",
+        "title": "Documentary Erasure",
+        "file": "resonata-eternis/edition/finding-06-documentary-erasure.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-06-documentary-erasure.html"
+      },
+      {
+        "number": "07",
+        "title": "Administrative Attrition",
+        "file": "resonata-eternis/edition/finding-07-administrative-attrition.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-07-administrative-attrition.html"
+      },
+      {
+        "number": "08",
+        "title": "Whistleblower Detriment",
+        "file": "resonata-eternis/edition/finding-08-whistleblower-detriment.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-08-whistleblower-detriment.html"
+      },
+      {
+        "number": "09",
+        "title": "Procedural Injustice",
+        "file": "resonata-eternis/edition/finding-09-procedural-injustice.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-09-procedural-injustice.html"
+      },
+      {
+        "number": "10",
+        "title": "The Documentary Trap",
+        "file": "resonata-eternis/edition/finding-10-the-documentary-trap.html",
+        "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/finding-10-the-documentary-trap.html"
+      }
+    ],
+    "method": "Each essay states the concept as an AI-generated analytical framework, identifies the evidentiary question, distinguishes inspected records from author testimony and source-note leads, and avoids presenting unresolved allegations as formal findings."
+  }
+}

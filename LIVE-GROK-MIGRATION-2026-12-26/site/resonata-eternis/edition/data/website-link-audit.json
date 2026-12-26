@@ -1,0 +1,102 @@
+{
+  "generated": "2026-12-16",
+  "scope": "Focused source-level inspection of principal entry pages and specific reader journeys. Not a completed crawl of every HTML/JavaScript destination, not a live HTTP test, and not a mobile/desktop browser test.",
+  "pages_inspected": [
+    "index.html",
+    "gospels.html",
+    "prophecy.html",
+    "complete-works.html",
+    "evidence.html",
+    "ministry.html",
+    "philosophy.html",
+    "professional-profile.html",
+    "archive-atlas.html",
+    "manuscripts.html",
+    "publication.html",
+    "manuscript.html",
+    "record.html"
+  ],
+  "confirmed_findings": [
+    {
+      "page": "professional-profile.html",
+      "link_text": "Complete Works Library",
+      "before": "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY",
+      "after": "complete-works.html",
+      "status": "repaired",
+      "reason": "The label names the reader-facing library; the internal library page is the correct destination."
+    },
+    {
+      "page": "gospels.html",
+      "link_text": "Download source PDF",
+      "destination": "https://raw.githubusercontent.com/wezzo72/Barrandodger/main/THE%20FOUNDATIONAL%20GOSPEL%20OF%20THE%20WITNESS%20REMAINS.pdf",
+      "status": "retained-as-original-document",
+      "reason": "Explicitly labelled original PDF download; the page also links to the designed web reader foundational-gospel.html."
+    },
+    {
+      "page": "gospels.html",
+      "link_text": "Open the source-folder file index",
+      "destination": "gospel-files.html",
+      "status": "review",
+      "reason": "A public-facing HTML index exists, but its contents and reader experience require a separate inspection."
+    },
+    {
+      "page": "prophecy.html",
+      "link_text": "Open the complete Prophetic source-file index",
+      "destination": "prophetic-files.html",
+      "status": "review",
+      "reason": "A public-facing HTML index exists, but individual entries must be checked for reader-page destinations."
+    },
+    {
+      "page": "archive-atlas.html",
+      "link_text": "Open repository / mirror / books repository",
+      "status": "explicit-technical-archive-links",
+      "reason": "Repository links are appropriate only as clearly identified archive access, not as publication navigation."
+    },
+    {
+      "page": "evidence.html",
+      "link_text": "Open source PDF",
+      "status": "source-context-needed",
+      "reason": "Original evidence links are preserved; the evidence register should provide a source-description layer before the original record."
+    },
+    {
+      "page": "professional-profile.html",
+      "link_text": "Official Government Documents Register",
+      "destination": "https://wezzo72.github.io/Barrandodger/official-government-documents-register.html",
+      "status": "review",
+      "reason": "This destination is outside the edition directory; a canonical in-edition gateway should be preferred if the register is available there."
+    }
+  ],
+  "reader_entry_pages_checked": 13,
+  "automated_live_tests": 0,
+  "remaining": "Audit all HTML files and JavaScript-generated links; validate every local destination; inspect every publication/source landing page; test mobile/desktop and the six reader journeys; verify Pages deployment.",
+  "latest_update": "2026-12-16",
+  "additional_work": {
+    "evidence_inventory_records": 4281,
+    "evidence_inventory_reader_route": "source-record.html?id=<file-sha>",
+    "source_description_page": "source-record.html",
+    "priority_evidence_links_routed_to_source_notes": 15,
+    "divine_witness_repository_links_replaced": 39,
+    "divine_witness_source_descriptions_created": 9,
+    "divine_witness_publication_reader_links": 2,
+    "documentary_record_internal_links_repaired": 5,
+    "sitemap_routes_added": [
+      "divine-witness.html",
+      "complete-work.html",
+      "source-record.html",
+      "divine-source-record.html",
+      "website-link-audit.html"
+    ],
+    "divine_witness_repository_link_occurrences_replaced": 52,
+    "author_profile_repository_link_repaired": 1,
+    "about_page_repository_links_repaired": 3,
+    "evidence_gateway_unmatched_search_link_routed_to_archive_discovery": 1,
+    "homepage_archive_link_routed_to_archive_atlas": 1
+  },
+  "outstanding": [
+    "Full audit of all 63 HTML pages and all JavaScript-generated links",
+    "Inspect all 157 Gospel and 235 Prophetic source catalogue entries for correct reader page and source download destinations",
+    "Test all 4,281 evidence inventory records for source availability and correct description routing",
+    "Test six full reader journeys in a browser",
+    "Test responsive layout and actual live Pages deployment"
+  ]
+}

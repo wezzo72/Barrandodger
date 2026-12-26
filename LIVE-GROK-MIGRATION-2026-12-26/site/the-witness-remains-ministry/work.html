@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing — The Witness Remains</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">The Witness Remains</a>
+    <nav class="nav-links">
+      <a href="index.html">Enter</a>
+      <a href="library.html">Gospels</a>
+      <a href="catalogue.html">Body of work</a>
+      <a href="witness.html">The witness</a>
+      <a href="record.html">The record</a>
+      <a href="horizon.html">The horizon</a>
+      <a href="press.html">Press</a>
+      <a href="contact.html">Correspondence</a>
+    </nav>
+  </header>
+  <section>
+    <div class="wrap" id="piece"></div>
+  </section>
+  <footer><div class="wrap"><p><a href="library.html">Return to the library</a></p></div></footer>
+  <script src="works.js"></script>
+  <script>
+    var id = new URLSearchParams(location.search).get("id");
+    var w = WORKS.filter(function (x) { return x.id === id; })[0];
+    var el = document.getElementById("piece");
+    if (!w) {
+      el.innerHTML = "<h1>Not in the opened library</h1><p><a href='library.html'>Return</a></p>";
+    } else {
+      document.title = w.title + " — The Witness Remains";
+      el.innerHTML =
+        "<p class='kicker'>" + w.kind + "</p>" +
+        "<h1 style='font-size:clamp(2.4rem,6vw,4.2rem)'>" + w.title + "</h1>" +
+        "<p class='note'><strong>Extent of reading.</strong> " + w.read + "</p>" +
+        "<h2>What the opened pages say</h2><p>" + w.about + "</p>" +
+        "<h2>Scripture</h2><p class='verse'>" + w.scripture + "</p>" +
+        "<p><a class='btn' href='" + w.link + "'>Open the original · " + w.linkLabel + "</a></p>" +
+        "<p class='meta'>Official records that sit beside these writings, where they were located, are on the documentary record. A gospel does not prove them, and they do not prove the gospel.</p>";
+    }
+  </script>
+  <script src="nav.js"></script>
+</body>
+</html>

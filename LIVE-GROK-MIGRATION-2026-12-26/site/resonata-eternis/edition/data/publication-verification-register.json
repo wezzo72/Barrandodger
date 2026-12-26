@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.0",
+  "site": "The Witness Remains — Resonata Eternis",
+  "repository": "https://github.com/wezzo72/Barrandodger",
+  "publication_directory": "resonata-eternis/edition/",
+  "snapshot_date": "2026-12-16",
+  "scope": {
+    "html_pages_discovered": 62,
+    "sitewide_governance_link_rollout": "in_progress",
+    "claim_by_claim_audit": "not_completed",
+    "independent_human_review": "not_completed",
+    "legal_historical_version_audit": "not_completed",
+    "source_link_testing": "partial",
+    "note": "The 62-page HTML inventory is the baseline inventory captured before this verification-register page was created; this register itself is an additional page. The count is a repository file inventory, not a count of fully audited publications or verified factual claims."
+  },
+  "known_verification": {
+    "independent_examination_narratives": 11,
+    "source_description_records": 29,
+    "inline_citations_reported": 163,
+    "citation_anchor_integrity": "previously checked; all 163 reported citations resolved to existing source-note anchors at the time of that check",
+    "primary_source_reinspection": "not established for every source record",
+    "public_source_access": "not independently confirmed for every linked document",
+    "contrary_evidence_review": "not completed across all narratives"
+  },
+  "publication_records": [
+    {
+      "path": "about.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/about.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "archive-atlas.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/archive-atlas.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "archive-discovery.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/archive-discovery.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "bible.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/bible.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "catalogue.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/catalogue.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "church-library.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/church-library.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "church.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/church.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "complete-work.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/complete-work.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "complete-works.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/complete-works.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "contact.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/contact.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "declaration.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/declaration.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "declarations.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/declarations.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "divine-witness.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/divine-witness.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "editorial-constitution.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/editorial-constitution.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "editorial-evidence-policy.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/editorial-evidence-policy.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "evidence.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/evidence.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-accountability.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-accountability.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-ai-human-dignity.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-ai-human-dignity.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-dignity.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-dignity.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-divine-calling.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-divine-calling.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-documentary-record.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-documentary-record.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-ethics.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-ethics.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-god-is-real.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-god-is-real.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-great-reckoning.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-great-reckoning.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-hope-humanity.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-hope-humanity.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-human-cost.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-human-cost.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-legal-position.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-legal-position.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "examination-sources.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/examination-sources.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "experience.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/experience.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "for-legal-media-researchers.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/for-legal-media-researchers.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "foundational-gospel.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/foundational-gospel.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "gospel-files.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/gospel-files.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "gospels.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/gospels.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "gpw-series.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/gpw-series.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "human-purpose.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/human-purpose.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "independent-examination.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/independent-examination.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "index.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/index.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "legacy.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/legacy.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "legal-framework.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/legal-framework.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "legal.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/legal.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "manuscript-audit.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/manuscript-audit.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "manuscript.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/manuscript.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "manuscripts.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/manuscripts.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "methodology.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/methodology.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "ministry-library.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/ministry-library.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "ministry.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/ministry.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "narrations.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/narrations.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "philosophy.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/philosophy.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "professional-profile.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/professional-profile.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "prophecy.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/prophecy.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "prophetic-files.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/prophetic-files.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "prophetic-supplemental.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/prophetic-supplemental.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "prophetic.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/prophetic.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "publication.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/publication.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "publications.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/publications.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "reckoning.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/reckoning.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "record.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/record.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "scriptural-foundations.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/scriptural-foundations.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "sos.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/sos.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "support.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/support.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "why-evidence-matters.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/why-evidence-matters.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    },
+    {
+      "path": "work.html",
+      "url": "https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/work.html",
+      "governance_links": "integrated or already present",
+      "claim_audit": "not_completed",
+      "source_inspection": "not_assessed_page_by_page",
+      "contrary_evidence_review": "not_completed",
+      "independent_human_review": false,
+      "limitations": "No claim-level verification status is asserted by this register."
+    }
+  ],
+  "revision_history": [
+    {
+      "date": "2026-12-16",
+      "change": "Created initial transparent register and repository page inventory; governance-link integration underway.",
+      "status": "implementation snapshot"
+    },
+    {
+      "date": "2026-12-16",
+      "change": "Clarified that the 62-page inventory is the baseline before adding this register page.",
+      "status": "correction"
+    }
+  ]
+}
