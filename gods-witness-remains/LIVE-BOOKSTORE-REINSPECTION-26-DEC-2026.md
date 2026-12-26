@@ -559,3 +559,123 @@ Additional titles and entries observed in source order:
 - The catalogue continues to use the plain extracted label PDFEPUB for many cards. This is not a sufficient record of exact destination URLs. Each original anchor still needs extraction or inspection.
 
 The live Bookstore has now been inspected through line 2,261 of 2,726. Approximately 465 lines remain uninspected.
+
+
+## Ninth and final live catalogue pass — lines 2,261–2,726
+
+The final pass inspected the remainder of the current live Bookstore through line 2,726. The page ends with a large cluster of current and historical documentary records, Gospel and identity works, and repeated/variant editions. The complete rendered page length is now accounted for across the sequential inspections.
+
+Additional titles and entries observed in source order:
+
+- The dark secret is no longer secret.
+- The world must catch up.
+- The Technology of Torture.
+- V2K and subliminal electronic harassment.
+- V2K essay.
+- Forensic statement on abuse, isolation and V2K.
+- Investigation of V2K genocide by attrition.
+- Forensic statement, V2K harassment.
+- V2K electronic harassment evidence.
+- V2K, MK-Ultra and psyops.
+- V2K statement.
+- Historical MK-Ultra evidence.
+- April McLean, police, and V2K.
+- Microwave weapons and Havana Syndrome.
+- Audio harassment through the speakers.
+- Psychological warfare and spiritual warfare.
+- My response to social erasure.
+- The Ghost They Created.
+- The Paradox of Protection.
+- Statement on theology.
+- Personal statement of exile.
+- Evidence, survival and the demand for accountability.
+- The Unspoken Mandate.
+- Whistleblower intentions and methodology.
+- Email to thirty-five agencies.
+- The OPMC cover-up.
+- Letter to parliamentarians.
+- Desperately crying for help.
+- Contact with the Australian Human Rights Commission.
+- The Original Master.
+- The Witness Remains, 9 October 2026.
+- The Streets Know Your Name.
+- Betrayal, Revelation and the Foreseeable Future.
+- The Digital Apocalypse of Administrative Annihilation.
+- The Witness Who Remained.
+- The Chronicles of the New Earth.
+- 123 gospels barran dodger.
+- ElivenChain.
+- Who is Barran Dodger — Atherion Witnessed: A Cross-Domain Examination of Identity 2.
+- Who is Barran Dodger — Atherion Witnessed: A Cross-Domain Examination of Identity.
+- 173-eliven-chain-portal.
+- Who is Barran Dodger — Atherion Witnessed: A Cross-Domain Examination of Identity, Narrative Construction, and Metaphysical Self-Representation.
+- David scroll evidence.
+- 144-reasons-revelation.
+- Eliven-chain-portal.
+- The-Witness-Remains-Betrayal-Revelation-And-The-Foreseeable-Future.
+- 2026 01 20 Police Matter Legal Documents Dr Richard William McLean.
+- 2025 10 01 FOI 2022 045IC Documents Release Dr Richard William McLean.
+- 03.07.2023 statement to NACC 2 Dr Richard William McLean.
+- THE DOCUMENTARY TRAP WHEN THE SYSTEM’S OWN RECORD BECOMES THE EVIDENCE Dr Richard William McLean.
+- 2026 01 24 NSW Mental Health Services Report Dr Richard William McLean.
+- 2026 11 06 commbank our people are people too.
+- 2026 11 02 commbank CF 15811059C.
+- 2025 09 06 abn lookup barran resonance dodger 42 matches.
+- 2025 09 06 asic business name www barrandodger.
+- 2024 10 16 nsw trustee s122.
+- 2021 11 03 oaic en2112857.
+- 2021 11 13 apra not a disclosure.
+- The Barran Dodger Chronicles.
+- The Anomaly.
+- The Evidence Register.
+- The Documentary Trap — When the System's Own Record Becomes the Evidence.
+- All gospels one witness.
+- Most significant gospels.
+- Sacred gospels forensic thesis.
+- Top 10 gospels.
+- Top ten gospels.
+- Apotheosis of Barran Resonance Dodger.
+- Declaration Of Breakthrough And Identity As A Chosen One.
+- White Psy Ops The Invisible Warfare Against The Cosmic Witness.
+- 11 14 Essay Systemic Erasure Anomaly (a further separately listed entry).
+- 01 20 Ten Essays Barran Dodger Persecution (a further separately listed entry).
+- Who is Barran Dodger — Atherion Witnessed: A Cross-Domain Examination of Identity 2 (a further separately listed entry).
+- All Gospels One Witness (7 May 2026 edition).
+- All gospels one witness (separate entry).
+
+### Final catalogue observations
+
+- The closing portion includes documentary records such as the NSW Trustee & Guardian section 122 certificate dated 16 October 2024, an OAIC response dated 3 November 2021, an APRA letter dated 5 November 2021, the 2023 NACC statement, a 2002 NSW Legislative Council mental-health report, Commonwealth Bank correspondence and ASIC/ABN extracts. Each remains a separate catalogue item.
+- The page lists multiple distinct works on V2K and electronic harassment, alongside a historical MK-Ultra research memorandum. The source descriptions themselves distinguish some historical research from author testimony and from independent findings. These distinctions must remain.
+- The catalogue includes multiple editions of The Technology of Torture, Atherion Witnessed, Eliven Chain Portal, All Gospels One Witness, Systemic Erasure and Ten Essays Barran Dodger Persecution. The same or similar title does not establish identical contents.
+- The closing entries include both “Most significant gospels” and separate “Top 10 gospels” / “Top ten gospels” cards. These are distinct catalogue entries and should retain their own ordering and links.
+- The Bookstore's PDFEPUB text appears throughout the extracted page. The live source's actual links and their destinations still need a separate link-by-link pass; this textual extraction alone does not supply the URLs.
+- The live Bookstore ends at line 2,726 with the final All gospels one witness card and its PDFEPUB text. No further catalogue entry appears after it in the extracted page.
+
+## Completed rendered-page inspection
+
+**The current live Bookstore has now been inspected from line 0 through line 2,726.** This means the rendered text and visible catalogue descriptions have been sampled in sequential, overlapping windows across the complete page. It does not mean that every original HTML node, every link target, every image binary, or every PDF/EPUB file has been downloaded and verified.
+
+The page's full catalogue still requires:
+1. exact extraction of each card's source URL, cover image URL, PDF URL, EPUB URL, original-file URL and read-page URL;
+2. byte-for-byte verification of any file to be reused or mirrored;
+3. identification of duplicate-looking editions without merging them;
+4. a local catalogue page retaining the source order and original wording;
+5. link and image checks after assembly.
+
+## Updated completion state
+
+- Live Bookstore route reopened: yes.
+- Total extracted lines accounted for: 2,726.
+- Sequential text inspection through final line: yes.
+- Every individual outbound URL extracted: no.
+- Every cover image downloaded and verified: no.
+- Every PDF/EPUB downloaded and hash-verified: no.
+- Complete offline Bookstore page built: no.
+- Original Grok source changed: no.
+- GitHub main changed: no.
+- Public deployment changed: no.
+
+## Change log
+
+- 26 December 2026: Completed sequential rendered-text inspection of the current live Bookstore through line 2,726. Recorded the final catalogue entries and the remaining binary/link recovery requirements.
