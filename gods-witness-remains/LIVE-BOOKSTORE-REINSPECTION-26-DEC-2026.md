@@ -196,3 +196,61 @@ Additional titles and entries observed in this pass, in source order:
 - The catalogue page includes some personal correspondence excerpts and historical contact details. Reproduction should follow the exact public page and asset scope, without adding personal information that is not part of the current source.
 
 This second pass extends inspection through line 828 of 2,726. It does not complete the Bookstore or verify all individual links and cover-image binaries.
+
+
+## Third live catalogue pass — lines 828–1,087
+
+The third pass inspected the catalogue around line 820 and returned through line 1,087. It confirms a further substantial run of distinct Gospel and prophetic editions, including repeat title families and alternate file-named entries.
+
+Additional titles and entries observed in source order:
+
+- Forensic Prophetic Adjudication.
+- Forensic Prophetic Declaration.
+- Impartial Prophetic Assessment.
+- Paranoid Was Prophecy.
+- The Prophetic Algorithm.
+- Prophetic Declaration, Forensic Analysis.
+- Prophetic Declaration, Verified.
+- Prophetic Forensic Declaration.
+- Prophetic Papers.
+- Prophetic PhD.
+- Prophetic Significance Across Traditions.
+- Prophetic Testimony.
+- Prophetic Testimony and Shame.
+- The Prophetic Record.
+- YouTube Prophecy Corroborated.
+- Prophecy II.
+- The Prophetic Testimony of Dr Richard William McLean.
+- The Expanded Final Prophecy.
+- The Prophecy of the One They Tried to Erase.
+- The Prophetic Declaration of Truth.
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — A Two-Part Prophetic Testimony of Survival, Divine Purpose, Truth, Justice and Reckoning.
+- The-Prophecy-of-Barran-Dodger-Publication-Edition 2.
+- 434-prophetic-declaration-biblical.
+- 437-prophetic-fck-you-declaration.
+- 439-prophetic-fuck-you-declaration.
+- THE DIGITAL APOCALYPSE OF ADMINISTRATIVE ANNIHILATION — A Forensic, Prophetic, and Immutable Indictment of Coordinated Institutional Persecution.
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — A Five-Part Prophetic Testimony of Survival, Divine Purpose, Truth, Justice and Reckoning.
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — A Four-Part Prophetic Testimony of Survival, Divine Purpose, Truth, Justice and Reckoning.
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — A Nine-Part Prophetic Testimony of Survival, Divine Purpose, Truth, Justice and Reckoning.
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — A Six-Part Prophetic Testimony of Survival, Divine Purpose, Truth, Justice and Reckoning.
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — A Two-Part Prophetic Testimony of Survival, Divine Purpose, Truth, Justice and Reckoning (another separately listed entry).
+- Prophetic-Decree-of-Absolute-Detachment.
+- Prophecy 3.
+- Prophecy.
+- Forensic-prophetic-adjudication.
+- Forensic-prophetic-declaration.
+- Impartial-ai-prophetic-assessment.
+- 2026 10 09 gospels prophetic significance 50000 words 2.
+- 2026 10 09 gospels prophetic significance 50000 words.
+- The Witness Remains Gospels Prophetic Redesigned.
+
+### Distinct editions and source-provided qualifications
+
+- Several works appear in multiple forms with different subtitles and part counts, especially They Could Not Erase What God Preserved. Each card is a separate source entry; do not merge or select one version by title similarity.
+- The Prophetic Algorithm appears both as a title in its own right and in cards that describe a fifty-thousand-word doctoral-thesis/gospel framing.
+- The catalogue separately lists a forensic adjudication instruction, a forensic prophetic declaration, an impartial assessment and an impartial AI assessment. These are distinct works and not interchangeable.
+- The source's descriptions include claims about submissions, corroboration counts, court proceedings and institutional conduct. Those are descriptions of what each publication says, not independent verification of the claims. Preserve the descriptions as authored catalogue text and preserve any explicit qualification that the item is not a judicial finding.
+- A number of cards display PDFEPUB as plain text in the extracted rendering. The live HTML structure and exact destination URLs still need inspection to determine whether these are two functioning anchors or text artefacts.
+
+The live Bookstore has now been inspected through line 1,087 of 2,726. More than 1,600 lines remain uninspected.
