@@ -1,0 +1,57 @@
+name: Import published full mirror into reconstruction
+
+on:
+  push:
+    branches:
+      - grok-site-reconstruction
+    paths:
+      - ".github/workflows/import-full-mirror.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: full-mirror-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: grok-site-reconstruction
+          fetch-depth: 0
+
+      - name: Retrieve published full-mirror repository
+        uses: actions/checkout@v4
+        with:
+          repository: wezzo72/barran-dodger-full-mirror
+          ref: main
+          path: /tmp/barran-dodger-full-mirror
+          fetch-depth: 1
+
+      - name: Copy all files, preserving paths and bytes
+        shell: bash
+        run: |
+          mkdir -p gods-witness-remains/bulk-import
+          rsync -a --delete \
+            --exclude='nuclear-download.zip' \
+            /tmp/barran-dodger-full-mirror/ \
+            gods-witness-remains/bulk-import/
+          rm -rf gods-witness-remains/bulk-import/.git
+
+      - name: Commit imported files
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gods-witness-remains/bulk-import
+          if git diff --cached --quiet; then
+            echo "No new source files to import."
+            exit 0
+          fi
+          git commit -m "Bulk import published full mirror files"
+          git push origin HEAD:grok-site-reconstruction
