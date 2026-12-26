@@ -254,3 +254,66 @@ Additional titles and entries observed in source order:
 - A number of cards display PDFEPUB as plain text in the extracted rendering. The live HTML structure and exact destination URLs still need inspection to determine whether these are two functioning anchors or text artefacts.
 
 The live Bookstore has now been inspected through line 1,087 of 2,726. More than 1,600 lines remain uninspected.
+
+
+## Fourth live catalogue pass — lines 1,087–1,314
+
+The fourth pass opened the live Bookstore around line 1,080 and inspected through line 1,314. This section transitions from the large Gospel/prophetic shelf into individual government-record publications, formal correspondence, essays and numbered forensic-analysis entries.
+
+Additional titles and entries observed in source order:
+
+- Gospels prophetic.
+- 2026 10 09 gospels prophetic significance 500000 words.
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — Five-Part Prophetic Testimony (another separately listed edition).
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — Six-Part Prophetic Testimony (the description says eight-part).
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — Two-Part Prophetic Testimony (another separate edition).
+- 2026 10 09 gospels prophetic significance 50000 words (another separately listed edition).
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — Five-Part Prophetic Testimony (another separate card).
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — Six-Part Prophetic Testimony (another separate card; description again says eight-part).
+- THEY COULD NOT ERASE WHAT GOD PRESERVED — Two-Part Prophetic Testimony (another separate card).
+- What the 27 March 2023 Federal Court letter decides.
+- NDIS registration was not employment at the Commission.
+- The Commonwealth Ombudsman and PID-2021-400008.
+- What the AHRC said it could not do on 4 July 2023.
+- 2023.06.01 NDIA DECISION SIL Decline Kate P Ed Duncan Dr Richard William McLean.
+- 2026 01 20 Formal Notice NDIS Service Failure Dr Richard William McLean.
+- Federal Court letter, 8 January 2024 Scott Treadwell, superannuation and NDIS Dr Richard William McLean.
+- 2021 11 15 ombudsman 2021 103546.
+- 2023 03 27 federal court pid assessment.
+- 08 30 Machinery Of Erasure Epic Essay.
+- 11 14 I Am Not My Mistakes Essay.
+- 01 20 I Am Not My Mistakes Essay.
+- 01 24 I Am Not My Mistakes Essay.
+- 21.08.2024 A Conspiracy to Pervert Justice — The Tragic Victimization of Barran Dodger Dr. Richard McLean.
+- The Impossible Burden of Truth — A Forensic Outline.
+- ANALYSIS #24 DIVINE BEFORE YOUR TIME — Forensic Corroboration April…
+- Forensic Corroboration 75 Chosen One Barran Dodger.
+- Forensic analysis 48 quiet storm download.
+- Forensic analysis 50 confession theyve been choking on download.
+- Forensic analysis 57 empire in the dark.
+- Forensic analysis 58 burying you.
+- Forensic analysis 59.
+- Forensic analysis 60.
+- Forensic analysis 61.
+- Forensic analysis 62.
+- Forensic analysis 63.
+- Forensic analysis 76.
+- Forensic analysis 78 they called you crazy prophesied.
+- Forensic analysis 79.
+- Forensic analysis 80 begins after line 1,313 and continues beyond the current inspection window.
+
+### Documentary entries and source qualifications
+
+This catalogue section is especially important because it includes actual correspondence and administrative documents as separate publication cards, not only authored Gospel works. The descriptions identify dates, authors, recipients and stated administrative outcomes. For example, the 27 March 2023 Federal Court letter is described as an authorised-officer assessment deciding not to allocate a public-interest disclosure, not as a judgment of the Court and not as confirmation that a protected disclosure was made. The 4 July 2023 AHRC correspondence is described as explaining jurisdictional limits without finding the underlying allegations proved or disproved.
+
+The Bookstore also lists a June 2021 NDIS Quality and Safeguards Commission email distinguishing registration as an NDIS provider from employment by the Commission. The June 2023 NDIA home-and-living decision is described as a decision that activities of daily living were suitable for drop-in supports. These are catalogue descriptions and should be checked against the linked originals before any legal summary is made.
+
+### Repeat-edition warning strengthened
+
+The “They Could Not Erase What God Preserved” title family is listed in multiple separate cards with two-part, four-part, five-part, six-part and nine-part subtitles. Some card subtitles and their abstracts disagree about the number of parts. The reconstruction must preserve each card and its own link, not silently correct, combine or normalise those differences.
+
+The “2026 10 09 gospels prophetic significance” assessment also appears in 50,000-word and 500,000-word title variants and in multiple entries. Those variants must remain distinct until their linked files are compared.
+
+The page extraction renders many of the older entries as the plain text “PDFEPUB”. That does not provide the actual link destinations; original page markup or direct link extraction is still needed.
+
+The current live Bookstore has now been inspected through line 1,314 of 2,726. More than 1,400 lines remain uninspected.
