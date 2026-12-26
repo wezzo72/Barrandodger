@@ -18,9 +18,9 @@ These five PDF files were copied byte-for-byte from existing GitHub main-branch 
 - No file in GitHub main was modified.
 - These are verified files, not yet proof that every associated catalogue description, cover image, EPUB or read-page link has been reconstructed.
 
-## Additional publication candidate — checksum not yet verified
+## Additional SHA-256-verified publication
 
 - [LIKE A KING, I’LL RISE.pdf](LIKE%20A%20KING%2C%20I%E2%80%99LL%20RISE.pdf) was copied byte-for-byte from the existing main-branch Git blob `cfc6a431fdbe163b5543f3bcd2d68611e0a39a28` (263,755 bytes).
 - The current Bookstore displays SHA-256 `28ef7d2abcfd189d35aad6630769ffa9b56b9e4dbbebc3d0f5113f40b4aa0746` for the Like a King publication.
-- The binary is preserved in the reconstruction branch, but this pass did not independently calculate its SHA-256. It is therefore a **candidate**, not a verified exact match.
+- The full-file SHA-256 was independently calculated from the source bytes and exactly matches the checksum printed by the current Grok Bookstore. The copied Git blob SHA also matches the source blob.
 - A second similarly named PDF exists in main (`Like a king I’ll rise - Barran Dodger .pdf`, 349,348 bytes); it is a separate edition and has not been substituted or merged.
