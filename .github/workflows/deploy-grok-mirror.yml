@@ -18,71 +18,74 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      mirror_ready: ${{ steps.readiness.outputs.mirror_ready }}
     steps:
-      - name: Check out the migration branch and only the website content
+      - name: Check out the migration branch
         uses: actions/checkout@v4
         with:
           ref: live-grok-mirror-2026-12-26
           fetch-depth: 1
           lfs: false
-          sparse-checkout: |
-            index.html
-            the-witness-remains-ministry
-            resonata-eternis/edition
-            the-witness-remains.html
-            the-witness-remains-full-html-publication.html
-            the-witness-remains-gospels-prophetic-narratives.html
-            master-humanitarian-appeal.html
-            rendered-html/government-documents.html
-            barrandodger.com website backup/html/293-government-documents.html
-            publish-offload/books/the-great-reversal-you-lost.pdf
-            publish-offload/books/canons-declaration.pdf
-          sparse-checkout-cone-mode: false
 
-      - name: Assemble the published website
+      - name: Assemble and validate the recovered-site staging package
+        id: readiness
         shell: bash
         run: |
           set -euo pipefail
+          SOURCE="LIVE-GROK-MIGRATION-2026-12-26/site"
+          test -s "$SOURCE/index.html"
+          rm -rf _site
           mkdir -p _site
-          cp index.html _site/index.html
-          copy_path() {
-            src="$1"
-            if [ -e "$src" ]; then
-              mkdir -p "_site/$(dirname "$src")"
-              cp -a "$src" "_site/$src"
-            fi
-          }
-          copy_path "the-witness-remains-ministry"
-          copy_path "resonata-eternis/edition"
-          copy_path "the-witness-remains.html"
-          copy_path "the-witness-remains-full-html-publication.html"
-          copy_path "the-witness-remains-gospels-prophetic-narratives.html"
-          copy_path "master-humanitarian-appeal.html"
-          copy_path "rendered-html/government-documents.html"
-          copy_path "barrandodger.com website backup/html/293-government-documents.html"
-          copy_path "publish-offload/books/the-great-reversal-you-lost.pdf"
-          copy_path "publish-offload/books/canons-declaration.pdf"
+          cp -a "$SOURCE/." _site/
           touch _site/.nojekyll
-          echo "Published file count:"
-          find _site -type f | wc -l
-          echo "Published size:"
-          du -sh _site
+
+          FILE_COUNT="$(find _site -type f | wc -l | tr -d ' ')"
+          BYTE_COUNT="$(du -sb _site | cut -f1)"
+          echo "Staging files: $FILE_COUNT"
+          echo "Staging bytes: $BYTE_COUNT"
+
+          # Do not replace the currently published Pages site with a recovery
+          # staging index. Deployment is enabled only after a verified complete
+          # source capture, local asset set, and coverage report are committed.
+          READY=false
+          if [ -s "$SOURCE/MIRROR_COMPLETE.txt" ] && [ -s "$SOURCE/MIRROR_COVERAGE_REPORT.md" ]; then
+            READY=true
+          fi
+          echo "mirror_ready=$READY" >> "$GITHUB_OUTPUT"
+
+          {
+            echo "## Grok mirror build validation"
+            echo ""
+            echo "- Branch: `live-grok-mirror-2026-12-26`"
+            echo "- Staging files assembled: $FILE_COUNT"
+            echo "- Staging bytes: $BYTE_COUNT"
+            echo "- Complete-mirror marker and coverage report present: $READY"
+            if [ "$READY" = "false" ]; then
+              echo ""
+              echo "**Deployment deliberately held.** The current directory is labelled recovery staging and the migration manifest says the live site's original HTML/CSS/JavaScript and complete asset set have not yet been captured. Publishing it would overwrite the existing Pages site with an incomplete recovery index."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Configure GitHub Pages
+        if: steps.readiness.outputs.mirror_ready == 'true'
         uses: actions/configure-pages@v5
 
-      - name: Upload website artifact
+      - name: Upload verified website artifact
+        if: steps.readiness.outputs.mirror_ready == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
+    if: needs.build.outputs.mirror_ready == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - name: Deploy website
+      - name: Deploy verified Grok mirror
         id: deployment
         uses: actions/deploy-pages@v4
