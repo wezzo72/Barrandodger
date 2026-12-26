@@ -67,3 +67,27 @@ Keep external links intact unless a verified local copy is deliberately added. W
 **Downloaded** means the complete bytes were obtained.  
 **Verified** means the downloaded bytes, format and identity were checked.  
 These statuses are not interchangeable.
+
+
+## Live-source reinspection — 26 December 2026
+
+The current live homepage was reopened directly at https://gods-witness-remains.grok.me/ and reports 1,076 extracted lines. It includes a portrait of Barran Dodger and Crystal, a 26 December 2026 recording item (“Paid to sit at the front”), links to its original recording and download, a Christmas Day 2026 declaration, a humanitarian SOS, and long-form documentary and gospel material. The homepage is not a simple index.
+
+The current live Bookstore was reopened at https://gods-witness-remains.grok.me/book-store (canonical .html route). It reports 2,726 extracted lines. Its opening catalogue includes “How Much More Must One Human Being Endure?”, “The Great Reversal”, “Lost Within My Own Democracy”, “The Human Being Behind the Evidence”, “What Was Done to Barran Dodger Was a Suicidal, Cruel Sickness”, “Canon’s Declaration”, “The Great Reckoning — The Global Transmission”, and many later publications. It contains individual read, PDF and ebook links, image/cover references and original repository links.
+
+The current live Gospel Library was reopened at https://gods-witness-remains.grok.me/gospel-library (canonical .html route). It reports 358 extracted lines. Its opening section identifies distinct recovered works and editions, including the Foundational Gospel, the 86-page Foundational Gospel PDF, the eight-page Gospel of the Witness, Gospel of Exposing Darkness, its separate 80-page PDF, Gospel of Barran Dodger, Apotheosis, two separate Holy Reckoning editions, The Exponential Gospel, The Eliven Chain Portal, Elijah, Jesus, Crystal and Barran, The Prophetic Algorithm, The Last God, Prophetic Papers, All Gospels, One Witness, Prove Him Wrong, God’s Chosen Witness, Foundational Dedication, Gospels and Prophetic Narratives, and Forensic Prophetic Adjudication. The page explicitly warns that a short card is not a publication and that the 123 Gospels file is still a Git LFS pointer.
+
+The Gospel Library also contains a dated 10 November 2026 SOS/testimony section beneath the library. This is part of the current live page and must not be lost when recreating the page.
+
+### Newly verified link and asset categories
+
+- Homepage portrait and additional images, including Crystal and the Christmas Day paper cover.
+- Original recording, Drive original and GitHub download links for “Paid to sit at the front”.
+- Current Bookstore cover images and individual PDF/EPUB/read links.
+- Gospel Library source pages and separate PDF editions.
+- Current GitHub evidence links, official-record links and master evidence gateway.
+- Existing nuclear-download ZIP link remains a referenced external asset; the 104.8 MB binary has not been downloaded or independently verified.
+
+### Verification boundary
+
+These page lengths, titles, catalogue descriptions and link categories were observed in the live source. They do not establish that every linked binary has been downloaded, that every image is locally preserved, or that any file's contents or hash has been independently verified. Each asset must be fetched and checked separately before the mirror is described as complete.
