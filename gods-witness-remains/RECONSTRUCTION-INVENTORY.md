@@ -184,3 +184,8 @@ At this check, `main` remains at `484ff32abb30848792c170d8b4b517bffd671b1d`. The
 ### Remaining technical constraint
 
 The current browser access provides rendered page text and discovered links, not the Grok platform's original editable project, server-side source, or complete downloadable site package. The current Grok site therefore still needs page-by-page asset recovery and comparison. The older full mirror can supply historical content and files, but it cannot be labelled as an exact 26 December 2026 Grok replica without that comparison.
+
+
+## Recovery update — 26 December 2026
+
+A sixth publication has now been recovered and independently verified by full-file SHA-256: **LIKE A KING, I’LL RISE.pdf** (263,755 bytes). Its SHA-256 exactly matches the checksum displayed by the current Grok Bookstore. The binary is preserved under `assets/publications/` on this reconstruction branch. A similarly named second PDF remains separate and unverified.
