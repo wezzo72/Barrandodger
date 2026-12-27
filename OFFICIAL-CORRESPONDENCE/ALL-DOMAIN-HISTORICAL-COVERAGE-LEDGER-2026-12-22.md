@@ -87,3 +87,16 @@ Public copy redacts the residential address, phone numbers, provider registratio
 - 2018 annual all-domain sent query: 22 thread summaries, no next-page token. No clear formal public-institution case correspondence identified in the visible summaries.
 - 26 December 2026 recent partition: 13 thread summaries / 397 messages; estimate 15 with two spam-filtered omissions; no next-page token.
 - Outstanding: pre-2017 date ranges; complete 2026 pagination; cross-batch deduplication; full message/attachment preservation; and security-filtered Gmail omissions. No completeness claim.
+
+
+## 28 December 2026 — continuation
+
+| Query | Pages retrieved this run | Rows returned | Estimate | Further token | Status |
+|---|---:|---:|---:|---|---|
+| `in:sent after:2026/12/26 before:2026/12/29` | 1 | 20 | 22 | No | Two SPAM-filtered omissions; no token |
+| `in:sent after:2023/12/31 before:2025/01/01` | 1–4 | 200 | 201+ | Yes after page 4 | Continue page 5 onward; thread dates can cross year boundaries |
+| `in:sent after:2015/12/31 before:2017/01/01` | 1–3 | 113 (50 + 50 + 13) | page 3 showed 13 | No after page 3 | Exact query pagination exhausted; thread screening and deduplication outstanding |
+
+Selected full-thread review: AAT/NCAT thread `192707f86b5b3746` (4 messages; AAT further-material request and NCAT procedural/legal-help response); NDIS multi-recipient thread `1916dd4f38bd680e` (3 messages; sent request and two NDIA recipient failures). Additional opened candidates: NDIS Commission FOI thread `179ee34862cbf61f` (9 messages; includes substantive FOI validity guidance); NCAT/NDIS escalation thread `19246bd80d9b49e2` (3 messages; sensitive user-authored material withheld from public reproduction pending redaction and evidence classification).
+
+The 2016 third page surfaced two academic-contact subjects concerning Professor Toby Walsh; these remain leads, not formal institutional complaints. A credential-like subject was excluded from the public inventory. Search-result omissions include two SPAM-filtered items in the recent date window; Gmail may also filter confidential, encrypted or suspicious messages. Attachments and global thread-ID deduplication remain outstanding. **Coverage remains partial.**
