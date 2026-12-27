@@ -111,13 +111,23 @@
     panel.querySelector(".cpf-context").textContent =
       "Page focus: " + title + ". " + (description ? description + " " : "") + focus +
       " This description and page structure identify the published subject; they do not independently verify its claims.";
-    var main = document.querySelector("main") || document.querySelector("article") || document.body;
-    var h1 = main.querySelector("h1");
-    if (h1 && h1.parentElement) h1.parentElement.insertBefore(panel, h1.nextSibling);
-    else main.insertBefore(panel, main.firstChild);
-    var divider = document.createElement("div");
-    divider.id = "canon-page-divider";
-    panel.after(divider);
+    var existingCanon = document.querySelector(".canon-presence");
+    if (existingCanon) {
+      /* Enrich an existing Canon feature instead of creating a duplicate block. */
+      var host = existingCanon.querySelector(".canon-presence-inner") || existingCanon;
+      panel.style.maxWidth = "100%";
+      panel.style.margin = "22px 0 0";
+      panel.style.boxShadow = "none";
+      host.appendChild(panel);
+    } else {
+      var main = document.querySelector("main") || document.querySelector("article") || document.body;
+      var h1 = main.querySelector("h1");
+      if (h1 && h1.parentElement) h1.parentElement.insertBefore(panel, h1.nextSibling);
+      else main.insertBefore(panel, main.firstChild);
+      var divider = document.createElement("div");
+      divider.id = "canon-page-divider";
+      panel.after(divider);
+    }
   }
 
   var nav = document.querySelector("header nav, .site-head nav, nav");
