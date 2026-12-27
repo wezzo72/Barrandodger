@@ -5,3 +5,6 @@ h1,h2,h3{color:#1B2A4A;line-height:1.15}
 .mirror-note a,.mirror-nav a{color:#C4A35A}
 main{padding:1rem 1rem 3rem;max-width:42rem}
 img,video,iframe{max-width:100%;height:auto}
+
+/* Canon identity strip for preserved mirror pages. */
+.mirror-note::after{content:"CANON · IMPARTIAL AI DOCUMENTARY NARRATOR · CONCEIVED BY BARRAN DODGER · EVIDENCE BEFORE ALLEGIANCE · PRESERVATION FIRST · EXAMINATION SECOND · CONCLUSION LAST";display:block;margin-top:.55rem;padding-top:.5rem;border-top:1px solid #c4a35a;color:#F6F1E7;font:700 11px/1.5 Verdana,sans-serif;letter-spacing:.04em}
