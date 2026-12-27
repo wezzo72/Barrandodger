@@ -76,9 +76,9 @@ See `LEGACY-ARCHIVE-INDEX-LINK-RECOVERY.md`.
 
 Latest prepared Pages branch website-content commit: `563a505f3f1c2915df58fa885e7c6ac2f03557e6`; latest branch head after documentation updates: `ec935872639a340622e5511d98ad66608f55e72c`.
 
-- Pages branch tracked files: 1,316 (including workflow files and status reports).
+- Pages branch tracked files: 1,315 (including the workflow and status reports).
 - Website artifact excludes `.github/`: 1,314 files.
-- Website artifact size: 262,359,001 bytes.
+- Website artifact size: 262,360,246 bytes.
 
 ## Limits
 
