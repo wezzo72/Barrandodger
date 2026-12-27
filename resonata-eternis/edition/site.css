@@ -65,3 +65,12 @@
 .canon-actions a{display:inline-block;padding:10px 14px;border:1px solid rgba(228,201,144,.55);font:700 10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
 .canon-actions a:first-child{background:linear-gradient(135deg,#d2b77f,#9c7943);color:#14120e}
 @media(max-width:650px){.canon-presence{padding:22px 18px}.canon-presence-inner{grid-template-columns:1fr;gap:15px}.canon-seal{width:82px;height:82px;font-size:19px}.canon-principles{grid-template-columns:1fr}.canon-principles div{padding:9px 12px}}
+
+/* Compact Canon identity ribbon for every collection and research page. */
+.canon-ribbon{display:flex;align-items:center;gap:14px;padding:12px max(21px,calc((100% - var(--max))/2));border-bottom:1px solid rgba(228,201,144,.28);background:linear-gradient(90deg,#1a2432,#101722 65%,#241b20);color:#d7cfbf}
+.canon-ribbon-mark{flex:0 0 38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font:700 9px Arial,sans-serif;letter-spacing:.08em}
+.canon-ribbon-copy{min-width:0;flex:1;font:12px/1.45 Arial,sans-serif}
+.canon-ribbon-copy strong{color:var(--gold2);letter-spacing:.08em;text-transform:uppercase}
+.canon-ribbon-copy span{color:#bdb5a8}
+.canon-ribbon a{flex:0 0 auto;border:1px solid rgba(228,201,144,.45);padding:7px 10px;font:700 9px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:600px){.canon-ribbon{gap:9px;padding:10px 14px}.canon-ribbon-copy{font-size:10px}.canon-ribbon-copy span{display:block}.canon-ribbon a{font-size:8px;padding:7px}}
