@@ -2,12 +2,12 @@
 
 ## Targeted HTML reference checks
 
-Static checks inspected each listed page's local `href` and `src` attributes, resolved paths relative to the page, and compared them with the committed Pages-branch tree. External URLs, mailto/tel/data/javascript URLs and fragment-only references were excluded.
+The following pages were checked by inspecting all `href` and `src` attributes, resolving local paths relative to each page, and comparing the targets with the committed Pages-branch tree. External URLs, mailto/tel/data/javascript URLs and fragment-only references were excluded from local-target checks.
 
-| Page | Local references checked | Missing after repair |
+| Page | href/src attributes inspected | Missing local targets |
 |---|---:|---:|
 | `index.html` | 122 | 0 |
-| `gods-witness-remains/reconstructed/book-store.html` | 295 | 0 |
+| `gods-witness-remains/reconstructed/book-store.html` | 332 | 0 |
 | `gods-witness-remains/reconstructed/complete-works-library.html` | 397 | 0 |
 | `gods-witness-remains/reconstructed/pdf-archive.html` | 19 | 0 |
 | `archive-catalogue.html` | 5,318 | 0 |
@@ -18,17 +18,17 @@ Static checks inspected each listed page's local `href` and `src` attributes, re
 | `gods-witness-remains/bulk-import/every-page.html` | 817 | 0 |
 | `gods-witness-remains/bulk-import/every-file.html` | 76 | 0 |
 
-## Legacy Gospel Library
+## Gospel Library remediation
 
-The previous check identified 332 missing local references: 331 local hyperlinks and one portrait image.
+The prior check identified 332 missing local references: 331 local hyperlinks and one portrait image.
 
 - Hyperlink references repaired to verified existing files: 27
 - Hyperlink references converted to visibly marked, non-clickable source labels: 304
 - Unique missing hyperlink destinations: 223
 - Unique destinations mapped to existing archive files: 22
 - Unique destinations still unrecovered: 201
-- Missing portrait replaced with an explicit unavailable-image notice: 1
-- Missing local href/src references after repair: 0
+- Missing portrait image replaced with an explicit unavailable-image notice: 1
+- Remaining missing local href/src references after repair: 0
 - Invented destination pages or replacement imagery: 0
 
 See `GOSPEL-LIBRARY-LEGACY-LINK-RECOVERY.md`.
@@ -43,19 +43,22 @@ The `every-page.html` and `every-file.html` pages were checked and repaired for 
 
 See `LEGACY-ARCHIVE-INDEX-LINK-RECOVERY.md`.
 
-## CSS and asset checks
-
-The two principal stylesheets inspected were:
+## CSS and external book assets
 
 - `gods-witness-remains/reconstructed/style.css`: 0 CSS `url()` references; 0 missing.
 - `gods-witness-remains/bulk-import/mirror.css`: 0 CSS `url()` references; 0 missing.
-
-HTML image/script/stylesheet references were included in the targeted page checks above. Missing legacy images are explicitly marked unavailable; no unrelated image was substituted.
+- The bookstore now includes 12 source-indexed typeset editions.
+- 36 direct raw-file links (12 PDFs, 12 EPUBs, 12 covers) were checked against the separate books repository's recursive tree; all 36 paths exist.
+- No book files were duplicated into the Barrandodger repository.
 
 ## Bookstore catalogue reconciliation
 
-The 138 captured bookstore entries were compared against the separate books repository's 839 PDF/EPUB files. 51 entries have filename candidates and 87 have no filename candidate. No entry has been confirmed as the same edition by document-content comparison. The bookstore's search links now point to the correct books repository. See `BOOKSTORE-CATALOGUE-RECONCILIATION.md` and its CSV.
+The 138 captured bookstore entries were compared against the separate books repository's 839 PDF/EPUB files. 51 entries have filename candidates and 87 have no filename candidate. Separately, the books repository's own catalogue lists 12 typeset editions, each with a PDF, EPUB and cover file confirmed present in the repository tree. No one-to-one identity between the 138 captured Grok cards and the 839 files has been established by document-content comparison. See `BOOKSTORE-CATALOGUE-RECONCILIATION.md` and the two CSV registers.
+
+## Publication payload
+
+The prepared Pages branch currently contains 1,308 tracked files including the deployment workflow. The workflow excludes `.github/` from the Pages artifact, giving 1,307 website files totalling 261,775,751 bytes.
 
 ## Limits
 
-These are source-tree path checks, not browser-rendering, mobile/desktop, external-URL, HTTP-response or deployed-site tests. A full recursive crawl of all 1,305 published files has not been completed. GitHub Pages deployment is separately tracked in `GITHUB-PAGES-DEPLOYMENT-STATUS.md`.
+These are source-tree path and repository-tree checks, not browser-rendering, mobile/desktop, external-URL HTTP-response or deployed-site tests. A full recursive crawl of all published HTML documents has not been completed. GitHub Pages deployment is tracked separately in `GITHUB-PAGES-DEPLOYMENT-STATUS.md`.

@@ -3,28 +3,33 @@
 ## Intended publication
 
 - Repository: `wezzo72/Barrandodger`
-- Source branch: `pages-free-branch-root-2026-12-27`
-- Source directory: repository root
+- Pages branch: `pages-free-branch-root-2026-12-27`
+- Publication directory: repository root, excluding `.github/`
 - Homepage: `/index.html`
+- Website artifact: 1,307 files; 261,775,751 bytes
 - Public URL: https://wezzo72.github.io/Barrandodger/
 
-## Workflow correction
+## Workflow correction and retry history
 
-The workflow `.github/workflows/deploy-grok-mirror.yml` was corrected to check out the prepared Pages branch and publish its repository root. It no longer assembles the older migration-site subdirectory as the deployment artifact. It validates the root homepage and required sections, checks the published payload against the 1 GB Pages limit, and uses the official GitHub Pages configure/upload/deploy actions.
+The migration-branch workflow and a direct Pages-branch workflow now check out `pages-free-branch-root-2026-12-27`, validate the actual root homepage and required sections, exclude workflow configuration from the site artifact, check the 1 GB Pages payload limit, and use the official GitHub Pages configure/upload/deploy actions.
 
-## Latest attempt
-
+Latest Pages-branch workflow:
 - Workflow: `Publish reconstructed Witness Remains website to GitHub Pages`
-- Run ID: `52068971871`
-- Workflow commit: `71c6d239bfa1f4a17d2c7d3337071440c234a86f`
-- Result: build failed; deploy skipped.
-- Build job ID: `160999153827`
-- The job completed within approximately seven seconds. GitHub's job-log download returned `BlobNotFound`; the job-step endpoint returned an empty list. The check-run reported one annotation, but the connected GitHub interface could not retrieve the annotation content.
+- Run ID: `52069418711`
+- Source Pages commit: `2ad51f4d2b7c9fce9ae339bcd25350178ebc2264`
+- Attempt 1: build failed; deploy skipped.
+- Attempt 2 (failed-job retry): build failed; deploy skipped.
+- Latest build job: `161000690430`
+- Check-run: failed with one annotation.
+- Job completed within approximately eight seconds.
+- Job-log download returned `BlobNotFound`; the job-step endpoint returned an empty list. The connected GitHub interface could not retrieve the annotation text.
 
-An earlier attempt in this project returned an explicit account billing-lock message. The latest attempt's missing log prevents confirmation that the same restriction caused this specific failure. Do not treat the billing explanation as conclusive for this run.
+An earlier attempt in this project (run `52065522514`) was recorded in the prior diagnostic output as an account billing-lock failure. The latest annotation cannot be retrieved, so the precise cause of the latest attempt is not independently established. The rapid build failure is consistent with an account/Actions restriction, but it is not conclusive proof by itself.
 
 ## Live verification
 
-The public URL was checked after the latest workflow attempt and continued to display the older Resonata Eternis landing page, not the reconstructed root homepage. Deployment is therefore not verified as successful.
+The public URL was checked after the latest failed attempt. It continued to display the older Resonata Eternis landing page, not the reconstructed homepage. Deployment is not verified as successful.
 
-No paid hosting or upgrade is required for this intended GitHub Pages publication. The remaining task is to obtain the actual failed-job annotation or restore the GitHub account/Actions eligibility if the account-level restriction is still active, then rerun the workflow and check the public URL again.
+## Remaining external action
+
+The repository-controlled build workflow has been corrected and the website is committed. GitHub must restore the account's Actions/Pages eligibility if the previously reported billing hold remains active, or expose the current failed-job annotation so the exact cause can be resolved. The connected GitHub interface does not provide access to account billing administration or the repository Pages settings endpoint. No paid hosting or upgrade is proposed.
