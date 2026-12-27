@@ -1,33 +1,37 @@
-# Sitewide Visual Implementation Report — Publication Library Expansion
+# Sitewide Visual Implementation Report
 
-**Date:** 27 December 2026  
 **Repository:** `wezzo72/Barrandodger`  
-**Base commit:** `1b008633ad9113b712324387630a08c30fc7d8a9`
+**Branch:** `main`
 
-## Verified baseline
+## Existing visual system
 
-- Repository files in recursive Git tree: 8288.
-- Resonata Eternis edition files: 167.
-- Resonata Eternis edition HTML pages: 109.
-- Existing SVG illustrations in edition: 11.
-- Original Canon and visual-system scripts/stylesheets found in edition: canon-sitewide.js, visual-system.js and visual-system.css.
+- The edition already contains 11 local SVG illustrations.
+- The edition already contains Canon's sitewide narrator script, the visual-system script and stylesheet.
+- The existing GitHub Pages workflow copies the complete `resonata-eternis/edition/` directory into the deployment artifact and injects Canon and visual-system references into HTML pages.
+- Original source files remain at their existing paths.
 
-## Publication library additions in this change
+## Publication design implementation
 
-- Individually opened Grok source pages catalogued: 17.
-- Matching GitHub source-file paths catalogued: 334.
-- Distinct Git blob contents among those paths: 294.
-- Duplicate path instances retained in provenance register: 40.
-- A searchable publication catalogue page with category and format filters.
-- A reusable designed publication-record page that places individual Design Principles beneath each title and links to the complete original source.
-- A publication register recording source paths, formats and blob identifiers.
+- Complete Works: all 391 source identifiers open through `complete-work.html?id=…`; the shared design script adds work-specific Design Principles under the title, using title, folder and available audit classification.
+- Publication Library: all 414 edition records open through `publication.html?id=…`; the shared design script adds a title- and classification-sensitive Design Principles panel under the title.
+- Ten Independent Examination essays are linked through the new Forensic Essays page.
+- The Foundational Gospel, Human Dignity and AI Terminology & Forensic Findings pages are included in the shared design treatment.
+- The Gospel Library now links to the Forensic Essays collection while retaining its existing searchable Gospel and prophetic indexes.
+
+## Existing catalogue counts
+
+- Complete Works source paths: 391; unique blob contents: 390; non-stub records: 364; stubs: 26.
+- Supplemental Gospel/Prophetic records: 18 (7 Gospel, 11 Prophecy).
+- Publication Library records: 414.
+- Archive Discovery paths: 2,128; distinct blob hashes: 1,326; stubs: 86; kinds: 381 Gospel and 1,747 Prophetic.
+- Content audit records: 265 (30 content-inspected, 55 partially inspected, 180 metadata-inspected only).
+
+These catalogue populations overlap and are not a count of unique authored works.
 
 ## Integrity and limitations
 
-No original PDF, EPUB, manuscript or source file is overwritten by this addition. No source text is invented or replaced with a summary. The new records provide designed entrances and direct links to the original source editions. A source listing does not establish that every file is a unique completed work, that all editions are complete, or that its claims have been independently verified.
+No original source publication is rewritten by these design changes. Catalogue descriptions and audit statuses retain their existing qualifications. Design principles are editorial presentation aids, not factual, legal or theological verification. Illustrations are contextual artwork, not documentary evidence.
 
-The Grok source pages were opened through the public Gospel Library's recovered-works shelf. Other Grok pages and files outside that shelf have not been exhaustively inspected in this change. The repository candidate scan is a reproducible filename/path discovery, not full semantic review of all 8,287 repository files.
+## Publication status
 
-## Deployment status
-
-This report records repository implementation, not proof of a live deployment. The public URL must be checked independently after the commit; the prior GitHub Actions runner failure remains a separate publishing concern.
+This report describes repository implementation. A commit alone does not establish successful GitHub Pages deployment. The live URL must be checked independently after the publishing workflow succeeds.
