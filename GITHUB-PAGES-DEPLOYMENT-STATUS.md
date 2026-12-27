@@ -125,3 +125,16 @@ A downloadable CSV master register is now committed at `resonata-eternis/edition
 - No successful public deployment has been confirmed.
 
 The content is committed and the master CSV is present in the branch. The public-site deployment remains unverified until the queued run completes and the deployed page is checked.
+
+
+## Latest result for the completed catalogue changes — 27 December 2026
+
+- Website-content commit tested: `21da7f66d73814bf32ba769052dd2e2295dc26d0`.
+- Workflow run: `52082107077` — https://github.com/wezzo72/Barrandodger/actions/runs/52082107077
+- Build job: failed.
+- Deploy job: skipped.
+- Job steps: empty array.
+- Job-log download: `BlobNotFound`.
+- GitHub's underlying platform annotation was not exposed by the connected interface, so the precise reason for this run's failure remains unconfirmed.
+- The latest documentation-only branch head is separate from the website-content commit; it does not change the website artifact.
+- Public deployment is not confirmed. The source changes and CSV are committed, but this run did not publish them.
