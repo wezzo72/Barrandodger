@@ -1,35 +1,19 @@
-# Bookstore catalogue reconciliation — 27 December 2026
+# Bookstore catalogue reconciliation — superseded summary
 
-## Separate books repository inventory
+The earlier report described 12 editions because it examined only the 12 entries in the books repository's own `index.html`. That index is a featured subset, not the complete repository inventory.
 
-- Tracked files: 1635
-- PDFs: 0
-- EPUBs: 0
-- Images: 0
-- Other files: 1635
+The complete recursive Git-tree audit has now been completed. The bookstore contains a searchable 423-entry catalogue grouped from all 839 PDF and EPUB files in `wezzo72/witness-remains-books`:
 
-## Verified typeset editions
+- 422 PDFs and 417 EPUBs.
+- 416 groups with both formats.
+- 6 PDF-only groups.
+- 1 EPUB-only group.
+- 413 numbered `BD-PUB` groups and 10 unnumbered filename groups.
+- 413 exact publication-ID cover matches.
+- 1,252 direct external links (839 documents and 413 covers) all matched to actual paths in the source repository tree.
 
-The books repository's own `index.html` lists 12 typeset editions. Each of those 12 entries has a PDF, EPUB and cover file that exists in the repository's recursive Git tree. The reconstructed bookstore now presents those 12 editions with direct links to the exact repository files. The files have not been copied or modified.
+See `BOOKSTORE-COMPLETE-REPOSITORY-RECONCILIATION.md` for the method and `BOOKSTORE-COMPLETE-REPOSITORY-CATALOGUE.csv` for every exact file path.
 
-See `BOOKSTORE-VERIFIED-TYPESET-EDITION-REGISTER.csv` for the exact file paths.
+The original 138 captured Grok catalogue entries remain a separate historical layer. Filename candidates do not prove that a repository file is the exact same edition as an old Grok card; those relationships are not asserted without content-level verification.
 
-## Reconciliation of the 138 captured Grok catalogue entries
-
-The 138 captured catalogue titles were compared with the PDF and EPUB filenames after normalising case, punctuation, separators and publication ID prefixes. A filename was listed as a candidate when the normalised title and filename contained one another.
-
-- Captured catalogue entries: 138
-- Entries with at least one filename candidate: 51
-- Entries with no filename candidate: 87
-- Entries individually confirmed as the same edition as a captured Grok card: 0 by document-content comparison.
-- One-to-one reconciliation: not established; broad titles can match multiple editions and repeated cards can share candidates.
-
-The row-by-row filename candidates are in `BOOKSTORE-CATALOGUE-RECONCILIATION.csv`. These are candidate matches, not verified identity claims.
-
-## Access correction
-
-The captured catalogue's per-title search links now target the actual `wezzo72/witness-remains-books` repository rather than the main Barrandodger repository. The 12 source-indexed typeset editions have direct PDF/EPUB links. Other candidate entries remain searches until their edition identity is established.
-
-## Remaining work
-
-Manually compare the 51 candidate matches against title pages/metadata and the captured Grok card descriptions before assigning further direct PDF/EPUB links. The original Grok-specific download/read URLs, covers and descriptions have not all been recovered.
+The source repository's 12-entry HTML index remains preserved as a featured index only. The complete catalogue is generated from the full recursive file inventory.
