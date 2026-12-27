@@ -35,3 +35,29 @@ The public URL was last checked after earlier failed attempts and continued to s
 The repository-controlled workflow and source content are committed. GitHub must restore the account's Actions/Pages eligibility if the previously reported billing hold remains active, or expose the current failed-job annotation so the exact cause can be resolved. The connected GitHub interface does not provide access to account billing administration or the repository Pages settings endpoint.
 
 No paid hosting or upgrade is proposed.
+
+
+## Latest deployment attempt and runner diagnosis — 27 December 2026
+
+- Latest source commit before this status update: `66183213b7222978aa89cc56f4e4a9aade248c9d` (publication reader contains 424 records: 423 source-repository records plus one existing foundational archive work).
+- Latest workflow run inspected: `52078005803`.
+- Build job: `161027807764`; conclusion: failure.
+- Deploy job: `161027850906`; conclusion: skipped because the build failed.
+- The GitHub Jobs API reports `runner_id: 0`, an empty runner name, and an empty steps array for the failed build job. It began and failed within approximately eight seconds, without a hosted runner being assigned.
+- Downloading the job log returns GitHub's `BlobNotFound` response; the job-step endpoint contains no step details. The exact platform error annotation is therefore unavailable through the connected GitHub interface.
+- The same no-runner/empty-steps pattern appears in the preceding run `52077633082`.
+
+### What this establishes
+
+The repository workflow is configured to build the existing Pages branch and use GitHub's official Pages configure, artifact-upload and deploy actions. The repository is public and GitHub reports Pages enabled. The observed failure occurs before a runner executes the build steps; it is not evidence of a broken HTML page, missing PDF, or failed artifact upload. The earlier diagnostic record refers to an account billing/Actions eligibility hold, but the current run's inaccessible annotation does not independently prove the precise account-level cause.
+
+No repository-code change can allocate a GitHub-hosted runner if GitHub blocks runner assignment at the account or service level. The account owner must inspect GitHub Actions usage/billing and any Actions restrictions or notices for this repository/account. No paid upgrade is recommended or assumed.
+
+### Live publication check
+
+The public edition URL was checked after the latest commits:
+https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/index.html
+
+It still serves the previous deployed homepage, including the old 414-publication count. It does not yet show the latest 424-record publication reader or the new Complete Archive Gateway navigation. Therefore the new changes are committed on the prepared branch but are **not yet deployed to the public URL**.
+
+The source content remains saved in the repository. The remaining blocker is GitHub Pages deployment eligibility/runner allocation, not a need to recreate the website or re-enter the book catalogue.
