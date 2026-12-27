@@ -113,3 +113,26 @@ The 423 source-repository records and the additional foundational work are separ
 - Complete Library & Archive Gateway: 49 href/src references; zero missing local targets.
 - Complete Grok Source Route Map: 63 href/src references; zero missing local targets.
 - The gateway includes a direct link to the original live source `https://gods-witness-remains.grok.me/`, the reconstructed local homepage, the 52-route map and the emergency capture directory.
+
+
+## Supplemental publication recovery — 27 December 2026
+
+The publication reader previously loaded only `data/publications.json` (424 records) and did not load the separate `data/supplemental-publications.json` source register. The catalogue JavaScript and publication page have now been updated to include both datasets without counting repeated publication IDs as separate works.
+
+- Primary publication records: 424.
+- Supplemental source records inspected: 18.
+- Supplemental records sharing an existing primary publication ID: 4 (BD-PUB-0023, BD-PUB-0024, BD-PUB-0025 and BD-PUB-0028); these are retained as related source editions.
+- Additional distinct catalogue entries: 14.
+- Combined catalogue entries: 438.
+- Entries with at least one PDF source: 433.
+- Entries with at least one EPUB source: 421.
+- Supplemental source-file references retained: 47 (29 PDF, 8 EPUB, 7 HTML, 1 release-page reference, 1 SHA-256 manifest and 1 TXT).
+- 61 raw.githubusercontent.com source URLs (47 source-file links plus raw primary source links) were compared with the recursive Git trees of six source repositories: 61 present, zero missing.
+- Four additional non-raw source references (release page, release MP4, an existing GitHub Pages reading page and a GitHub blob page) remain linked but were not part of the raw-file tree comparison.
+- Two supplemental records have no separate `source_files` array; their original source URLs are retained.
+- All alternate editions and source files are displayed as separately labelled links. The catalogue does not treat alternate copies as unique books.
+
+The publication reader now loads both source registers, exposes the supplemental records to search and format filters, retains related alternate editions under their existing publication IDs, and links supplemental entries to their recorded original source page or file. This verifies source-path presence in repository trees, not browser download success or the substantive contents of every file.
+
+Latest catalogue JavaScript commit: `1da61ebbd8d4eca5f95c03299f52a72d76d0463c`.
+Latest branch head at time of this report: `1da61ebbd8d4eca5f95c03299f52a72d76d0463c`.
