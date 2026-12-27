@@ -76,6 +76,8 @@ header{align-items:flex-start;flex-direction:column}
 .canon-home .principles span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
 .canon-home .actions{margin-top:16px}
 @media(max-width:680px){.canon-home{grid-template-columns:1fr;padding:20px}.canon-home .seal{width:82px;height:82px;font-size:19px}.canon-home .principles{grid-template-columns:1fr}}
+
+.archive-search{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center;max-width:720px;margin:24px 0}.archive-search label{grid-column:1/-1;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.archive-search input{width:100%;min-width:0;background:#101722;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:14px 16px;font:inherit}.archive-search input:focus{outline:2px solid var(--gold);outline-offset:2px}.archive-search span{font-size:12px;color:var(--muted);white-space:nowrap}.archive-card{display:flex;flex-direction:column;align-items:flex-start;min-height:245px}.archive-card p{flex:1}.archive-card .btn{margin-top:18px}.archive-empty{padding:24px;border:1px dashed var(--line);color:var(--muted)}@media(max-width:680px){.archive-search{grid-template-columns:1fr}.archive-search span{grid-row:3}}
 </style>
 </head>
 <body>
@@ -86,9 +88,8 @@ header{align-items:flex-start;flex-direction:column}
     <a href="#requests">What is needed</a>
     <a href="#evidence">Evidence</a>
     <a href="library.html">Books &amp; Gospels</a>
-    <a href="resonata-eternis/edition/canon.html">Meet Canon</a>
-    <a href="resonata-eternis/edition/narrations.html">Hear Canon</a>
-    <a href="#archive">Complete archive</a>
+    <a href="#archive-hub">Explore archive</a>
+    <a href="#archive">Preservation</a>
   </nav>
 </header>
 
@@ -100,7 +101,7 @@ header{align-items:flex-start;flex-direction:column}
   <p class="sub">This front page is an organised entrance to the existing record. It does not replace the original statements, rewrite testimony, determine disputed allegations or claim that any organisation has accepted the case.</p>
 </section>
 
-<section class="canon-home" aria-labelledby="canon-home-title"><div class="seal" aria-hidden="true">CANON</div><div><div class="kicker">The documentary narrator · Conceived by Barran Dodger</div><h2 id="canon-home-title">Meet Canon: an impartial voice for examining the record.</h2><p>Canon is the project-specific AI narrator conceived by Barran Dodger. Barran established the name, editorial identity, purpose and instructions; AI technology generates the narration. Canon applies the same evidentiary standards to every participant, distinguishes source records from testimony, allegations and inference, identifies contradictions and uncertainty, and remains open to correction.</p><p>Impartiality is not a claim of infallibility. It is a method that readers can inspect. Canon explains the record; he does not decide what the reader must believe.</p><div class="principles"><div><strong>Preservation first</strong><span>Keep original material accessible and traceable.</span></div><div><strong>Examination second</strong><span>Compare sources, context, gaps and contradictions.</span></div><div><strong>Conclusion last</strong><span>The reader retains the final judgment.</span></div></div><div class="actions"><a class="btn primary" href="resonata-eternis/edition/canon.html">Meet Canon · His origin and role</a><a class="btn secondary" href="resonata-eternis/edition/narrations.html">Explore the narrations</a></div></div></section>
+
 
 <section id="urgent" class="alert">
   <div class="eyebrow">Immediate humanitarian request · Long Jetty, NSW · 27 December 2026</div>
@@ -156,6 +157,28 @@ header{align-items:flex-start;flex-direction:column}
   </div>
 </section>
 
+<section id="archive-hub" class="section">
+  <div class="eyebrow">The complete collection · One entrance</div>
+  <h2>Explore The Witness Remains</h2>
+  <p class="sub">The books, documentary records, research, Gospel writings, chronology and preserved source collections are organised below. Choose a collection or search the directory.</p>
+  <div class="archive-search"><label for="archive-search-input">Find a collection</label><input id="archive-search-input" type="search" placeholder="Search books, evidence, chronology, research…" autocomplete="off"><span id="archive-result-count" aria-live="polite">12 collections</span></div>
+  <div class="grid archive-grid" id="archive-grid">
+    <article class="card archive-card" data-search="reading room books ebooks publications free catalogue"><div class="number">01 · BOOKS & PUBLICATIONS</div><h3>Reading Room</h3><p>Browse the publication catalogue, books and e-book editions.</p><a class="btn secondary" href="resonata-eternis/edition/reading-room.html">Enter Reading Room</a></article>
+    <article class="card archive-card" data-search="complete works books catalogue editions"><div class="number">02 · COMPLETE WORKS</div><h3>Complete Works Library</h3><p>Explore the consolidated works catalogue and linked editions.</p><a class="btn secondary" href="resonata-eternis/edition/complete-works.html">Browse Complete Works</a></article>
+    <article class="card archive-card" data-search="gospels gospel library christian writings"><div class="number">03 · GOSPEL LIBRARY</div><h3>Gospels & Spiritual Writings</h3><p>Read the Gospel collections and related spiritual publications.</p><a class="btn secondary" href="resonata-eternis/edition/gospels.html">Open Gospel Library</a></article>
+    <article class="card archive-card" data-search="prophecy prophetic writings scripture"><div class="number">04 · PROPHETIC WRITINGS</div><h3>Prophetic Library</h3><p>Browse prophetic texts, scriptural foundations and supplements.</p><a class="btn secondary" href="resonata-eternis/edition/prophecy.html">Explore Prophetic Writings</a></article>
+    <article class="card archive-card" data-search="documentary evidence official government records correspondence"><div class="number">05 · DOCUMENTARY RECORD</div><h3>Evidence Register</h3><p>Search the source inventory and follow links to preserved records.</p><a class="btn secondary" href="resonata-eternis/edition/evidence.html">Search Evidence</a></article>
+    <article class="card archive-card" data-search="chronology timeline dates history"><div class="number">06 · CHRONOLOGY</div><h3>Chronology & Timeline</h3><p>Follow the dated sequence of events and documented milestones.</p><a class="btn secondary" href="resonata-eternis/edition/chronology.html">View Chronology</a></article>
+    <article class="card archive-card" data-search="manuscripts drafts source files literary"><div class="number">07 · MANUSCRIPTS</div><h3>Manuscript Library</h3><p>Access manuscript collections, drafts and publication source material.</p><a class="btn secondary" href="resonata-eternis/edition/manuscripts.html">Open Manuscripts</a></article>
+    <article class="card archive-card" data-search="research examination analysis papers methodology"><div class="number">08 · RESEARCH</div><h3>Research & Examination</h3><p>Read research papers, examination reports and stated methodologies.</p><a class="btn secondary" href="resonata-eternis/edition/independent-examination.html">Explore Research</a></article>
+    <article class="card archive-card" data-search="source register references primary source links"><div class="number">09 · SOURCE REGISTER</div><h3>Source Register</h3><p>Trace references and identify the underlying material for examination.</p><a class="btn secondary" href="resonata-eternis/edition/source-register.html">Open Source Register</a></article>
+    <article class="card archive-card" data-search="archive atlas maps collections discovery"><div class="number">10 · ARCHIVE ATLAS</div><h3>Archive Atlas & Discovery</h3><p>Navigate the archive by collection, subject and source route.</p><a class="btn secondary" href="resonata-eternis/edition/archive-atlas.html">Explore Archive Atlas</a></article>
+    <article class="card archive-card" data-search="government official documents register"><div class="number">11 · GOVERNMENT RECORDS</div><h3>Official Documents Register</h3><p>Open the preserved government-document collection on the original site.</p><a class="btn secondary" href="https://gods-witness-remains.grok.me/official-government-documents-register.html">Open Government Register</a></article>
+    <article class="card archive-card" data-search="complete archive gateway original grok website source pages"><div class="number">12 · ARCHIVE GATEWAY</div><h3>Complete Archive Gateway</h3><p>Move between this edition and the original website's wider collections.</p><a class="btn secondary" href="resonata-eternis/edition/grok-archive-gateway.html">Open Archive Gateway</a></article>
+  </div>
+  <p class="archive-empty" id="archive-empty" hidden>No collections match that search. Try a broader term.</p>
+</section>
+
 <section id="archive" class="section">
   <div class="eyebrow">Nothing discarded · Nothing silently rewritten</div>
   <h2>The complete archive</h2>
@@ -197,5 +220,9 @@ header{align-items:flex-start;flex-direction:column}
 THE WITNESS REMAINS — THE GREAT RECKONING · Barran Dodger · Preservation first. Examination second. Conclusion last.<br>
 Free GitHub Pages edition · Original source material remains preserved in the archive
 </footer>
+<script>
+(()=>{const input=document.getElementById('archive-search-input');const cards=[...document.querySelectorAll('.archive-card')];const count=document.getElementById('archive-result-count');const empty=document.getElementById('archive-empty');if(!input)return;const filter=()=>{const q=input.value.trim().toLowerCase();let visible=0;cards.forEach(card=>{const hay=(card.innerText+' '+(card.dataset.search||'')).toLowerCase();const show=!q||hay.includes(q);card.hidden=!show;if(show)visible++;});count.textContent=visible+' of '+cards.length+' collections';empty.hidden=visible!==0;};input.addEventListener('input',filter);})();
+</script>
+
 </body>
 </html>
