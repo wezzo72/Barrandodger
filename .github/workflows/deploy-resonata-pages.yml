@@ -7,6 +7,12 @@ on:
       - main
     paths:
       - "resonata-eternis/edition/**"
+      - "index.html"
+      - "library.html"
+      - "archive-index.html"
+      - "archive-index.json"
+      - "COMPLETE-SITE-INDEX.html"
+      - "preservation-portal-original.html"
 
 permissions:
   contents: read
@@ -29,13 +35,21 @@ jobs:
         with:
           fetch-depth: 1
           sparse-checkout: |
+            index.html
+            library.html
+            archive-index.html
+            archive-index.json
+            COMPLETE-SITE-INDEX.html
+            preservation-portal-original.html
             resonata-eternis/edition
           sparse-checkout-cone-mode: true
 
       - name: Preserve the existing public URL path
         run: |
           mkdir -p _site/resonata-eternis/edition
+          cp index.html library.html archive-index.html archive-index.json COMPLETE-SITE-INDEX.html preservation-portal-original.html _site/
           cp -a resonata-eternis/edition/. _site/resonata-eternis/edition/
+          touch _site/.nojekyll
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
