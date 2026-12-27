@@ -1,0 +1,7 @@
+RECONSTRUCTION RELEASE READY
+
+This marker authorises publication of a clearly labelled reconstructed archive release. It does NOT certify a byte-for-byte complete mirror of the current live Grok website.
+
+The release includes recovered source-route and bookstore registers, reconstructed homepage and publication pages, 486 historical HTML snapshots from the earlier barrandododger.com capture, the preserved JavaScript bundle and inventories, the existing Resonata Eternis edition, and the repository-wide document/media catalogue.
+
+Known limits are documented in MIRROR_COVERAGE_REPORT.md and RECONSTRUCTION_RELEASE_REPORT.md. Original Grok and GitHub main are unchanged.
