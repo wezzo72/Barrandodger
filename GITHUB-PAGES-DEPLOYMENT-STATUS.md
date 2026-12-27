@@ -94,3 +94,22 @@ The 52-route map preserves observed Grok navigation destinations and links to re
 - The gateway now includes a direct link to the original live Grok website, in addition to the reconstructed homepage, the 52-route map and the 29-page emergency capture directory. This ensures visitors can reach source pages whose full bodies have not been captured locally.
 - Workflow run for this commit: `52078313675`. Final result: build failed, deploy skipped. The Jobs API reports `runner_id: 0`, no runner name and zero executed steps. This repeats the same pre-runner failure pattern as the previous attempts.
 - No public deployment of this latest commit is confirmed.
+
+
+## Publication catalogue expansion — 27 December 2026
+
+The publication catalogue now includes the separate supplemental source register. The primary 424 records remain intact; 14 additional distinct catalogue entries have been added, and four supplemental records with existing publication IDs are connected as related editions rather than counted twice. The resulting reader presents 438 catalogue entries, with 433 entries having at least one PDF source and 421 having at least one EPUB source. All 47 supplemental source-file references are retained, with 61 raw source URLs matched to actual files in six source-repository trees and zero missing raw-file paths. Four non-raw references remain linked but were not covered by the tree comparison.
+
+The catalogue JavaScript and publication page were updated on the existing branch. The newest source commit is `1da61ebbd8d4eca5f95c03299f52a72d76d0463c`.
+
+## Deployment attempt following catalogue expansion
+
+- Workflow run: `52081965057`.
+- Source commit: `1da61ebbd8d4eca5f95c03299f52a72d76d0463c`.
+- Event: push to the existing Pages branch.
+- Build job: failed.
+- Deploy job: skipped.
+- The job-steps endpoint returned an empty array; the job-log download returned `BlobNotFound`. The connected interface did not expose the underlying runner/platform annotation for this run.
+- No further identical retry was initiated.
+
+The new catalogue changes are committed but are not confirmed on the public GitHub Pages site. The last recorded public-site check still showed the earlier 414-publication version. This report does not claim successful deployment.
