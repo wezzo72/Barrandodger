@@ -61,3 +61,17 @@ https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/index.html
 It still serves the previous deployed homepage, including the old 414-publication count. It does not yet show the latest 424-record publication reader or the new Complete Archive Gateway navigation. Therefore the new changes are committed on the prepared branch but are **not yet deployed to the public URL**.
 
 The source content remains saved in the repository. The remaining blocker is GitHub Pages deployment eligibility/runner allocation, not a need to recreate the website or re-enter the book catalogue.
+
+
+## Final source-branch check after publication-count update — 27 December 2026
+
+- Website-content commit: `563a505f3f1c2915df58fa885e7c6ac2f03557e6`.
+- Latest branch head after documentation-only updates: `ec935872639a340622e5511d98ad66608f55e72c`.
+- Workflow run for the website-content commit: `52078108884`.
+- Build job: `161028145413`; failure before runner assignment (`runner_id: 0`, no runner name, no executed steps).
+- Deploy job: `161028186974`; skipped.
+- The latest attempt repeats the same pre-runner failure pattern. Job logs remain unavailable through the connected interface.
+- Latest prepared website artifact estimate: 1,314 files; 262,359,001 bytes (excluding `.github/`).
+- The public edition still serves the previous deployed version; no successful deployment of the prepared branch has been observed.
+
+The publication reader and homepage are complete in the prepared branch. The outstanding action is account/service-side restoration of GitHub-hosted runner eligibility or access to GitHub's missing failure annotation. The exact account restriction is not exposed by the available repository diagnostics.
