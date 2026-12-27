@@ -72,11 +72,11 @@ jobs:
               content = page.read_text(encoding="utf-8")
               original = content
               if visual_css not in content and "</head>" in content:
-                  content = content.replace("</head>", visual_css + "\\n</head>")
+                  content = content.replace("</head>", visual_css + "\n</head>")
               if canon not in content and "</body>" in content:
-                  content = content.replace("</body>", canon + "\\n</body>")
+                  content = content.replace("</body>", canon + "\n</body>")
               if visual_js not in content and "</body>" in content:
-                  content = content.replace("</body>", visual_js + "\\n</body>")
+                  content = content.replace("</body>", visual_js + "\n</body>")
               if content != original:
                   page.write_text(content, encoding="utf-8")
                   changed += 1
