@@ -32,21 +32,7 @@
 }
 
 
-/* Canon's standing editorial presence across every page using the edition stylesheet. */
-.site-head::after{
-  content:"CANON  ·  IMPARTIAL AI DOCUMENTARY NARRATOR  ·  CONCEIVED BY BARRAN DODGER  ·  EVIDENCE BEFORE ALLEGIANCE  ·  PRESERVATION FIRST — EXAMINATION SECOND — CONCLUSION LAST";
-  display:block;
-  padding:7px 14px;
-  border-top:1px solid rgba(213,190,145,.13);
-  background:linear-gradient(90deg,rgba(197,164,106,.12),rgba(8,11,18,.96),rgba(197,164,106,.08));
-  color:#dfc895;
-  text-align:center;
-  font:700 9px/1.5 Arial,sans-serif;
-  letter-spacing:.13em;
-}
-@media(max-width:600px){
-  .site-head::after{font-size:8px;letter-spacing:.07em;padding:6px 10px}
-}
+
 
 
 /* Canon — designed, visible editorial identity panel (not a generated header decoration). */
