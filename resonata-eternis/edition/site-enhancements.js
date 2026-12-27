@@ -1,4 +1,5 @@
 (()=>{
+ const run=()=>{
   const nav=document.querySelector('.navlinks');
   if(nav&&!nav.dataset.grouped){
     const rawLinks=[...nav.querySelectorAll(':scope > a')];\n    const seen=new Set();\n    const links=rawLinks.filter(a=>{const key=(a.getAttribute('href')||'').trim()+'|'+(a.textContent||'').replace(/\\s+/g,' ').trim().toLowerCase();if(seen.has(key)){a.remove();return false;}seen.add(key);return true;});
@@ -40,4 +41,6 @@
     const summary=document.createElement('summary');summary.textContent='Read the complete author declaration';
     declaration.parentNode.insertBefore(details,declaration);details.append(summary,declaration);
   }
+ };
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run,{once:true});else run();
 })();
