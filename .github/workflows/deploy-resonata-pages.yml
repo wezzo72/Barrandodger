@@ -66,11 +66,14 @@ jobs:
           root = Path("_site/resonata-eternis/edition")
           canon = '<script src="canon-sitewide.js" defer></script>'
           visual_css = '<link rel="stylesheet" href="visual-system.css">'
+          enhancement_css = '<link rel="stylesheet" href="site-enhancements.css">'
           visual_js = '<script src="visual-system.js" defer></script>'
           changed = 0
           for page in root.rglob("*.html"):
               content = page.read_text(encoding="utf-8")
               original = content
+              if enhancement_css not in content and "</head>" in content:
+                  content = content.replace("</head>", enhancement_css + "\n</head>")
               if visual_css not in content and "</head>" in content:
                   content = content.replace("</head>", visual_css + "\n</head>")
               if canon not in content and "</body>" in content:
