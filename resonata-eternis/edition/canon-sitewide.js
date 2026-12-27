@@ -1,3 +1,4 @@
+(()=>{const s=document.createElement("script");s.src="/Barrandodger/resonata-eternis/edition/site-enhancements.js";s.defer=true;document.head.appendChild(s);})();
 (()=>{if(document.getElementById("canon-public-face"))return;
 const file=(location.pathname.split("/").pop()||"index.html").toLowerCase();
 const title=(document.querySelector("main h1,h1")?.textContent||document.title).replace(/\s+/g," ").trim();
