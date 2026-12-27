@@ -12,7 +12,6 @@ on:
       - "archive-index.html"
       - "archive-index.json"
       - "COMPLETE-SITE-INDEX.html"
-      - "COMPLETE-SITE-INDEX.html"
       - ".github/workflows/deploy-resonata-pages.yml"
 
 permissions:
