@@ -82,7 +82,7 @@ jobs:
                   changed += 1
           print("Sitewide Canon and visual system injected into %s HTML pages" % changed)
           PY
-          python visual-audit.py
+          python resonata-eternis/edition/visual-audit.py
 
 
       - name: Configure GitHub Pages
