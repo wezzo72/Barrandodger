@@ -106,3 +106,10 @@ The 423 source-repository records and the additional foundational work are separ
 - The map contains 63 href/src references; all local references resolve against the committed Pages-branch tree (zero missing local targets).
 - The Complete Library & Archive Gateway links to the 52-route map and to the separate 29-page emergency capture directory.
 - The route map preserves original Grok URLs where a local page-body capture is not available. This is a route index, not a claim that all 52 page bodies have been captured byte-for-byte.
+
+
+## Final gateway checks after adding the original live Grok source
+
+- Complete Library & Archive Gateway: 49 href/src references; zero missing local targets.
+- Complete Grok Source Route Map: 63 href/src references; zero missing local targets.
+- The gateway includes a direct link to the original live source `https://gods-witness-remains.grok.me/`, the reconstructed local homepage, the 52-route map and the emergency capture directory.
