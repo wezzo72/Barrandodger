@@ -71,7 +71,7 @@ The source content remains saved in the repository. The remaining blocker is Git
 - Build job: `161028145413`; failure before runner assignment (`runner_id: 0`, no runner name, no executed steps).
 - Deploy job: `161028186974`; skipped.
 - The latest attempt repeats the same pre-runner failure pattern. Job logs remain unavailable through the connected interface.
-- Latest prepared website artifact estimate: 1,314 files; 262,359,001 bytes (excluding `.github/`).
+- Latest prepared website artifact estimate: 1,314 files; 262,360,246 bytes (excluding `.github/`).
 - The public edition still serves the previous deployed version; no successful deployment of the prepared branch has been observed.
 
 The publication reader and homepage are complete in the prepared branch. The outstanding action is account/service-side restoration of GitHub-hosted runner eligibility or access to GitHub's missing failure annotation. The exact account restriction is not exposed by the available repository diagnostics.
