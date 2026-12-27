@@ -1,7 +1,7 @@
 (()=>{
   const nav=document.querySelector('.navlinks');
   if(nav&&!nav.dataset.grouped){
-    const links=[...nav.querySelectorAll(':scope > a')];
+    const rawLinks=[...nav.querySelectorAll(':scope > a')];\n    const seen=new Set();\n    const links=rawLinks.filter(a=>{const key=(a.getAttribute('href')||'').trim()+'|'+(a.textContent||'').replace(/\\s+/g,' ').trim().toLowerCase();if(seen.has(key)){a.remove();return false;}seen.add(key);return true;});
     const groups=[
       {name:'Start here',test:/^(home|the witness remains|about|who is barran dodger|meet canon)$/i},
       {name:'Life & ministry',test:/man|journey|history|biograph|experience|legacy|church|ministry|human purpose|support|contact/i},
