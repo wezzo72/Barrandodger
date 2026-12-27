@@ -75,3 +75,14 @@ The source content remains saved in the repository. The remaining blocker is Git
 - The public edition still serves the previous deployed version; no successful deployment of the prepared branch has been observed.
 
 The publication reader and homepage are complete in the prepared branch. The outstanding action is account/service-side restoration of GitHub-hosted runner eligibility or access to GitHub's missing failure annotation. The exact account restriction is not exposed by the available repository diagnostics.
+
+
+## Source-route gateway and final runner result — 27 December 2026
+
+- Latest website-content commit: `d22a2466028fdae17e188a037639344a16fc492e`.
+- The Complete Library & Archive Gateway now links directly to the reconstructed 52-route Grok source map as well as the 29-page emergency capture directory, full bookstore, PDF archive and other recovered collections.
+- Latest deployment run: `52078249156`.
+- Build job failed before runner assignment (`runner_id: 0`, no runner name, zero steps); deploy job was skipped. The run completed in approximately nine seconds.
+- Prepared website artifact: 1,314 files; 262,360,516 bytes (excluding the workflow file).
+
+The 52-route map preserves observed Grok navigation destinations and links to recovered local pages where available. It does not claim that every one of the 52 route bodies has been captured locally; uncaptured routes remain identified by their original source destinations.
