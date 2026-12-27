@@ -47,3 +47,21 @@
 @media(max-width:600px){
   .site-head::after{font-size:8px;letter-spacing:.07em;padding:6px 10px}
 }
+
+
+/* Canon — designed, visible editorial identity panel (not a generated header decoration). */
+.canon-presence{position:relative;overflow:hidden;margin:0 auto;padding:30px;border:1px solid rgba(228,201,144,.48);background:linear-gradient(112deg,rgba(29,38,50,.98),rgba(10,15,23,.98) 62%,rgba(58,35,39,.72));box-shadow:0 18px 50px rgba(0,0,0,.24)}
+.canon-presence:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(var(--gold2),var(--red),var(--gold))}
+.canon-presence-inner{display:grid;grid-template-columns:132px minmax(0,1fr);gap:28px;align-items:center}
+.canon-seal{width:124px;height:124px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#293343 0,#111923 68%);box-shadow:inset 0 0 0 7px rgba(197,164,106,.08),0 0 28px rgba(197,164,106,.12);color:var(--gold2);font:400 27px Georgia,serif;letter-spacing:.12em}
+.canon-kicker{font:700 10px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.canon-presence h2{font:400 clamp(25px,3vw,36px)/1.12 Georgia,serif;color:var(--paper);margin:0 0 10px}
+.canon-presence p{max-width:850px;color:#c9c2b5;margin:8px 0}
+.canon-principles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.canon-principles div{padding:12px;border-top:1px solid rgba(228,201,144,.55);background:rgba(255,255,255,.025)}
+.canon-principles strong{display:block;color:var(--gold2);font:700 10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.canon-principles span{display:block;color:#bdb5a8;font-size:12px;margin-top:4px}
+.canon-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.canon-actions a{display:inline-block;padding:10px 14px;border:1px solid rgba(228,201,144,.55);font:700 10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.canon-actions a:first-child{background:linear-gradient(135deg,#d2b77f,#9c7943);color:#14120e}
+@media(max-width:650px){.canon-presence{padding:22px 18px}.canon-presence-inner{grid-template-columns:1fr;gap:15px}.canon-seal{width:82px;height:82px;font-size:19px}.canon-principles{grid-template-columns:1fr}.canon-principles div{padding:9px 12px}}
