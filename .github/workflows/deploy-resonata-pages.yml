@@ -64,16 +64,25 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           root = Path("_site/resonata-eternis/edition")
-          tag = '<script src="canon-sitewide.js" defer></script>'
+          canon = '<script src="canon-sitewide.js" defer></script>'
+          visual_css = '<link rel="stylesheet" href="visual-system.css">'
+          visual_js = '<script src="visual-system.js" defer></script>'
           changed = 0
           for page in root.rglob("*.html"):
               content = page.read_text(encoding="utf-8")
-              if tag not in content and "</body>" in content:
-                  content = content.replace("</body>", tag + "\n</body>")
+              original = content
+              if visual_css not in content and "</head>" in content:
+                  content = content.replace("</head>", visual_css + "\\n</head>")
+              if canon not in content and "</body>" in content:
+                  content = content.replace("</body>", canon + "\\n</body>")
+              if visual_js not in content and "</body>" in content:
+                  content = content.replace("</body>", visual_js + "\\n</body>")
+              if content != original:
                   page.write_text(content, encoding="utf-8")
                   changed += 1
-          print(f"Canon guide injected into {changed} HTML pages")
+          print("Sitewide Canon and visual system injected into %s HTML pages" % changed)
           PY
+          python visual-audit.py
 
 
       - name: Configure GitHub Pages
