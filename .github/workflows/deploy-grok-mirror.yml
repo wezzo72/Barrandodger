@@ -1,65 +1,76 @@
-name: Publish reconstructed Witness Remains archive to GitHub Pages
+name: Publish reconstructed Witness Remains website to GitHub Pages
 
 on:
   push:
     branches: [live-grok-mirror-2026-12-26]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: github-pages-witness-remains
   cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    outputs:
-      release_ready: ${{ steps.readiness.outputs.release_ready }}
     steps:
-      - name: Check out migration branch
+      - name: Check out the prepared Pages publication branch
         uses: actions/checkout@v4
         with:
-          ref: live-grok-mirror-2026-12-26
+          ref: pages-free-branch-root-2026-12-27
           fetch-depth: 1
           lfs: false
-      - name: Assemble and validate reconstructed release
-        id: readiness
+
+      - name: Validate and assemble the actual website root
         shell: bash
         run: |
           set -euo pipefail
-          SOURCE="LIVE-GROK-MIGRATION-2026-12-26/site"
-          test -s "$SOURCE/index.html"
-          test -s "$SOURCE/RECONSTRUCTION_RELEASE_READY.txt"
-          test -s "$SOURCE/RECONSTRUCTION_RELEASE_REPORT.md"
-          test -s "$SOURCE/MIRROR_COVERAGE_REPORT.md"
-          test -s "$SOURCE/site-mirror/index.html"
-          test -s "$SOURCE/gods-witness-remains/reconstructed/index.html"
-          test -s "$SOURCE/resonata-eternis/edition/index.html"
-          rm -rf _site && mkdir -p _site
-          cp -a "$SOURCE/." _site/
+          test -s index.html
+          test -s .nojekyll
+          test -s gods-witness-remains/reconstructed/index.html
+          test -s gods-witness-remains/reconstructed/book-store.html
+          test -s gods-witness-remains/reconstructed/complete-works-library.html
+          test -s gods-witness-remains/reconstructed/pdf-archive.html
+          test -s gods-witness-remains/bulk-import/gospel-library.html
+          test -s site-mirror/index.html
+          test -s archive-catalogue.html
+          rm -rf _site
+          mkdir -p _site
+          git archive HEAD | tar -x -C _site
           touch _site/.nojekyll
           FILE_COUNT="$(find _site -type f | wc -l | tr -d ' ')"
           BYTE_COUNT="$(du -sb _site | cut -f1)"
-          echo "release_ready=true" >> "$GITHUB_OUTPUT"
-          { echo "## Reconstructed archive release validation"; echo "- Branch: live-grok-mirror-2026-12-26"; echo "- Files: $FILE_COUNT"; echo "- Bytes: $BYTE_COUNT"; echo "- Status: reconstructed archive release; not a byte-for-byte complete live Grok mirror"; } >> "$GITHUB_STEP_SUMMARY"
+          test "$BYTE_COUNT" -le 1000000000
+          {
+            echo "## Reconstructed Witness Remains — Pages publication"
+            echo "- Source branch: pages-free-branch-root-2026-12-27"
+            echo "- Source commit: $(git rev-parse HEAD)"
+            echo "- Homepage: /index.html"
+            echo "- Files: $FILE_COUNT"
+            echo "- Bytes: $BYTE_COUNT"
+            echo "- Status: reconstructed publication; not certified as a byte-for-byte complete original Grok mirror"
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Configure GitHub Pages
-        if: steps.readiness.outputs.release_ready == 'true'
         uses: actions/configure-pages@v5
+
       - name: Upload website artifact
-        if: steps.readiness.outputs.release_ready == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
   deploy:
-    if: needs.build.outputs.release_ready == 'true'
+    runs-on: ubuntu-latest
+    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
     steps:
-      - name: Deploy reconstructed archive
+      - name: Deploy the reconstructed website
         id: deployment
         uses: actions/deploy-pages@v4
