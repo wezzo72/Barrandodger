@@ -136,3 +136,15 @@ The publication reader now loads both source registers, exposes the supplemental
 
 Latest catalogue JavaScript commit: `1da61ebbd8d4eca5f95c03299f52a72d76d0463c`.
 Latest branch head at time of this report: `1da61ebbd8d4eca5f95c03299f52a72d76d0463c`.
+
+## Downloadable master publication register — 27 December 2026
+
+A CSV master register has been generated from the 424 primary catalogue records and 18 supplemental source records. Four supplemental records share existing publication IDs and are merged into those rows as related editions; 14 additional distinct records are retained. The resulting CSV contains exactly 438 data rows plus one header row and preserves titles, IDs, source repositories, primary PDF/EPUB/cover URLs, reading-page URLs, original source URLs, source paths and supplemental edition references.
+
+- File: `resonata-eternis/edition/data/publications-master-register.csv`
+- Size: 220,546 bytes.
+- Verified rows: 438 unique catalogue IDs.
+- Download link added to the Publication Library and Complete Archive Gateway.
+- The JSON source catalogues remain unchanged.
+
+Latest content commit: `21da7f66d73814bf32ba769052dd2e2295dc26d0`.
