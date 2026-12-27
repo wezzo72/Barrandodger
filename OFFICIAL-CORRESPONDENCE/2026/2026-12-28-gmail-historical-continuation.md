@@ -69,3 +69,27 @@ No passwords, credentials, financial account identifiers, residential addresses,
 - Gmail security filters can omit spam, confidential, encrypted or suspicious items; the two spam omissions are explicitly recorded.
 - Attachments have not been downloaded in this batch.
 - No completeness claim is made.
+
+
+## Addendum — further 2024 pagination completed on 28 December
+
+A fresh replay of the exact 2024 annual query retrieved six pages:
+
+| Page | Rows | Further token |
+|---|---:|---|
+| 1 | 50 | Yes |
+| 2 | 50 | Yes |
+| 3 | 50 | Yes |
+| 4 | 50 | Yes |
+| 5 | 50 | Yes |
+| 6 | 38 | No |
+
+Total: **288 thread-summary rows** across six pages. Page 6 returned no continuation token, so pagination for this exact query is exhausted. Gmail's estimate was shown as 201+ during the run. Search results include cross-year thread leakage (some matching threads contain 2023, 2022, 2021 or 2025 messages). The 288 rows are not a strict count of 2024-only threads and are not yet deduplicated against other annual/date-partition searches.
+
+### Additional institutional threads opened
+
+- **IBAC acknowledgement**, thread `18efbb057a590b49`, 4 messages: https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-f:1796860408546003785. The sender's multi-recipient email was followed by delivery failures for some addresses and an IBAC automated acknowledgement confirming receipt and explaining that complaints are assessed, with contact if further information or a decision is required. Classification: acknowledgement only; no assessment decision or investigation finding in this thread. The sender's personal allegations are not reproduced in this public record.
+- **Multi-agency message copied to ICAC/IBAC and other recipients**, thread `18efa73d99e04fc6`, 5 messages: https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-f:1796838659360575430. The thread contains a sender-authored statement, a follow-up, and delivery notices, including an NDIA recipient failure. No institutional decision appears in the retrieved thread. Classification: no substantive response located in this thread; this is not proof of non-response elsewhere. The sender-authored sensitive allegations are withheld from public reproduction pending careful evidence review.
+- **Legal Aid / Ombudsman / Attorney-General / parliamentary multi-recipient letter**, thread `18eee9275f4ac9ea`, 1 message: https://mail.google.com/mail/?authuser=richarddrawsstuff@gmail.com#all/thread-f:1796629656679139818. Classification: one sent message; no reply in this thread. The body is not reproduced because it contains sensitive personal and legal material.
+
+The 2024 annual query is now pagination-exhausted at 288 rows, but the cross-year thread results and overlaps still require deduplication and classification. This is not a completeness claim for the mailbox or institutional correspondence.
