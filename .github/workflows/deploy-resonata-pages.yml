@@ -12,7 +12,8 @@ on:
       - "archive-index.html"
       - "archive-index.json"
       - "COMPLETE-SITE-INDEX.html"
-      - "preservation-portal-original.html"
+      - "COMPLETE-SITE-INDEX.html"
+      - ".github/workflows/deploy-resonata-pages.yml"
 
 permissions:
   contents: read
@@ -35,20 +36,31 @@ jobs:
         with:
           fetch-depth: 1
           sparse-checkout: |
-            /index.html
-            /library.html
-            /archive-index.html
-            /archive-index.json
             /COMPLETE-SITE-INDEX.html
-            /index-before-humanitarian-redesign-2026-12-27.html
             /resonata-eternis/edition/**
           sparse-checkout-cone-mode: false
 
-      - name: Preserve the existing public URL path
+      - name: Assemble the complete public website
         run: |
           mkdir -p _site/resonata-eternis/edition
-          cp index.html library.html archive-index.html archive-index.json COMPLETE-SITE-INDEX.html index-before-humanitarian-redesign-2026-12-27.html _site/
+          if [ -f COMPLETE-SITE-INDEX.html ]; then cp COMPLETE-SITE-INDEX.html _site/; fi
           cp -a resonata-eternis/edition/. _site/resonata-eternis/edition/
+          if [ ! -f _site/index.html ]; then
+            cat > _site/index.html <<'EOF'
+          <!doctype html>
+          <html lang="en-AU">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1">
+            <meta http-equiv="refresh" content="0; url=resonata-eternis/edition/index.html">
+            <title>The Witness Remains — Resonata Eternis</title>
+          </head>
+          <body>
+            <p><a href="resonata-eternis/edition/index.html">Enter The Witness Remains — Resonata Eternis</a></p>
+          </body>
+          </html>
+          EOF
+          fi
           touch _site/.nojekyll
 
       - name: Configure GitHub Pages
