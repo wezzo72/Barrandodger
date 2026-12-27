@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Body of work — The Witness Remains</title>
+  <meta name="description" content="Searchable inventory of 391 gospel and prophetic files. 365 substantive, 26 stubs. Not a claim that each was read.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">The Witness Remains</a>
+    <nav class="nav-links">
+      <a href="index.html">Enter</a>
+      <a href="library.html">Gospels</a>
+      <a href="catalogue.html">Body of work</a>
+      <a href="witness.html">The witness</a>
+      <a href="record.html">The record</a>
+      <a href="horizon.html">The horizon</a>
+      <a href="press.html">Press</a>
+      <a href="contact.html">Correspondence</a>
+    </nav>
+  </header>
+  <section>
+    <div class="wide">
+      <p class="kicker">Complete-works library · folders 01 and 02</p>
+      <h1 style="font-size:clamp(2.6rem,6vw,4.4rem)">The body of work</h1>
+      <p>This inventory is the publisher’s own classification, taken from the public tree of <a href="https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY">THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY</a>. It is not a reading list of finished books. Files not opened are marked not examined. Stubs under 500 bytes are not manuscripts.</p>
+      <div class="note">
+        <p>Gospel and prophetic folders: <strong>391</strong> files. Substantive: <strong>365</strong>. Stubs under 500 bytes: <strong>26</strong>.</p>
+        <p>Separate collection, not merged here: <a href="https://github.com/wezzo72/witness-remains-books">witness-remains-books</a>, <strong>422 PDFs</strong>, including the 13 November 2026 pilot editions. A few of those pilots were opened and are in the library. The other press PDFs were not read.</p>
+        <p>In the whole complete-works tree of 9,363 files, <strong>464</strong> are under 200 bytes. Those are empty or near-empty placeholders, not books. The forensic, legal and “other substantive” folders were counted and were not reclassified as gospels.</p>
+      </div>
+      <div class="tools" style="margin-top:1rem">
+        <input id="q" type="search" placeholder="Search titles" aria-label="Search titles">
+        <select id="folder" aria-label="Folder">
+          <option value="All">All</option>
+          <option value="Gospel">Gospel folder</option>
+          <option value="Prophecy">Prophetic folder</option>
+        </select>
+        <button class="tool" id="stubs" type="button">Show stubs</button>
+      </div>
+      <p id="count" class="meta"></p>
+      <div id="list"></div>
+    </div>
+  </section>
+  <footer><div class="wrap"><p>A filename is a locator. Completeness is not claimed for any file that was not opened.</p></div></footer>
+  <script src="nav.js"></script>
+  <script>
+    var hideStubs = true;
+    var rows = [];
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, function (c) {
+        if (c === "&") return "&" + "amp;";
+        if (c === "<") return "&" + "lt;";
+        if (c === ">") return "&" + "gt;";
+        if (c === '"') return "&" + "quot;";
+        return "&" + "#39;";
+      });
+    }
+    function fileUrl(path) {
+      return "https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY/blob/main/" +
+        path.split("/").map(encodeURIComponent).join("/");
+    }
+    function draw() {
+      var n = document.getElementById("q").value.trim().toLowerCase();
+      var folder = document.getElementById("folder").value;
+      var shown = rows.filter(function (r) {
+        if (hideStubs && r.stub) return false;
+        if (folder !== "All" && r.folder !== folder) return false;
+        if (!n) return true;
+        return (r.title + " " + r.path).toLowerCase().indexOf(n) !== -1;
+      });
+      document.getElementById("count").textContent = shown.length + " shown. None of these rows is marked read.";
+      var html = shown.map(function (r) {
+        var kb = Math.max(1, Math.round(r.size / 1024));
+        return "<div class='row'><div class='meta'>" + esc(r.folder) +
+          (r.stub ? " · stub · not a book" : " · not individually examined") +
+          " · " + esc(r.ext.replace(".", "")) + " · " + kb + " KB</div><a href='" +
+          fileUrl(r.path) + "'>" + esc(r.title) + "</a></div>";
+      }).join("");
+      document.getElementById("list").innerHTML = html || "<p>No match.</p>";
+    }
+    document.getElementById("q").addEventListener("input", draw);
+    document.getElementById("folder").addEventListener("change", draw);
+    document.getElementById("stubs").addEventListener("click", function () {
+      hideStubs = !hideStubs;
+      this.textContent = hideStubs ? "Show stubs" : "Hide stubs";
+      draw();
+    });
+    function start(data) {
+      rows = data;
+      draw();
+    }
+    fetch("catalogue.json").then(function (r) {
+      if (!r.ok) throw new Error("local");
+      return r.json();
+    }).catch(function () {
+      return fetch("https://raw.githubusercontent.com/wezzo72/the-witness-remains-ministry/main/catalogue.json").then(function (r) { return r.json(); });
+    }).then(start).catch(function () {
+      document.getElementById("list").innerHTML = "<p>The inventory file did not load.</p>";
+    });
+  </script>
+</body>
+</html>

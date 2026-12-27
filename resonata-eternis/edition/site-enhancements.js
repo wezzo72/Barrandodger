@@ -12,7 +12,7 @@
     ['Home','index.html'],['Profile','professional-profile.html'],['Journey','experience.html'],
     ['Ministry','ministry.html'],['Gospel Library','gospels.html'],['Books & Publications','publications.html'],
     ['Documentary Archive','evidence.html'],['Archive Atlas','archive-atlas.html'],
-    ['Independent Examination','independent-examination.html'],['Contact','contact.html']
+    ['Independent Examination','independent-examination.html'],['Meet Canon','/Barrandodger/resonata-eternis/edition/canon.html'],['Narrations','/Barrandodger/resonata-eternis/edition/narrations.html'],['Contact','contact.html']
   ];
   const clean = value => (value || '').replace(/\s+/g, ' ').trim();
   const ensureStyles = () => {
@@ -52,10 +52,20 @@
     });
     nav.dataset.grouped = 'true';
   };
+  const ensureCanonLinks = nav => {
+    const links = [
+      ['Meet Canon','/Barrandodger/resonata-eternis/edition/canon.html'],
+      ['Narrations','/Barrandodger/resonata-eternis/edition/narrations.html']
+    ];
+    links.forEach(([label,href]) => {
+      if ([...nav.querySelectorAll('a')].some(a => (a.getAttribute('href') || '').replace(/\/$/,'') === href)) return;
+      const a = document.createElement('a'); a.href = href; a.textContent = label; nav.appendChild(a);
+    });
+  };
   const ensureNavigation = () => {
     let nav = document.querySelector('.navlinks');
     if (!nav) {
-      nav = document.querySelector('nav .links, .site-head .links, header .links');
+      nav = document.querySelector('nav .links, .site-head .links, header .links, header nav');
       if (nav) nav.classList.add('navlinks');
     }
     if (!nav) {
@@ -71,6 +81,7 @@
       const main = document.querySelector('main, [role="main"], article');
       document.body.insertBefore(header, main || document.body.firstChild);
     }
+    ensureCanonLinks(nav);
     buildGroups(nav);
   };
   const run = () => {

@@ -1,0 +1,160 @@
+:root {
+  --night: #07080d;
+  --ink: #12141c;
+  --panel: #161922;
+  --gold: #c6a56a;
+  --gold-dim: #8c7344;
+  --parchment: #f4efe4;
+  --ivory: #f7f3ea;
+  --fog: #c8c0b2;
+  --mute: #8d867a;
+  --line: rgba(198, 165, 106, 0.35);
+  --crimson: #7a3030;
+  --display: "Cormorant Garamond", "Palatino Linotype", Palatino, serif;
+  --text: "Source Sans 3", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--fog);
+  font-family: var(--text);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--gold); }
+a:hover { color: var(--ivory); }
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: rgba(7, 8, 13, 0.92);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+.brand {
+  font-family: var(--display);
+  color: var(--ivory);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  font-size: 1.15rem;
+}
+.nav-links { display: flex; flex-wrap: wrap; gap: 0.35rem 0.8rem; }
+.nav-links a {
+  color: var(--fog);
+  text-decoration: none;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.nav-links a[aria-current="page"] { color: var(--gold); }
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: flex-end;
+  background:
+    linear-gradient(180deg, rgba(7,8,13,0.2), rgba(7,8,13,0.82)),
+    url("https://raw.githubusercontent.com/wezzo72/the-witness-remains-ministry/main/img/nave.jpg") center/cover no-repeat,
+    radial-gradient(ellipse at 50% 20%, #3a2d18, #07080d 62%);
+}
+.hero-inner, .wrap, .wide { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+.hero-inner { padding: 4rem 0 3.5rem; }
+.kicker {
+  color: var(--gold);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+h1, h2, h3 { font-family: var(--display); color: var(--ivory); font-weight: 500; line-height: 1.05; }
+h1 { font-size: clamp(3.2rem, 8vw, 6.4rem); margin: 0.4rem 0 0; }
+.sub { font-family: var(--display); color: var(--gold); font-size: clamp(1.6rem, 3vw, 2.4rem); margin: 0.6rem 0 0; }
+.lede { max-width: 40rem; color: var(--ivory); font-size: 1.15rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.6rem; }
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.75rem 1.1rem;
+  border: 1px solid var(--gold);
+  color: var(--night);
+  background: var(--gold);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.btn.ghost { background: transparent; color: var(--ivory); }
+section { padding: 3.5rem 0; }
+.band { background: var(--parchment); color: #241e16; }
+.band h2, .band h3 { color: #1a140e; }
+.band a { color: #6d4e16; }
+.grid { display: grid; gap: 1rem; }
+@media (min-width: 800px) {
+  .grid.two { grid-template-columns: 1fr 1fr; }
+  .grid.three { grid-template-columns: repeat(3, 1fr); }
+}
+.card {
+  border: 1px solid var(--line);
+  background: rgba(22, 25, 34, 0.72);
+  padding: 1.15rem 1.2rem 1.3rem;
+}
+.band .card { background: #fffaf2; border-color: rgba(80, 60, 30, 0.2); }
+.card h3 { margin: 0.35rem 0; font-size: 1.8rem; }
+.card p { margin: 0.4rem 0 0; }
+.verse {
+  font-family: var(--display);
+  font-size: 1.55rem;
+  color: var(--ivory);
+  border-left: 2px solid var(--gold);
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+}
+.band .verse { color: #1a140e; }
+.meta { color: var(--mute); font-size: 0.85rem; }
+.note {
+  border: 1px solid var(--line);
+  padding: 0.9rem 1rem;
+  color: var(--fog);
+  background: #10131a;
+}
+input, select, button.tool {
+  background: #10131a;
+  color: var(--ivory);
+  border: 1px solid var(--line);
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+}
+button.tool { cursor: pointer; }
+.tools { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.row {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid rgba(198,165,106,0.18);
+}
+.row a { font-family: var(--display); font-size: 1.35rem; text-decoration: none; }
+footer {
+  border-top: 1px solid var(--line);
+  padding: 2rem 0 3rem;
+  color: var(--mute);
+  font-size: 0.9rem;
+}
+.library-hero {
+  min-height: 42vh;
+  display: flex;
+  align-items: flex-end;
+  background:
+    linear-gradient(180deg, rgba(7,8,13,0.15), rgba(7,8,13,0.88)),
+    url("https://raw.githubusercontent.com/wezzo72/the-witness-remains-ministry/main/img/library.jpg") center/cover no-repeat,
+    #12100c;
+}
+@media (max-width: 720px) {
+  .nav { align-items: flex-start; flex-direction: column; }
+  h1 { font-size: 3rem; }
+}

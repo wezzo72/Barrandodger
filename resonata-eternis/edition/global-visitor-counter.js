@@ -2,6 +2,27 @@
    One shared namespace + key makes every edition page contribute to one site-wide total.
    CounterAPI counts page views, not verified individual human beings. */
 (function () {
+  var editionBase = "/Barrandodger/resonata-eternis/edition/";
+  function addStyle(file) {
+    if (document.querySelector('link[href="' + editionBase + file + '"]')) return;
+    var link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = editionBase + file;
+    document.head.appendChild(link);
+  }
+  function addScript(file) {
+    if (document.querySelector('script[src="' + editionBase + file + '"]')) return;
+    var script = document.createElement("script");
+    script.src = editionBase + file;
+    script.async = false;
+    document.head.appendChild(script);
+  }
+  if (document.head) {
+    addStyle("visual-system.css");
+    addStyle("site-enhancements.css");
+    addScript("canon-sitewide.js");
+    addScript("visual-system.js");
+  }
   if (document.getElementById("resonata-global-counter")) return;
 
   var bar = document.createElement("div");

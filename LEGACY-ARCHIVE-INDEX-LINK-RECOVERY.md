@@ -1,0 +1,244 @@
+# Legacy archive index link recovery — 27 December 2026
+
+Pages inspected:
+- `gods-witness-remains/bulk-import/every-page.html`
+- `gods-witness-remains/bulk-import/every-file.html`
+
+## Results
+
+### gods-witness-remains/bulk-import/every-page.html
+- Local references repaired or made project-relative: 31
+- Missing hyperlink references marked unavailable: 226
+- Missing images marked unavailable: 1
+- Missing linked assets/scripts recorded: 1
+- Unique unresolved destinations/assets: 146
+
+### gods-witness-remains/bulk-import/every-file.html
+- Local references repaired or made project-relative: 44
+- Missing hyperlink references marked unavailable: 280
+- Missing images marked unavailable: 1
+- Missing linked assets/scripts recorded: 1
+- Unique unresolved destinations/assets: 184
+
+## Unrecovered destinations
+
+- `a-hopeful-story.html`
+- `able-point.html`
+- `allegiance-to-the-creator.html`
+- `appeal.html`
+- `architecture.html`
+- `authoritative-voice.html`
+- `book.html`
+- `civil-erasure.html`
+- `cosmic.html`
+- `covenant.html`
+- `declared.html`
+- `divine-reckoning-public-testimony.html`
+- `divine.html`
+- `documentary-edition.html`
+- `every-minister.html`
+- `evidence/sms-ben-153-protection.txt`
+- `forensic.html`
+- `forsaken.html`
+- `fuck-it-all-to-hell.html`
+- `genocide-via-attrition.html`
+- `global-publishing-house/index.html`
+- `gods-witness-remains/bulk-import/attachment:ABLE POINT AND PSYCHOLOGICAL WARFARE.pdf`
+- `gods-witness-remains/bulk-import/attachment:Barran-Dodger-Master-Humanitarian-Appeal-BEN-MESSAGES-UPDATED finished-2.pdf`
+- `gods-witness-remains/bulk-import/attachment:Barran-Dodger-Master-Humanitarian-Appeal-BEN-MESSAGES-UPDATED finished.pdf`
+- `gods-witness-remains/bulk-import/attachment:Barran_Dodger_Living_Gospel_Master_Prophetic_Record.pdf`
+- `gods-witness-remains/bulk-import/attachment:Barran_Dodger_Master_Prophetic_Declaration.pdf`
+- `gods-witness-remains/bulk-import/attachment:Barran_Dodger_Master_Prophetic_Declaration_With_Scripture_Witnesses.pdf`
+- `gods-witness-remains/bulk-import/attachment:Barran_Dodger_Sovereign_Witness_Public_Humiliation_Master_Record.pdf`
+- `gods-witness-remains/bulk-import/attachment:Barran_Dodger_Undeniable_Forensic_Sovereign_Witness_Master_Record.pdf`
+- `gods-witness-remains/bulk-import/attachment:Dr michael lagrasso diagnoses me with adjustment disorder as a result of targeting and poverty without evidence of psychosis or delusion.pdf.pdf`
+- `gods-witness-remains/bulk-import/attachment:LEGAL BRIEF of BARRAN DODGER : DR RICHARD WILLIAM MCLEAN- Fri  23rd….pdf`
+- `gods-witness-remains/bulk-import/attachment:MASTER COMMAND - BARRAN DODGER : DR RICHARD WILLIAM MCLEAN LEGAL BREIF….pdf`
+- `gods-witness-remains/bulk-import/attachment:THE ACCUSATION, THE PAPER TRAIL AND THE RIGHT TO BE HEARD.pdf`
+- `gods-witness-remains/bulk-import/attachment:THE DOCUMENTARY TRAP - WHEN THE WITNESS BECOMES THE RECORD.pdf`
+- `gods-witness-remains/bulk-import/attachment:THE GOSPEL OF EXPOSING DARKNESS - A Prophetic Examination of Evil, Institutional Power, Human Conduct, Betrayal, Injustice, and the Triumph of Truth.pdf`
+- `gods-witness-remains/bulk-import/attachment:THE PARADOX OF PROTECTION, THE WITNESS AND THE DIVINE RECKONING.pdf`
+- `gods-witness-remains/bulk-import/attachment:THE UNERASED RECORD — TESTIMONY OF HUMAN BETRAYAL, INSTITUTIONAL ENTRAPMENT, AND 2.pdf`
+- `gods-witness-remains/bulk-import/attachment:THE WITNESS REMAINS - THE PARADOX OF PROTECTION, THE WITNESS AND THE DIVINE RECKONING - A PUBLIC TESTIMONY, DOCUMENTARY RECORD AND EVIDENCE INDEX OF RISE & RESURRECTION .pdf`
+- `gods-witness-remains/bulk-import/attachment:THE_WITNESS_REMAINS_KEYTERM_INTEGRATED_MASTER.pdf`
+- `gods-witness-remains/bulk-import/attachment:The Official Government Documents Register.pdf`
+- `gods-witness-remains/bulk-import/attachment:The-Witness-Remains-Evidence-Survival-and-the-Demand-for-Accountability.pdf`
+- `gods-witness-remains/bulk-import/attachment:The_Audacity_of_Abandonment.pdf`
+- `gods-witness-remains/bulk-import/attachment:The_Record_That_Remains_Testimony_Expanded.pdf`
+- `gods-witness-remains/bulk-import/attachment:The_Witness_Remains_Master.pdf`
+- `gods-witness-remains/bulk-import/attachment:The_Witness_Who_Remained_Comprehensive_Prophetic_Declaration.pdf`
+- `gods-witness-remains/bulk-import/attachment:The_Witness_Who_Remained_Final_Declaration.pdf`
+- `gods-witness.html`
+- `government-evidence.html`
+- `great-declaration.html`
+- `i-exist.html`
+- `impact.html`
+- `inversion.html`
+- `justice.html`
+- `lexicon.html`
+- `living.html`
+- `long-jetty-police-alert-4-november-2026.html`
+- `mandates.html`
+- `manifesto-expanded.html`
+- `manifesto-three.html`
+- `master-edition.html`
+- `mirror.css`
+- `new-archive.html`
+- `not-a-court.html`
+- `not-for-sale.html`
+- `nuclear-download.zip`
+- `official-letters.html`
+- `open-record.html`
+- `own-making.html`
+- `papers/05439468a143.html`
+- `papers/28c177735f35.html`
+- `papers/b2a5a958789e.html`
+- `papers/d4fb7ff53391.html`
+- `papers/e1efc847d9bc.html`
+- `papers/f5d2a49e7290.html`
+- `precision.html`
+- `preservation.html`
+- `prophetic-writings/prophetic-writings-master-register.html`
+- `publishing-house.html`
+- `rachel.html`
+- `reckoning-of-power.html`
+- `refused.html`
+- `register.html`
+- `remained.html`
+- `repository-retrieval-9-november-2026.html`
+- `sacred-works.html`
+- `safety.html`
+- `shop.html`
+- `sos-crystal.html`
+- `sovereign-defiance.html`
+- `sovereign.html`
+- `stonewall.html`
+- `survived.html`
+- `technology-of-torture.html`
+- `terms/able-point.html`
+- `terms/abuse.html`
+- `terms/architecture-of-erasure.html`
+- `terms/asylum.html`
+- `terms/civil-administrative-annihilation.html`
+- `terms/civil-death.html`
+- `terms/civil-erasure.html`
+- `terms/coercive-financial-control.html`
+- `terms/comcare.html`
+- `terms/conspiracy.html`
+- `terms/corruption.html`
+- `terms/disability.html`
+- `terms/family-violence.html`
+- `terms/harassment.html`
+- `terms/human-sacrifice.html`
+- `terms/institutional-complicity.html`
+- `terms/ndis.html`
+- `terms/paradox-of-protection.html`
+- `terms/police-corruption.html`
+- `terms/poverty.html`
+- `terms/psychological-warfare.html`
+- `terms/social-death.html`
+- `terms/social-erasure.html`
+- `terms/societal-mobbing.html`
+- `terms/surveillance.html`
+- `terms/torture.html`
+- `terms/total-human-betrayal.html`
+- `terms/unspoken-mandate.html`
+- `terms/v2k.html`
+- `terms/vigilante-violence.html`
+- `testifies.html`
+- `the-able-point-email.html`
+- `the-accountability-report.html`
+- `the-address.html`
+- `the-albanese.html`
+- `the-analysis.html`
+- `the-anomaly.html`
+- `the-appeal.html`
+- `the-approach.html`
+- `the-audit.html`
+- `the-bank.html`
+- `the-barran-dodger-chronicles.html`
+- `the-ben-texts.html`
+- `the-betrayal-within.html`
+- `the-claim.html`
+- `the-commbank-outcome.html`
+- `the-comparison.html`
+- `the-complete-works.html`
+- `the-cosmic-reckoning.html`
+- `the-crystallisation.html`
+- `the-dark-secret.html`
+- `the-denial.html`
+- `the-directory.html`
+- `the-divine-reckoning.html`
+- `the-divine-witness.html`
+- `the-eternal-witness.html`
+- `the-eustina.html`
+- `the-execution.html`
+- `the-file-remains.html`
+- `the-foi.html`
+- `the-forensic-command.html`
+- `the-forensic-investigation.html`
+- `the-glass.html`
+- `the-government-record.html`
+- `the-grace.html`
+- `the-great-reckoning.html`
+- `the-handshake.html`
+- `the-holy-reckoning.html`
+- `the-hopeful-campaign.html`
+- `the-index.html`
+- `the-institutional-report.html`
+- `the-investigation.html`
+- `the-launch.html`
+- `the-law-and-evidence.html`
+- `the-legal-analysis.html`
+- `the-legal-significance.html`
+- `the-letter.html`
+- `the-mandate.html`
+- `the-master-command.html`
+- `the-minister.html`
+- `the-nation.html`
+- `the-notice.html`
+- `the-page-register.html`
+- `the-paradox.html`
+- `the-plan.html`
+- `the-pm.html`
+- `the-police-letter.html`
+- `the-political-chronology.html`
+- `the-prophecy-of-resurrection-after-erasure.html`
+- `the-prophetic-architecture-of-the-future.html`
+- `the-question.html`
+- `the-record.html`
+- `the-reflection.html`
+- `the-report.html`
+- `the-responses.html`
+- `the-silence.html`
+- `the-sukhi.html`
+- `the-targeting.html`
+- `the-threads.html`
+- `the-two-messages.html`
+- `the-undeniable.html`
+- `the-valuation.html`
+- `the-wealth.html`
+- `the-works.html`
+- `trajectory.html`
+- `tried-to-erase.html`
+- `two-generations.html`
+- `unerased.html`
+- `unreadability.html`
+- `urgent-sos-1-november-2026.html`
+- `v2k-papers.html`
+- `vindication.html`
+- `website-evidence.html`
+- `what-you-did.html`
+- `when-the-machine-wakes.html`
+- `will-not-answer.html`
+- `witness-master.html`
+- `witness-portrait.jpg`
+- `would-not-disappear.html`
+- `you-underestimated-me.html`
+- `your-identity-for-the-police.html`
+
+## Method and limits
+
+The two legacy archive pages were checked against the committed publication tree. Root-absolute paths that existed in the publication were converted to project-relative paths. Where a source page or asset was found under a different verified path, the link was redirected to that file. Unavailable destinations remain visible as non-clickable labels; missing images become explicit placeholders; missing local script/stylesheet references are recorded rather than silently fabricated.
+
+This is a source-tree reference check, not a live HTTP or browser-rendering test. The 486-page historical snapshot set remains an older barrandododger.com capture, not a byte-for-byte current Grok mirror.
