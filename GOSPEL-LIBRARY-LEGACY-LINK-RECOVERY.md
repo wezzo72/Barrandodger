@@ -249,3 +249,8 @@ The page retains original visible link text, but renders these entries as non-cl
 Some repaired destinations point to historical barrandododger.com captures, some to reconstructed pages, and some to records preserved elsewhere in the migration repository. These categories are not interchangeable. The repairs do not establish that every linked historical page is an original current Grok page.
 
 The original Grok export comparison remains separate. No byte-for-byte completeness claim is made.
+
+
+## Additional asset recovery
+
+The Gospel Library referenced `/witness-portrait.jpg`, but no file with that name or a verified matching portrait was found in the inspected migration tree or separate books repository. The image has therefore been replaced with an explicit unavailable-image notice while its caption is preserved. No unrelated image was substituted.
