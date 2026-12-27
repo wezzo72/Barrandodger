@@ -4,7 +4,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const safeHref=u=>{const s=String(u||"");return /^(https:\/\/|\.\.?\/|[a-zA-Z0-9_/-]+\.html(?:[?#]|$))/.test(s)?s:"#"};
 let all=[];
 const formatOf=f=>String(f.format||f.path||"").toLowerCase();
-const sourceLinks=x=>[...(x.source_files||[]),...(x.related_sources||[]).flatMap(s=>(s.source_files||[]).map(f=>({...f,sourceTitle:s.title||s.id})))];
+const sourceLinks=x=>[...(x.source_files||[]),...(x.related_sources||[]).flatMap(s=>[...(s.source_files||[]).map(f=>({...f,sourceTitle:s.title||s.id})),...(s.source_url?[{label:"Related original source page",format:"source page",url:s.source_url,sourceTitle:s.title||s.id}]:[])])];
 const hasFormat=(x,ext)=>Boolean(x[ext]||sourceLinks(x).some(f=>formatOf(f).includes(ext)));
 const dest=x=>x.web_url||("publication.html?id="+encodeURIComponent(x.id));
 const render=()=>{
@@ -33,7 +33,7 @@ Promise.all([
  const extra=[];
  (supp.items||[]).forEach(s=>{
   if(byId.has(s.id)){byId.get(s.id).related_sources.push(s);}
-  else extra.push({...s,key:s.id,author:s.author||"Barran Resonance Dodger — Dr Richard William McLean",related_sources:[],pdf:"",epub:""});
+  else extra.push({...s,key:s.id,author:s.author||"Barran Resonance Dodger — Dr Richard William McLean",related_sources:[],web_url:(s.source_files||[]).find(f=>formatOf(f).includes(".html"))?.url||s.source_url||"",pdf:"",epub:""});
  });
  all=[...byId.values(),...extra];
  const pdfRecords=all.filter(x=>hasFormat(x,".pdf")).length;
