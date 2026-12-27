@@ -92,5 +92,5 @@ The 52-route map preserves observed Grok navigation destinations and links to re
 
 - Latest website-content commit: `5b738b680b1d7ecd09ed8e486e287f70153902c0`.
 - The gateway now includes a direct link to the original live Grok website, in addition to the reconstructed homepage, the 52-route map and the 29-page emergency capture directory. This ensures visitors can reach source pages whose full bodies have not been captured locally.
-- Workflow run for this commit: `52078313675`. At the time of this report update, GitHub reports the build job queued, with no runner assigned yet and no steps executed. Previous consecutive runs failed with `runner_id: 0` before runner assignment; this run has not yet supplied a successful build or deployment.
+- Workflow run for this commit: `52078313675`. Final result: build failed, deploy skipped. The Jobs API reports `runner_id: 0`, no runner name and zero executed steps. This repeats the same pre-runner failure pattern as the previous attempts.
 - No public deployment of this latest commit is confirmed.
