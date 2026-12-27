@@ -1,0 +1,19 @@
+(()=>{const root=document.documentElement;if(root.dataset.visualSystem==="ready")return;root.dataset.visualSystem="ready";
+const A="assets/images/",themes=[
+{key:"prophetic",terms:["revelation","prophecy","prophetic","scripture","biblical","gospel","divine","eternal","heaven","kingdom","witness remains"],file:"prophetic-threshold.svg",label:"Prophetic threshold"},
+{key:"journey",terms:["journey","biography","chronology","timeline","experience","life","history","personal account","testimony","witness"],file:"witness-journey.svg",label:"The journey of witness"},
+{key:"record",terms:["evidence","document","correspondence","record","archive","register","government","official","pdf","source"],file:"preserved-record.svg",label:"The preserved record"},
+{key:"justice",terms:["legal","law","justice","accountability","investigation","examination","finding","institution","rights","complaint"],file:"examination-justice.svg",label:"Examination and accountability"},
+{key:"manuscript",terms:["manuscript","book","library","publication","reading room","edition","catalogue","works"],file:"scripture-manuscript.svg",label:"Books and manuscripts"},
+{key:"human",terms:["human dignity","human rights","humanitarian","restoration","compassion","support","welfare","human cost"],file:"human-dignity.svg",label:"Human dignity and restoration"},
+{key:"technology",terms:["artificial intelligence","technology","digital","singularity","posthuman","machine","future"],file:"technology-humanity.svg",label:"Technology and humanity"},
+{key:"ministry",terms:["ministry","church","faith","service","calling","spiritual","christian"],file:"ministry-service.svg",label:"Faith expressed through service"},
+{key:"library",terms:["archive atlas","archive discovery","complete works","collection","preservation","repository"],file:"archive-library.svg",label:"The preserved library"}
+];
+const classify=s=>{const t=(s||"").toLowerCase();return themes.find(x=>x.terms.some(k=>t.includes(k)))||themes[2]};
+const make=(theme,kind)=>{const f=document.createElement("figure");f.className="site-visual "+kind;const im=document.createElement("img");im.src=A+theme.file;im.alt=theme.label+" — contextual illustration";im.loading="lazy";im.decoding="async";im.width=1200;im.height=520;const c=document.createElement("figcaption");c.textContent=theme.label+" · Contextual illustration, not a depiction of an actual event or evidentiary record.";f.append(im,c);return f};
+const title=document.querySelector("h1")?.innerText||document.title||location.pathname;const bodyText=(document.body.innerText||"").slice(0,14000);const pageTheme=classify(title+" "+location.pathname+" "+bodyText.slice(0,900));const main=document.querySelector("main")||document.querySelector(".wrap")||document.querySelector("article")||document.body;
+const h1=main.querySelector("h1");if(h1&&!main.querySelector(":scope > .site-visual-hero"))h1.insertAdjacentElement("afterend",make(pageTheme,"site-visual-hero"));
+let added=0;for(const h of main.querySelectorAll("h2")){if(added>=2)break;if(h.closest("nav,header,footer,aside")||h.parentElement?.querySelector(":scope > .site-visual"))continue;const block=h.closest("section,article")||h.parentElement;const theme=classify(h.innerText+" "+(block?.innerText||"").slice(0,900));if(theme.key===pageTheme.key&&added===0)continue;h.insertAdjacentElement("afterend",make(theme,"site-visual-inline"));added++}
+for(const a of main.querySelectorAll('a[href]'))if(/\.pdf(?:$|[?#])/i.test(a.getAttribute("href")||"")&&!a.querySelector(".pdf-visual-mark")){const m=document.createElement("span");m.className="pdf-visual-mark";m.setAttribute("aria-hidden","true");m.textContent="PDF";a.prepend(m)}
+})();
