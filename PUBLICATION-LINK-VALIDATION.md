@@ -94,7 +94,7 @@ The separate Resonata Eternis Publication Library now indexes the complete 423-r
 - EPUB links: 417 (all 417 source-repository EPUBs).
 - Cover links: 415 (413 exact publication-ID covers plus 2 filename-matched covers for unnumbered source records).
 - The 10 unnumbered source groups have stable internal catalogue identifiers; their original filenames and source paths are retained. No original publication IDs have been invented or substituted.
-- All 839 source-repository PDF/EPUB file paths were checked against the current recursive Git tree of `wezzo72/witness-remains-books`: zero missing source paths.
+- All 1,254 source-repository file URLs (839 PDF/EPUB files plus 415 cover images) were checked against the current recursive Git tree of `wezzo72/witness-remains-books`: zero missing source paths.
 - Local href/src checks: homepage 77 references, Reading Room 29, Complete Archive Gateway 47, Publication Library 41; zero missing local targets in each page.
 
 The 423 source-repository records and the additional foundational work are separate populations. The total of 424 reader records must not be described as 424 books from the dedicated books repository.
