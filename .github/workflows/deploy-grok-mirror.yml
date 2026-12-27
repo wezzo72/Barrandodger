@@ -3,6 +3,15 @@ name: Publish reconstructed Witness Remains website to GitHub Pages
 on:
   push:
     branches: [pages-free-branch-root-2026-12-27]
+    paths-ignore:
+      - '.github/**'
+      - 'GITHUB-PAGES-DEPLOYMENT-STATUS.md'
+      - 'PUBLICATION-LINK-VALIDATION.md'
+      - 'GOSPEL-LIBRARY-LEGACY-LINK-RECOVERY.md'
+      - 'LEGACY-ARCHIVE-INDEX-LINK-RECOVERY.md'
+      - 'BOOKSTORE-CATALOGUE-RECONCILIATION.md'
+      - 'BOOKSTORE-CATALOGUE-RECONCILIATION.csv'
+      - 'BOOKSTORE-VERIFIED-TYPESET-EDITION-REGISTER.csv'
   workflow_dispatch:
 
 permissions:
