@@ -113,3 +113,15 @@ The catalogue JavaScript and publication page were updated on the existing branc
 - No further identical retry was initiated.
 
 The new catalogue changes are committed but are not confirmed on the public GitHub Pages site. The last recorded public-site check still showed the earlier 414-publication version. This report does not claim successful deployment.
+
+## Complete publication register and latest deployment queue — 27 December 2026
+
+A downloadable CSV master register is now committed at `resonata-eternis/edition/data/publications-master-register.csv`. It contains 438 catalogue rows (424 primary records plus 14 distinct supplemental records); four supplemental records sharing existing publication IDs are merged as related edition references. The CSV was re-fetched from the branch and verified to contain 438 data rows. Download links are present on the Publication Library and Complete Archive Gateway.
+
+- Latest website-content commit: `21da7f66d73814bf32ba769052dd2e2295dc26d0`.
+- Workflow run for the latest gateway update: `52082107077`.
+- At last inspection, the run was queued and its build job had not yet received a reported result.
+- The preceding run `52082095038` failed in its build job; the steps endpoint returned an empty array and the log endpoint returned `BlobNotFound`. Its deploy job was cancelled.
+- No successful public deployment has been confirmed.
+
+The content is committed and the master CSV is present in the branch. The public-site deployment remains unverified until the queued run completes and the deployed page is checked.
