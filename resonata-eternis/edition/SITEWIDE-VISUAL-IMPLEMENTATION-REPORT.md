@@ -1,32 +1,33 @@
-# Sitewide Visual Implementation Report
+# Sitewide Visual Implementation Report — Publication Library Expansion
 
-**Repository:** wezzo72/Barrandodger  
-**Edition path:** `resonata-eternis/edition/`  
-**Published URL:** https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/index.html
+**Date:** 27 December 2026  
+**Repository:** `wezzo72/Barrandodger`  
+**Base commit:** `1b008633ad9113b712324387630a08c30fc7d8a9`
 
-## Implementation scope
+## Verified baseline
 
-- HTML pages in the Resonata Eternis edition: **109**
-- Pages receiving the sitewide Canon narrator script reference: **109**
-- Pages receiving the sitewide visual stylesheet reference: **109**
-- Pages receiving the contextual visual script reference: **109**
-- Original thematic SVG illustrations: **10**
-- Additional SVG in the edition: **1** (`illumination.svg`)
-- PDF files inventoried across the repository: **4329**
-- EPUB files inventoried across the repository: **5**
+- Repository files in recursive Git tree: 8288.
+- Resonata Eternis edition files: 167.
+- Resonata Eternis edition HTML pages: 109.
+- Existing SVG illustrations in edition: 11.
+- Original Canon and visual-system scripts/stylesheets found in edition: canon-sitewide.js, visual-system.js and visual-system.css.
 
-PDF and EPUB totals are repository-wide inventory counts, not a claim that every file is linked from the edition. No PDF, EPUB, book, manuscript, image, evidence file or archive record was removed as part of this implementation.
+## Publication library additions in this change
 
-## Shared implementation
+- Individually opened Grok source pages catalogued: 17.
+- Matching GitHub source-file paths catalogued: 334.
+- Distinct Git blob contents among those paths: 294.
+- Duplicate path instances retained in provenance register: 40.
+- A searchable publication catalogue page with category and format filters.
+- A reusable designed publication-record page that places individual Design Principles beneath each title and links to the complete original source.
+- A publication register recording source paths, formats and blob identifiers.
 
-The sitewide scripts and stylesheet are loaded from repository-root-relative GitHub Pages paths so nested pages do not resolve assets relative to their own subdirectories. The visual engine selects thematic SVG artwork using page headings and content. Each generated illustration is labelled as contextual artwork, not a documentary image or evidentiary record.
+## Integrity and limitations
 
-Canon is identified as an AI documentary narrator and editorial guide, not a human witness, legal authority or supernatural voice. The narrator distinguishes official records, documented facts, author testimony, allegations, independent examination, inference, unverified material and faith-based interpretation. Biblical and prophetic interpretation is presented as matters of faith and interpretation, not documentary or legal proof.
+No original PDF, EPUB, manuscript or source file is overwritten by this addition. No source text is invented or replaced with a summary. The new records provide designed entrances and direct links to the original source editions. A source listing does not establish that every file is a unique completed work, that all editions are complete, or that its claims have been independently verified.
 
-## Preservation and limitations
+The Grok source pages were opened through the public Gospel Library's recovered-works shelf. Other Grok pages and files outside that shelf have not been exhaustively inspected in this change. The repository candidate scan is a reproducible filename/path discovery, not full semantic review of all 8,287 repository files.
 
-The implementation changes HTML references and shared presentation scripts only. The existing edition content, archive files, books, PDFs, EPUBs, manuscripts and evidence records are retained. This report records repository inventory and implementation coverage; it does not certify the substantive authenticity of source records or claim that every external destination has been independently tested.
+## Deployment status
 
-## Publication status
-
-The repository source changes are prepared for the existing `main` branch publishing path. GitHub Actions runner failures remain a separate infrastructure issue; public availability must be confirmed by opening the published pages after the commit is applied.
+This report records repository implementation, not proof of a live deployment. The public URL must be checked independently after the commit; the prior GitHub Actions runner failure remains a separate publishing concern.
