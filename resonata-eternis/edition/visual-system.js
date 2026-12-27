@@ -1,5 +1,5 @@
 (()=>{const root=document.documentElement;if(root.dataset.visualSystem==="ready")return;root.dataset.visualSystem="ready";
-const A="assets/images/",themes=[
+const A="/Barrandodger/resonata-eternis/edition/assets/images/",themes=[
 {key:"prophetic",terms:["revelation","prophecy","prophetic","scripture","biblical","gospel","divine","eternal","heaven","kingdom","witness remains"],file:"prophetic-threshold.svg",label:"Prophetic threshold"},
 {key:"journey",terms:["journey","biography","chronology","timeline","experience","life","history","personal account","testimony","witness"],file:"witness-journey.svg",label:"The journey of witness"},
 {key:"record",terms:["evidence","document","correspondence","record","archive","register","government","official","pdf","source"],file:"preserved-record.svg",label:"The preserved record"},
