@@ -83,3 +83,18 @@ Latest prepared Pages branch commit at report time: `6ec6034b5df51398e2aed9f5733
 ## Limits
 
 These are source-tree path and repository-tree checks, not browser-rendering, mobile/desktop, external-URL HTTP-response or deployed-site tests. The full bookstore raw-file paths were compared to the books repository tree; external CDN delivery and actual download behavior have not been browser-tested. GitHub Pages deployment is separately tracked in `GITHUB-PAGES-DEPLOYMENT-STATUS.md`.
+
+
+## Resonata Eternis publication-reader completion — 27 December 2026
+
+The separate Resonata Eternis Publication Library now indexes the complete 423-record source-repository catalogue in addition to one pre-existing foundational publication from the main Barrandodger archive.
+
+- Publication Library JSON records: 424 total (423 source-repository records + 1 foundational archive work).
+- PDF links: 423 total (422 source-repository PDFs + 1 foundational archive PDF).
+- EPUB links: 417 (all 417 source-repository EPUBs).
+- Cover links: 415 (413 exact publication-ID covers plus 2 filename-matched covers for unnumbered source records).
+- The 10 unnumbered source groups have stable internal catalogue identifiers; their original filenames and source paths are retained. No original publication IDs have been invented or substituted.
+- All 839 source-repository PDF/EPUB file paths were checked against the current recursive Git tree of `wezzo72/witness-remains-books`: zero missing source paths.
+- Local href/src checks: homepage 77 references, Reading Room 29, Complete Archive Gateway 47, Publication Library 41; zero missing local targets in each page.
+
+The 423 source-repository records and the additional foundational work are separate populations. The total of 424 reader records must not be described as 424 books from the dedicated books repository.
