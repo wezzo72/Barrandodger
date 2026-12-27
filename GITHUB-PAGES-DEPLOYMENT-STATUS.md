@@ -86,3 +86,11 @@ The publication reader and homepage are complete in the prepared branch. The out
 - Prepared website artifact: 1,314 files; 262,360,516 bytes (excluding the workflow file).
 
 The 52-route map preserves observed Grok navigation destinations and links to recovered local pages where available. It does not claim that every one of the 52 route bodies has been captured locally; uncaptured routes remain identified by their original source destinations.
+
+
+## Original live Grok link added to the gateway — 27 December 2026
+
+- Latest website-content commit: `5b738b680b1d7ecd09ed8e486e287f70153902c0`.
+- The gateway now includes a direct link to the original live Grok website, in addition to the reconstructed homepage, the 52-route map and the 29-page emergency capture directory. This ensures visitors can reach source pages whose full bodies have not been captured locally.
+- Workflow run for this commit: `52078313675`. At the time of this report update, GitHub reports the build job queued, with no runner assigned yet and no steps executed. Previous consecutive runs failed with `runner_id: 0` before runner assignment; this run has not yet supplied a successful build or deployment.
+- No public deployment of this latest commit is confirmed.
