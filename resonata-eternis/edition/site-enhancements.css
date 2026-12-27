@@ -1,0 +1,24 @@
+/* Shared navigation and reading accessibility for every edition page. */
+.navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.navlinks .nav-group{position:relative;flex:0 0 auto}
+.navlinks .nav-group>summary{list-style:none;cursor:pointer;border:1px solid rgba(213,190,145,.35);padding:10px 13px;color:#e4c990;background:#111a26;font:700 10px/1.3 Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.navlinks .nav-group>summary::-webkit-details-marker{display:none}
+.navlinks .nav-group>summary:after{content:" ▾";color:#c5a46a}
+.navlinks .nav-group[open]>summary{border-color:#c5a46a;background:#1a2634}
+.navlinks .nav-group-panel{position:absolute;z-index:100;top:100%;left:0;display:grid;gap:2px;min-width:230px;max-width:min(340px,90vw);max-height:70vh;overflow:auto;padding:8px;background:#101722;border:1px solid rgba(213,190,145,.4);box-shadow:0 16px 40px #000b}
+.navlinks .nav-group-panel a{display:block;padding:9px 10px;color:#eee5d1;text-decoration:none;font:600 11px/1.45 Arial,sans-serif;letter-spacing:.02em}
+.navlinks .nav-group-panel a:hover,.navlinks .nav-group-panel a:focus{background:#263346;color:#fff}
+.canon-generated-head{position:relative;z-index:30;background:#080b12;border-bottom:1px solid rgba(213,190,145,.25);padding:12px 0}
+.canon-generated-head .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.canon-generated-head .brand{color:#eee5d1;text-decoration:none;font:700 16px/1.2 Georgia,serif;letter-spacing:.12em;text-transform:uppercase}
+.canon-generated-head .brand small{display:block;margin-top:4px;color:#c5a46a;font:10px/1.4 Arial,sans-serif;letter-spacing:.16em}
+.skip-link{position:absolute;left:12px;top:-80px;z-index:10000;padding:10px 14px;background:#e4c990;color:#111;font:700 13px Arial,sans-serif}
+.skip-link:focus{top:12px}
+.declaration-full-text{margin:16px 0;padding:14px 18px;border:1px solid rgba(213,190,145,.3);background:rgba(255,255,255,.025)}
+.declaration-full-text>summary{cursor:pointer;color:#e4c990;font-weight:700}
+@media(max-width:700px){
+ .canon-generated-head .nav{align-items:stretch;flex-direction:column;gap:12px}
+ .navlinks{justify-content:flex-start;gap:6px}
+ .navlinks .nav-group>summary{padding:9px 10px;font-size:9px}
+ .navlinks .nav-group-panel{position:static;min-width:0;max-width:none;max-height:45vh}
+}
