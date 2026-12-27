@@ -245,3 +245,8 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 ## 27 December 2026 — pagination pages 5–6 and 2017 exhaustion
 
 - [2025 pages 5–6 and 2017 annual search exhaustion](INVENTORY/2026-12-27-pagination-pages-05-06-and-2017-exhaustion.md): continued the 2025 all-domain annual query through pages 5 and 6. The exact 2025 query now has 266 thread-summary rows across six pages, with page 6 returning no further token. The 2017 all-domain query was paginated through six pages (268 rows / 281 messages by thread metadata), with no obvious government, police, court, Ombudsman, NDIS, health or human-rights recipient matches in the returned summaries; the final page had no continuation token. 2018 returned 22 rows with no continuation. Thread-level date leakage, cross-batch deduplication, pre-2017 history, 2026 coverage, attachments and Gmail security-filter omissions remain outstanding.
+
+
+## 28 December 2026 — Gmail historical continuation
+
+- [28 December Gmail historical continuation](2026/2026-12-28-gmail-historical-continuation.md): 27–28 December sent-mail date window returned 20 thread summaries against estimate 22, with two SPAM-filtered omissions and no continuation token. The 2024 annual all-domain query was advanced through pages 1–4 (200 rows) and still has a continuation token. The 2016 annual query was paginated through pages 1–3 (113 rows) with no further token; academic-contact candidates remain to be classified. Full threads examined include AAT/NCAT matter 2024/7082 and a multi-recipient NDIS support request with two NDIA-address delivery failures. The 2024 query has cross-year thread leakage. Deduplication, remaining pages, attachments and full classification remain outstanding; no completeness claim.
