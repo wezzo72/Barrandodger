@@ -1,32 +1,172 @@
-(()=>{const s=document.createElement("script");s.src="/Barrandodger/resonata-eternis/edition/site-enhancements.js";s.defer=true;document.head.appendChild(s);})();
-(()=>{if(document.getElementById("canon-public-face"))return;
-const file=(location.pathname.split("/").pop()||"index.html").toLowerCase();
-if(file==="index.html")return;
-const title=(document.querySelector("main h1,h1")?.textContent||document.title).replace(/\s+/g," ").trim();
-const desc=document.querySelector('meta[name="description"]')?.content||"This page belongs to the Resonata Eternis edition of The Witness Remains.";
-const groups=[
-{test:/gospel|bible|scripture|church|ministry|divine|god-exists/,name:"Faith, scripture and authored spiritual writing",copy:"This section presents Christian writing, scriptural foundations, ministry material or theological reflection. Canon explains the themes and the author's use of scripture as matters of faith and interpretation. Spiritual conviction is not offered as documentary proof of a historical or legal proposition."},
-{test:/prophe|revelation|reckoning|declaration|sovereign|eternal-authority/,name:"Prophetic writing and interpretation",copy:"This section contains prophetic, declarative or spiritually framed writing. A careful reader distinguishes the text's original wording, date and intended meaning from later interpretation. Any proposed correspondence with events should be examined against chronology, specificity, alternative explanations and contrary evidence."},
-{test:/finding-|examination|investigation|accountability|institutional|legal|human-rights|democratic|administrative|mobbing|betrayal|erasure|attrition|procedural|whistleblower|able-point|support|sos/,name:"Documentary examination and public accountability",copy:"This page examines claims, events, institutional processes or documented consequences. The reader should identify the underlying source, distinguish a record of a communication from proof of the statements within it, and keep allegations separate from formal findings. Canon clarifies method and limits; it does not determine liability."},
-{test:/archive|atlas|catalog|register|source|record|verification|completeness|audit|manuscript|publication|workbench|complete-work|gospel-files|prophetic-files/,name:"Archive, publications and source provenance",copy:"This section guides readers through the archive, publications, records, manuscripts or verification methods. A filename, catalogue entry or repository count is a locator—not proof of authenticity, completeness, uniqueness or finality. Follow the source link, note the version and inspect the material in context."},
-{test:/research|philosophy|human-purpose|ai-|ethic|dignity|rusty-probability/,name:"Research, ethics and human dignity",copy:"This section develops research, philosophical argument or questions about ethics, technology and human dignity. Canon distinguishes the author's argument and interpretation from empirical results, independently replicated findings and established consensus."},
-{test:/correspondence|appeal|contact|professional-appeal|humanitarian/,name:"Correspondence and public appeal",copy:"This section records correspondence, requests or public-facing appeals. The existence of a letter or submission can establish that a communication was made when the source is authentic; it does not establish that every claim in it was accepted or determined by its recipient."},
-{test:/valuation|commercial|investment|prospectus/,name:"Valuation and publication proposal",copy:"This section concerns valuation, commercial presentation or a publication proposal. Figures and projections should be read according to their stated basis, assumptions, date and supporting evidence. An estimate is not a realised sale or independently certified valuation unless documented."}
-];
-let group={name:"Publication guide and editorial context",copy:"This page is part of the Resonata Eternis edition. Canon explains its subject, its relationship to the wider collection and what its material can—and cannot—establish. Read the original text and follow the cited sources before drawing conclusions."};
-for(const item of groups){if(item.test.test(file)){group=item;break;}}
-if(file==="index.html"){group={name:"Welcome to The Witness Remains",copy:"This publication brings together authored books and essays, Christian and prophetic writing, personal testimony, research and a documentary archive. These are related collections, but they are not interchangeable forms of evidence. Use the navigation to choose a reading path, and follow source links whenever you want to examine the underlying record."};}
-if(file==="canon.html"){group={name:"Meet Canon — the AI editorial narrator",copy:"Canon is the named AI documentary narrator and editorial guide for this edition. Canon is not a human witness, lawyer, court, independent investigator or divine authority. The voice explains the publication's structure and method, attributes claims and identifies uncertainty. It does not replace the original works or independent examination."};}
-if(file==="narrations.html"){group={name:"Page-by-page narration",copy:"Each page offers a written Canon introduction and browser-based narration controls. Visitors can hear the editorial introduction or request a spoken reading of the visible page text. The voice is supplied by the visitor's device or browser, not a prerecorded studio narrator."};}
-const css=document.createElement("style");css.textContent="#canon-public-face{max-width:1160px;margin:28px auto 38px;padding:clamp(24px,4vw,44px);border:1px solid #b99a62;border-top:3px solid #d4b477;background:linear-gradient(120deg,#182231,#0a0f17 75%);color:#f0e7d5;box-shadow:0 22px 60px #0008;position:relative}#canon-public-face .cpf-label{font:700 10px Arial;letter-spacing:.22em;text-transform:uppercase;color:#d4b477}#canon-public-face h2{font:clamp(25px,3.5vw,38px)/1.15 Georgia,serif;color:#f0dfbd;margin:12px 0}#canon-public-face p{font:16px/1.8 Georgia,serif;max-width:950px;color:#e8dfcf}#canon-public-face .cpf-small{font:12px/1.7 Arial,sans-serif;color:#b9b2a6;border-top:1px solid #b99a6244;padding-top:12px}#canon-public-face button,#canon-public-face a,#canon-reader-tools button{border:1px solid #d4b477;background:#111a26;color:#f0dfbd;padding:11px 14px;font:700 10px Arial;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;margin:4px 5px 4px 0}#canon-public-face button:first-child,#canon-reader-tools button:first-child{background:#c5a46a;color:#111}#canon-reader-tools{position:fixed;z-index:9998;right:14px;bottom:14px;display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100vw - 28px)}#canon-page-divider{height:1px;max-width:1160px;margin:40px auto;background:linear-gradient(90deg,transparent,#d4b477aa,#75434a88,transparent)}@media(max-width:600px){#canon-public-face{margin:16px 10px 26px;padding:22px 18px}#canon-reader-tools{right:8px;bottom:8px}}";document.head.appendChild(css);
-const panel=document.createElement("section");panel.id="canon-public-face";panel.innerHTML='<div class="cpf-label">The Witness Remains · Resonata Eternis · Canon Editorial</div><div class="cpf-label" style="margin-top:13px"></div><h2></h2><p class="cpf-copy"></p><p class="cpf-context"></p><p class="cpf-small"></p><div><button class="cpf-intro">▶ Hear Canon’s introduction</button><button class="cpf-page">▤ Read this page aloud</button><button class="cpf-stop">■ Stop</button><a href="/Barrandodger/resonata-eternis/edition/canon.html">Meet Canon</a><a href="/Barrandodger/resonata-eternis/edition/narrations.html">Narration guide</a></div><p style="font-style:italic;color:#d9c59f">Preservation First. Examination Second. Conclusion Last.</p>';
-panel.querySelectorAll(".cpf-label")[1].textContent=group.name;panel.querySelector("h2").textContent=title;panel.querySelector(".cpf-copy").textContent=group.copy;panel.querySelector(".cpf-context").textContent="Page description: "+desc+" The description identifies the published subject; it is not independent verification of the claims or conclusions presented.";
-panel.querySelector(".cpf-small").textContent="Canon is an AI editorial narrator. Canon is not a human witness, legal authority, court, independent investigator or divine voice. Canon explains the material presented here; description is not authentication.";
-const main=document.querySelector("main")||document.querySelector("article")||document.body;const h1=main.querySelector("h1");if(h1&&h1.parentElement)h1.parentElement.insertBefore(panel,h1.nextSibling);else main.insertBefore(panel,main.firstChild);
-const divider=document.createElement("div");divider.id="canon-page-divider";panel.after(divider);
-const tools=document.createElement("div");tools.id="canon-reader-tools";tools.innerHTML='<button class="intro">Canon introduction</button><button class="read">Read page</button><button class="stop">Stop</button>';document.body.appendChild(tools);
-const say=(txt)=>{if(!("speechSynthesis"in window)){panel.querySelector(".cpf-small").textContent="Spoken narration is not supported by this browser. The written commentary remains available.";return;}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang="en-AU";u.rate=.94;u.pitch=.92;window.speechSynthesis.speak(u);};
-const intro=()=>say("Canon. "+title+". "+group.name+". "+group.copy+" "+panel.querySelector(".cpf-context").textContent);
-const read=()=>{const clone=main.cloneNode(true);clone.querySelectorAll("script,style,button,nav,form,#canon-public-face,#canon-reader-tools").forEach(e=>e.remove());say("Canon reads this page. "+(clone.innerText||clone.textContent||"").replace(/\s+/g," ").trim());};
-panel.querySelector(".cpf-intro").onclick=intro;panel.querySelector(".cpf-page").onclick=read;panel.querySelector(".cpf-stop").onclick=()=>window.speechSynthesis?.cancel();tools.querySelector(".intro").onclick=intro;tools.querySelector(".read").onclick=read;tools.querySelector(".stop").onclick=()=>window.speechSynthesis?.cancel();
+/* Canon sitewide editorial narrator — Resonata Eternis edition.
+   Browser speech is generated by the visitor's device; no studio recording is implied. */
+(function () {
+  "use strict";
+  if (window.__resonataCanonLoaded) return;
+  window.__resonataCanonLoaded = true;
+
+  var base = "/Barrandodger/resonata-eternis/edition/";
+  if (!document.querySelector('script[data-canon-enhancements]')) {
+    var enhancements = document.createElement("script");
+    enhancements.src = base + "site-enhancements.js";
+    enhancements.defer = true;
+    enhancements.setAttribute("data-canon-enhancements", "true");
+    document.head.appendChild(enhancements);
+  }
+
+  var file = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+  var titleNode = document.querySelector("main h1, article h1, h1");
+  var title = (titleNode ? titleNode.textContent : document.title).replace(/\s+/g, " ").trim();
+  var descriptionNode = document.querySelector('meta[name="description"]');
+  var description = descriptionNode ? descriptionNode.content : "";
+  var headings = Array.prototype.slice.call(document.querySelectorAll("main h2, article h2, h2"))
+    .map(function (node) { return node.textContent.replace(/\s+/g, " ").trim(); })
+    .filter(Boolean).slice(0, 4);
+
+  var groups = [
+    { test: /gospel|bible|scripture|church|ministry|divine|god-exists|faith|prayer/, name: "Faith, scripture and authored spiritual writing",
+      copy: "This page presents Christian writing, scriptural foundations, ministry material or theological reflection. Canon treats the author's faith and use of scripture as matters of belief and interpretation. Spiritual conviction is not presented as documentary proof of a historical, administrative or legal proposition." },
+    { test: /prophe|revelation|reckoning|declaration|sovereign|eternal-authority|witness-remains/, name: "Prophetic writing and interpretation",
+      copy: "This page contains prophetic, declarative or spiritually framed writing. Readers should distinguish the original text, its date and intended meaning from later interpretation. Any proposed correspondence with events requires careful attention to chronology, specificity, alternative explanations and contrary evidence." },
+    { test: /finding|examination|investigation|accountability|institutional|legal|human-rights|democratic|administrative|mobbing|betrayal|erasure|attrition|procedural|whistleblower|able-point|support|sos|complaint|tribunal|ombudsman/, name: "Documentary examination and public accountability",
+      copy: "This page examines claims, events, institutional processes or documented consequences. A record can establish that a communication, decision or event was recorded; it does not automatically prove every statement within it. Allegations remain distinct from formal findings, and conclusions must stay within the source's actual scope." },
+    { test: /archive|atlas|catalog|register|source|record|verification|completeness|audit|manuscript|publication|workbench|complete-work|gospel-files|prophetic-files|repository/, name: "Archive, publications and source provenance",
+      copy: "This page guides readers through archived records, publications, manuscripts or verification methods. A filename, catalogue entry, repository count or timestamp is a locator or technical record—not, by itself, proof of authenticity, completeness, uniqueness or the truth of a claim. Follow the source link, note its version and inspect the material in context." },
+    { test: /research|philosophy|human-purpose|ai-|ethic|dignity|technology|future|anthropocene/, name: "Research, ethics and human dignity",
+      copy: "This page develops research, philosophical argument or questions about ethics, technology and human dignity. Canon distinguishes the author's argument from empirical results, independently replicated findings and established scholarly consensus. Sources, assumptions and uncertainty should remain visible." },
+    { test: /correspondence|appeal|contact|professional-appeal|humanitarian|submission|petition|letter/, name: "Correspondence and public appeal",
+      copy: "This page records correspondence, requests, submissions or public-facing appeals. An authenticated letter or receipt may establish that a communication was sent or received; it does not establish that the recipient accepted its claims or made the requested determination." },
+    { test: /valuation|commercial|investment|prospectus|business|funding/, name: "Valuation and publication proposal",
+      copy: "This page concerns valuation, commercial presentation or a publication proposal. Figures and projections must be read against their stated basis, assumptions, date and supporting evidence. An estimate is not a realised transaction or independently certified valuation unless that status is documented." },
+    { test: /biograph|profile|about|experience|journey|identity|who-is/, name: "Biography, identity and personal testimony",
+      copy: "This page concerns biography, identity or personal history. Canon distinguishes externally documented qualifications, appointments and events from the author's own account, recollection and interpretation. Where independent corroboration is not supplied, the account is attributed rather than presented as independently established fact." }
+  ];
+
+  var haystack = file + " " + title + " " + description;
+  var group = { name: "Publication guide and editorial context",
+    copy: "This page forms part of the Resonata Eternis edition. Canon identifies its subject, places it within the wider publication and explains what the material can—and cannot—establish. Read the original text and follow its sources before drawing conclusions." };
+  groups.some(function (item) {
+    if (item.test.test(haystack)) { group = item; return true; }
+    return false;
+  });
+
+  var isHome = file === "index.html";
+  var isCanon = file === "canon.html";
+  var isNarrations = file === "narrations.html";
+  var isDedicatedCanonPage = isHome || isCanon || isNarrations;
+
+  var css = document.createElement("style");
+  css.textContent =
+    "#canon-public-face{max-width:1160px;margin:28px auto 38px;padding:clamp(22px,4vw,42px);border:1px solid #b99a62;border-top:3px solid #d4b477;background:linear-gradient(120deg,#182231,#0a0f17 75%);color:#f0e7d5;box-shadow:0 22px 60px #0008;position:relative}" +
+    "#canon-public-face .cpf-label{font:700 10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#d4b477}" +
+    "#canon-public-face h2{font:clamp(25px,3.5vw,38px)/1.15 Georgia,serif;color:#f0dfbd;margin:12px 0}" +
+    "#canon-public-face p{font:16px/1.8 Georgia,serif;max-width:950px;color:#e8dfcf}" +
+    "#canon-public-face .cpf-small{font:12px/1.7 Arial,sans-serif;color:#c7bdad;border-top:1px solid #b99a6244;padding-top:12px}" +
+    "#canon-public-face button,#canon-public-face a,#canon-reader-tools button{display:inline-block;border:1px solid #d4b477;background:#111a26;color:#f0dfbd;padding:11px 14px;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;margin:4px 5px 4px 0}" +
+    "#canon-public-face button:first-child,#canon-reader-tools button:first-child{background:#c5a46a;color:#111}" +
+    "#canon-reader-tools{position:fixed;z-index:9998;right:14px;bottom:14px;display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100vw - 28px);padding:5px;background:#080b12eF;border:1px solid #b99a6277;border-radius:8px;box-shadow:0 8px 28px #0008}" +
+    "#canon-page-divider{height:1px;max-width:1160px;margin:34px auto;background:linear-gradient(90deg,transparent,#d4b477aa,#75434a88,transparent)}" +
+    "@media(max-width:600px){#canon-public-face{margin:16px 10px 26px;padding:20px 17px}#canon-reader-tools{right:7px;bottom:7px;left:7px;justify-content:center;max-width:none}#canon-reader-tools button{padding:10px 11px;font-size:9px}}";
+  document.head.appendChild(css);
+
+  function say(text) {
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+      var note = document.querySelector("#canon-public-face .cpf-small");
+      if (note) note.textContent = "Spoken narration is not supported by this browser. The written Canon commentary remains available.";
+      return;
+    }
+    window.speechSynthesis.cancel();
+    var utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = "en-AU";
+    utterance.rate = 0.94;
+    utterance.pitch = 0.92;
+    window.speechSynthesis.speak(utterance);
+  }
+  function stop() {
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  }
+
+  var panel = null;
+  if (!isDedicatedCanonPage && !document.getElementById("canon-public-face")) {
+    panel = document.createElement("section");
+    panel.id = "canon-public-face";
+    panel.setAttribute("aria-labelledby", "canon-public-title");
+    panel.innerHTML =
+      '<div class="cpf-label">THE WITNESS REMAINS · RESONATA ETERNIS · CANON EDITORIAL</div>' +
+      '<div class="cpf-label cpf-category" style="margin-top:13px"></div>' +
+      '<h2 id="canon-public-title"></h2>' +
+      '<p class="cpf-copy"></p><p class="cpf-context"></p>' +
+      '<p class="cpf-small">Canon is an AI editorial narrator. Canon is not a human witness, lawyer, court, independent investigator or divine authority. This commentary is an editorial guide, not authentication or a finding.</p>' +
+      '<div><button type="button" class="cpf-intro">▶ Hear Canon’s introduction</button>' +
+      '<button type="button" class="cpf-page">▤ Read this page aloud</button>' +
+      '<button type="button" class="cpf-stop">■ Stop</button>' +
+      '<a href="' + base + 'canon.html">Meet Canon</a><a href="' + base + 'narrations.html">Narration guide</a></div>' +
+      '<p style="font-style:italic;color:#d9c59f">Preservation First. Examination Second. Conclusion Last.</p>';
+
+    panel.querySelector(".cpf-category").textContent = group.name;
+    panel.querySelector("h2").textContent = title;
+    panel.querySelector(".cpf-copy").textContent = group.copy;
+    var focus = headings.length ? "The page's own section headings include: " + headings.join("; ") + "." :
+      "Read the page's original text and linked source material in full.";
+    panel.querySelector(".cpf-context").textContent =
+      "Page focus: " + title + ". " + (description ? description + " " : "") + focus +
+      " This description and page structure identify the published subject; they do not independently verify its claims.";
+    var main = document.querySelector("main") || document.querySelector("article") || document.body;
+    var h1 = main.querySelector("h1");
+    if (h1 && h1.parentElement) h1.parentElement.insertBefore(panel, h1.nextSibling);
+    else main.insertBefore(panel, main.firstChild);
+    var divider = document.createElement("div");
+    divider.id = "canon-page-divider";
+    panel.after(divider);
+  }
+
+  var nav = document.querySelector("header nav, .site-head nav, nav");
+  if (nav) {
+    if (!nav.querySelector('a[href*="canon.html"]')) {
+      var canonLink = document.createElement("a");
+      canonLink.href = base + "canon.html";
+      canonLink.textContent = "Meet Canon";
+      nav.appendChild(canonLink);
+    }
+    if (!nav.querySelector('a[href*="narrations.html"]')) {
+      var narrationLink = document.createElement("a");
+      narrationLink.href = base + "narrations.html";
+      narrationLink.textContent = "Narrations";
+      nav.appendChild(narrationLink);
+    }
+  }
+
+  if (!document.getElementById("canon-reader-tools")) {
+    var tools = document.createElement("div");
+    tools.id = "canon-reader-tools";
+    tools.setAttribute("role", "group");
+    tools.setAttribute("aria-label", "Canon narration controls");
+    tools.innerHTML =
+      '<button type="button" class="intro">Canon introduction</button>' +
+      '<button type="button" class="read">Read page</button>' +
+      '<button type="button" class="stop">Stop</button>';
+    document.body.appendChild(tools);
+
+    function introduction() {
+      var text = "Canon. " + title + ". " + group.name + ". " + group.copy + " ";
+      if (description) text += description + " ";
+      if (headings.length) text += "The page includes: " + headings.join("; ") + ". ";
+      text += "Preservation first. Examination second. Conclusion last. Canon is an AI editorial narrator, not a human witness or legal authority.";
+      say(text);
+    }
+    function readPage() {
+      var clone = document.querySelector("main") || document.querySelector("article") || document.body;
+      clone = clone.cloneNode(true);
+      clone.querySelectorAll("script,style,button,nav,form,#canon-public-face,#canon-reader-tools,footer").forEach(function (node) { node.remove(); });
+      say("Canon reads the page. " + (clone.innerText || clone.textContent || "").replace(/\s+/g, " ").trim());
+    }
+    tools.querySelector(".intro").addEventListener("click", introduction);
+    tools.querySelector(".read").addEventListener("click", readPage);
+    tools.querySelector(".stop").addEventListener("click", stop);
+    if (panel) {
+      panel.querySelector(".cpf-intro").addEventListener("click", introduction);
+      panel.querySelector(".cpf-page").addEventListener("click", readPage);
+      panel.querySelector(".cpf-stop").addEventListener("click", stop);
+    }
+  }
 })();
