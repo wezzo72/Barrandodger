@@ -24,6 +24,10 @@
     .filter(Boolean).slice(0, 4);
 
   var groups = [
+    { test: /chronology|timeline/, name: "Chronology and dated documentary sequence",
+      copy: "This chronology brings dated milestones, personal accounts and documentary events into sequence. Readers should distinguish the date an event allegedly occurred from the date a record was created, received or later described. A chronological sequence can reveal context and gaps, but does not by itself prove causation, coordination or the truth of every recorded allegation." },
+    { test: /evidence|source-register|source-record|documentary-record|forensic-verification|archive-completeness/, name: "Evidence register and source provenance",
+      copy: "This page is a documentary finding aid or source examination. An indexed path, filename, hash, receipt or official letter can establish a limited fact about a file or communication; it does not automatically authenticate the document's contents or prove the claims it contains. Examine the original item, issuer, date, complete context, version history and any contrary or superseding record before drawing a substantive conclusion." },
     { test: /gospel|bible|scripture|church|ministry|divine|god-exists|faith|prayer/, name: "Faith, scripture and authored spiritual writing",
       copy: "This page presents Christian writing, scriptural foundations, ministry material or theological reflection. Canon treats the author's faith and use of scripture as matters of belief and interpretation. Spiritual conviction is not presented as documentary proof of a historical, administrative or legal proposition." },
     { test: /prophe|revelation|reckoning|declaration|sovereign|eternal-authority|witness-remains/, name: "Prophetic writing and interpretation",
