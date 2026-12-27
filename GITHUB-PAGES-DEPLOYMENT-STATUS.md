@@ -138,3 +138,28 @@ The content is committed and the master CSV is present in the branch. The public
 - GitHub's underlying platform annotation was not exposed by the connected interface, so the precise reason for this run's failure remains unconfirmed.
 - The latest documentation-only branch head is separate from the website-content commit; it does not change the website artifact.
 - Public deployment is not confirmed. The source changes and CSV are committed, but this run did not publish them.
+
+
+## Documentary register pagination and downloadable master inventory — 27 December 2026
+
+The existing documentary evidence inventory contains 4,281 PDF source-path records. The previous evidence page rendered only the first 200 matches and had no pagination. This limitation has been corrected on the existing branch:
+
+- Evidence register now paginates through the full matching inventory in 50-record pages.
+- Search and existing classification filters remain available.
+- Original source-file links are shown directly for each inventory row.
+- Summary counts now distinguish indexed source paths from distinct content hashes.
+- Current inventory: 4,281 paths; 3,878 distinct SHA values; 403 repeated-hash paths beyond the first occurrence.
+- A downloadable CSV master register has been created at `resonata-eternis/edition/data/evidence-master-register.csv`, with 4,281 data rows and provenance fields (title, path, size, SHA, source repository, classification, status and original URL).
+- The Evidence Register page links to both the CSV and source JSON.
+- Homepage publication summary updated from 424 to 438 catalogue entries and now links directly to the documentary register.
+
+Latest homepage commit: `63c0a42222f8472b868eea87803d10d4b7b9ac94`.
+Latest branch head: `63c0a42222f8472b868eea87803d10d4b7b9ac94`.
+
+Verification performed against the committed branch:
+- Evidence inventory CSV re-fetched and checked: 4,281 data rows.
+- Evidence page contains the CSV download link and pagination controls.
+- Evidence JavaScript uses 50-record pages.
+- Homepage contains the revised 438-entry catalogue total and evidence-register link.
+
+Deployment remains blocked. The most recent completed Pages run before the homepage update was `52082371538`, which failed in the build job; deployment was not performed. Job logs again returned `BlobNotFound` and the steps endpoint returned an empty list. The precise platform-level cause remains unavailable through the connected GitHub interface. The public Pages homepage has not been confirmed to contain these latest branch changes.
