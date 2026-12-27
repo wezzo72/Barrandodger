@@ -30,3 +30,23 @@
     padding:9px 11px;
   }
 }
+
+/* Editorial navigation and reading improvements */
+.navlinks{gap:8px;align-items:flex-start;justify-content:flex-end}
+.nav-group{position:relative;flex:0 0 auto}
+.nav-group>summary{list-style:none;cursor:pointer;border:1px solid var(--line);padding:10px 12px;color:var(--gold2);font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.nav-group>summary::-webkit-details-marker{display:none}
+.nav-group>summary:after{content:"  +";color:var(--gold)}
+.nav-group[open]>summary:after{content:"  −"}
+.nav-group-panel{position:absolute;top:calc(100% + 7px);right:0;z-index:50;display:grid;gap:2px;min-width:230px;max-width:min(340px,85vw);max-height:min(70vh,520px);overflow:auto;padding:9px;background:#0c121c;border:1px solid var(--line);box-shadow:0 18px 42px #000b}
+.nav-group-panel a{display:block;padding:10px 12px;border-bottom:1px solid #ffffff12;white-space:normal;line-height:1.4}
+.nav-group-panel a[aria-current=page]{color:var(--gold2);background:#c5a46a18}
+.skip-link{position:fixed;z-index:1000;left:12px;top:12px;transform:translateY(-160%);background:var(--gold2);color:#111;padding:10px 14px;font:700 13px Arial,sans-serif}
+.skip-link:focus{transform:translateY(0)}
+.declaration-full-text{max-width:900px;margin:28px auto 0;border:1px solid #c9a85f66;background:#ffffff08}
+.declaration-full-text>summary{cursor:pointer;padding:16px 20px;color:#f3d993;font:700 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.declaration-full-text[open]>summary{border-bottom:1px solid #c9a85f55}
+.declaration-full-text .declaration-body{padding:24px}
+@media(max-width:900px){.nav{align-items:stretch;flex-direction:column;padding:14px 0}.navlinks{display:flex;flex-wrap:wrap;justify-content:flex-start}.nav-group-panel{left:0;right:auto}}
+@media(max-width:600px){.navlinks{display:flex;flex-wrap:wrap;gap:7px}.nav-group>summary{font-size:9px;padding:9px 10px}.nav-group-panel{position:static;max-width:100%;width:100%;max-height:48vh;box-shadow:none;margin-top:5px}.nav-group{flex:1 1 auto}.declaration-full-text .declaration-body{padding:18px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
