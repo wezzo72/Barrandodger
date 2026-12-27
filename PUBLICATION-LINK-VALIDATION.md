@@ -98,3 +98,11 @@ The separate Resonata Eternis Publication Library now indexes the complete 423-r
 - Local href/src checks: homepage 77 references, Reading Room 29, Complete Archive Gateway 47, Publication Library 41; zero missing local targets in each page.
 
 The 423 source-repository records and the additional foundational work are separate populations. The total of 424 reader records must not be described as 424 books from the dedicated books repository.
+
+
+## Grok source-route map validation
+
+- The reconstructed Grok source-route map identifies 52 named destinations from the live homepage navigation.
+- The map contains 63 href/src references; all local references resolve against the committed Pages-branch tree (zero missing local targets).
+- The Complete Library & Archive Gateway links to the 52-route map and to the separate 29-page emergency capture directory.
+- The route map preserves original Grok URLs where a local page-body capture is not available. This is a route index, not a claim that all 52 page bodies have been captured byte-for-byte.
