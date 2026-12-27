@@ -69,7 +69,7 @@ jobs:
           for page in root.rglob("*.html"):
               content = page.read_text(encoding="utf-8")
               if tag not in content and "</body>" in content:
-                  content = content.replace("</body>", tag + "\\n</body>")
+                  content = content.replace("</body>", tag + "\n</body>")
                   page.write_text(content, encoding="utf-8")
                   changed += 1
           print(f"Canon guide injected into {changed} HTML pages")
