@@ -15,6 +15,13 @@
     ['Independent Examination','independent-examination.html'],['Contact','contact.html']
   ];
   const clean = value => (value || '').replace(/\s+/g, ' ').trim();
+  const ensureStyles = () => {
+    if (document.querySelector('link[href$="site-enhancements.css"]')) return;
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = '/Barrandodger/resonata-eternis/edition/site-enhancements.css';
+    document.head.appendChild(link);
+  };
   const buildGroups = nav => {
     if (!nav || nav.dataset.grouped === 'true') return;
     const anchors = [...nav.querySelectorAll(':scope > a')];
@@ -67,6 +74,7 @@
     buildGroups(nav);
   };
   const run = () => {
+    ensureStyles();
     ensureNavigation();
     const main = document.querySelector('main, [role="main"], article');
     if (main && !main.id) main.id = 'main-content';
