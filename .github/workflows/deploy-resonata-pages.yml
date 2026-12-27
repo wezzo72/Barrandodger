@@ -40,14 +40,14 @@ jobs:
             /archive-index.html
             /archive-index.json
             /COMPLETE-SITE-INDEX.html
-            /preservation-portal-original.html
+            /index-before-humanitarian-redesign-2026-12-27.html
             /resonata-eternis/edition/**
           sparse-checkout-cone-mode: false
 
       - name: Preserve the existing public URL path
         run: |
           mkdir -p _site/resonata-eternis/edition
-          cp index.html library.html archive-index.html archive-index.json COMPLETE-SITE-INDEX.html preservation-portal-original.html _site/
+          cp index.html library.html archive-index.html archive-index.json COMPLETE-SITE-INDEX.html index-before-humanitarian-redesign-2026-12-27.html _site/
           cp -a resonata-eternis/edition/. _site/resonata-eternis/edition/
           touch _site/.nojekyll
 
