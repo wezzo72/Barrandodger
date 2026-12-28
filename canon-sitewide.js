@@ -1,5 +1,5 @@
 /* CANON — sitewide impartial AI editorial narrator for The Witness Remains.
-   Full-site rollout trigger: 2026-12-28.
+   Full-site rollout trigger: 2026-12-28. Workflow is present on both the default and publishing branches.
    Commentary is AI-generated editorial guidance, not independent verification.
    Speech uses the visitor's browser/device; it is not a studio recording. */
 (function () {
