@@ -40,7 +40,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s index.html
-          test -s .nojekyll
+          test -f .nojekyll
           test -s gods-witness-remains/reconstructed/index.html
           test -s gods-witness-remains/reconstructed/book-store.html
           test -s gods-witness-remains/reconstructed/complete-works-library.html
