@@ -45,6 +45,18 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <p class="muted">These are repository and deployment checks. They do not establish that every destination responds in a live browser, that every document opens, or that every page has passed substantive editorial examination.</p>
 </section>
 <section class="panel">
+<div class="status">Interactive archive data check · 28 December 2026</div>
+<h2>Catalogue count discrepancy corrected</h2>
+<p>The underlying JSON data files used by the Evidence Register, Complete Works Library, Gospel Library and Prophetic Library were retrieved and parsed from the publishing branch. This checks that the data assets exist and are structurally readable; it does not authenticate every source file or establish that every reader destination works in a browser.</p>
+<ul>
+<li><strong>Evidence inventory:</strong> 4,281 records. Each record in the checked data file had a title, source path, URL and repository hash field. The file contains 3,878 distinct hash values; repeated hash values identify shared content fingerprints across paths, not a finding that every repeated path should be deleted.</li>
+<li><strong>Complete Works catalogue:</strong> 391 records — 365 non-stub records and 26 stub records. The displayed metadata previously reported 364 non-stub records, although the catalogue contained 365. The metadata has been corrected to 365 so the figures reconcile: 365 + 26 = 391.</li>
+<li><strong>Manuscript content-audit register:</strong> 265 records — 30 marked content-inspected, 55 partially inspected and 180 metadata-inspected only. These are the register's recorded inspection states, not independent authentication of the manuscripts.</li>
+<li><strong>Gospel and Prophetic catalogue folders:</strong> 157 Gospel records and 234 Prophetic records in the 391-record Complete Works catalogue.</li>
+</ul>
+<p class="muted">The correction changes only the catalogue's summary count. It does not remove or rewrite any catalogue entry, manuscript, PDF, EPUB or source record. The 180 metadata-only and 55 partially inspected records remain clearly distinguished from the 30 records marked content-inspected.</p>
+</section>
+<section class="panel">
 <div class="status">Latest maintenance · 28 December 2026</div>
 <h2>Changes recorded</h2>
 <ul>
