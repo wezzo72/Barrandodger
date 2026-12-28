@@ -73,7 +73,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <ul>
 <li>370 local link and asset references across seven important entry pages were compared with the current repository file inventory; no missing internal destinations were found in that sample.</li>
 <li>The Narrations library contains 65 entries. All 38 entries with direct page links were checked against the repository inventory; the obsolete Able Point destination was corrected.</li>
-<li>Five core JavaScript files passed syntax checks after the corrections.</li>
+<li>The shared Canon script and all 20 JavaScript files in the Resonata Eternis edition passed syntax parsing after the publication-reader defect was repaired.</li>
 <li>The sitemap contains 324 unique entries, with no duplicate URLs, and its listed paths were compared with the repository inventory.</li>
 <li>The current Resonata Eternis edition inventory contains 112 HTML pages. The shared Canon script reference was checked across the edition pages.</li>
 </ul>
@@ -89,6 +89,8 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <li><strong>Combined result:</strong> 327 of 327 in-scope HTML pages contain the expected Canon integration reference. This is a source-level integration audit, not a claim that all 327 pages have passed individual live-browser, screen-reader or speech-playback tests.</li>
 <li><strong>Preservation boundary:</strong> historical mirror pages, rendered source captures, source-sweep material, the legacy homepage snapshot and the tabs template remain outside the shared insertion scope, as specified by the integration policy.</li>
 <li><strong>Edition homepage cleanup:</strong> three stray literal backslash-n sequences that appeared as text in the edition homepage source were removed in commit <a href="https://github.com/wezzo72/Barrandodger/commit/7140f55d9cd92705340d075b8d98e253e007a0b6">7140f55</a>. Its deployment is checked separately from the earlier successful publication.</li>
+<li><strong>Canon profile cleanup:</strong> one stray escaped newline was removed from <code>canon.html</code> in commit <a href="https://github.com/wezzo72/Barrandodger/commit/68eb2df7befd31b0019bc29e903c09fa36249ed2">68eb2df</a>.</li>
+<li><strong>Shared Canon narration status styling:</strong> corrected the status selector in commit <a href="https://github.com/wezzo72/Barrandodger/commit/94b250bbb89192a40e98b510536ed2d5a5d2c6f4">94b250b</a>.</li>
 <li><strong>Edition reader repair:</strong> two stray literal backslash-n sequences in <code>publication.js</code> caused a JavaScript parse error. They were removed in commit <a href="https://github.com/wezzo72/Barrandodger/commit/c30f1c98f9833e078b33a93c1231b78108c6b2f9">c30f1c9</a>; the corrected script parses successfully.</li>
 <li><strong>Canon profile cleanup:</strong> one stray escaped newline was removed from <code>canon.html</code> in commit <a href="https://github.com/wezzo72/Barrandodger/commit/68eb2df7befd31b0019bc29e903c09fa36249ed2">68eb2df</a>.</li>
 <li><strong>JavaScript syntax audit:</strong> the shared Canon script and all 20 JavaScript files in the Resonata Eternis edition were parsed. The identified publication-reader syntax defect was repaired; the checked scripts now parse successfully.</li>
