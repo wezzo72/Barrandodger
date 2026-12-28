@@ -52,6 +52,11 @@ jobs:
           mkdir -p _site
           git archive HEAD | tar --exclude=.github -x -C _site
           touch _site/.nojekyll
+          test -s canon-sitewide.js
+          test -s scripts/integrate-canon.js
+          cp canon-sitewide.js _site/canon-sitewide.js
+          node scripts/integrate-canon.js _site | tee /tmp/canon-integration-summary.json
+          cat /tmp/canon-integration-summary.json >> "$GITHUB_STEP_SUMMARY"
           FILE_COUNT="$(find _site -type f | wc -l | tr -d ' ')"
           BYTE_COUNT="$(du -sb _site | cut -f1)"
           test "$BYTE_COUNT" -le 1000000000
