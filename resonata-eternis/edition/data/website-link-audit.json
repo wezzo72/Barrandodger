@@ -138,6 +138,36 @@
       "Test six end-to-end reader journeys in browsers",
       "Open and integrity-check PDFs and EPUBs",
       "Test responsive layouts, keyboard access, screen readers and browser speech on real devices"
-    ]
+    ],
+    "data_asset_checks": {
+      "checked": "2026-12-28",
+      "evidence_inventory": {
+        "records": 4281,
+        "records_with_title_path_url_and_hash": 4281,
+        "distinct_repository_hashes": 3878,
+        "qualification": "Repeated hashes indicate matching content fingerprints across inventory paths; they do not by themselves justify deletion."
+      },
+      "complete_works_catalogue": {
+        "records": 391,
+        "gospel_records": 157,
+        "prophetic_records": 234,
+        "non_stub_records": 365,
+        "stub_records": 26,
+        "correction": {
+          "previous_non_stub_count": 364,
+          "corrected_non_stub_count": 365,
+          "commit": "27ebb4deee155c2d783779159439ee987babfe88"
+        }
+      },
+      "manuscript_content_audit": {
+        "records": 265,
+        "content_inspected": 30,
+        "partially_inspected": 55,
+        "metadata_inspected_only": 180,
+        "qualification": "Inspection states are those recorded in the source audit register, not independent authentication."
+      },
+      "qualification": "JSON data assets were retrieved and parsed from the publishing branch. This does not prove live browser loading, every destination, or source authenticity."
+    },
+    "publication_integrity_register_commit": "8ff743d8c22021dd7b4c6ea41def6bc234a61e4d"
   }
 }
