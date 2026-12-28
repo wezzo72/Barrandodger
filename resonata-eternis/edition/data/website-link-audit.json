@@ -350,6 +350,16 @@
       "browser_speech_playback": "not tested",
       "pdf_epub_integrity": "not tested",
       "external_http_and_script_generated_links": "not fully tested"
+    },
+    "catalogue_boundaries": {
+      "publication_catalogue_entries": 438,
+      "primary_records": 424,
+      "additional_supplemental_records": 14,
+      "epub_editions": 417,
+      "complete_works_source_paths": 391,
+      "unique_content_records": 390,
+      "duplicate_content_pairs": 1,
+      "qualification": "Distinct catalogue scopes; counts are not interchangeable."
     }
   },
   "latest_canon_coverage_audit": {
