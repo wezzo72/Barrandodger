@@ -184,7 +184,7 @@
       "source_audit_commit": "1a6dd02da130f2dc7c549fe393f29413ef590490",
       "qualification": "Every in-scope HTML file contains the expected Canon script reference. This is source-level coverage, not live browser or substantive evidence verification."
     },
-    "qualification": "Source-level repository checks only; live HTTP, external-link, script-generated, PDF/EPUB and real-device tests remain outstanding.",
+    "qualification": "The 69a2 publication succeeded. The remaining S48 PDF is not present in either repository branch; no substitute was inserted.",
     "latest_audit_record_commit": "0b20a2d85ac4f2937cdcd299348fc86e21a7f326",
     "edition_local_link_audit": {
       "pages": 112,
@@ -197,6 +197,19 @@
       "entries": 65,
       "direct_page_links": 38,
       "missing": 0
+    },
+    "main_site_navigation_audit": {
+      "pages_scanned": 192,
+      "root_html_pages_restored": 17,
+      "sha256_register_links_repaired": 1631,
+      "remaining_unresolved_source_links": 1
+    },
+    "latest_publication_commit": "69a2c1b6f17b0c12e7761d587df3f72d18875288",
+    "latest_publication_run": {
+      "id": 52247696344,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52247696344"
     }
   },
   "canon_coverage_audit": {
@@ -249,5 +262,29 @@
       "missing_page_destinations": 0
     },
     "qualification": "Repository-path existence checks only. Does not test external HTTP responses, script-generated destinations, fragment targets, PDF/EPUB rendering or browser/device behavior."
+  },
+  "main_site_navigation_audit": {
+    "checked": "2026-12-28",
+    "visitor_facing_html_pages_scanned": 192,
+    "preserved_snapshot_pages_excluded": 23,
+    "restored_original_root_html_pages": 17,
+    "supporting_assets_restored": [
+      "prophecy-7-october-2026.js",
+      "tabs/prophecy-7-october-2026.js",
+      "assets/standalone-nav.js",
+      "assets/style.css"
+    ],
+    "sha256_register": {
+      "local_references_absent_from_pages_branch": 1632,
+      "rerouted_to_exact_main_branch_or_direct_pdf_sources": 1631,
+      "unresolved": 1,
+      "unresolved_source": "myaidrive-pdfs/Evidence/Re S48 Unscheduled Plan Review MICHAEL DAVID FORBES 430771674 Pl James SECUNOFFICIAL.pdf"
+    },
+    "targeted_post_repair_check": {
+      "high_priority_pages": 40,
+      "unresolved_local_destinations": 1,
+      "remaining_item": "The S48 plan-review PDF above."
+    },
+    "qualification": "Source-level link/path review only. The 23 preserved bulk-import/reconstructed snapshots retain their original root-relative structure. External HTTP responses, generated links, fragment targets, document rendering and real-device accessibility remain unverified."
   }
 }
