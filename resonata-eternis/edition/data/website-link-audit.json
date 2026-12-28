@@ -184,7 +184,20 @@
       "source_audit_commit": "1a6dd02da130f2dc7c549fe393f29413ef590490",
       "qualification": "Every in-scope HTML file contains the expected Canon script reference. This is source-level coverage, not live browser or substantive evidence verification."
     },
-    "qualification": "Successful Pages deployment and complete source-level Canon script-reference coverage do not constitute a complete browser, accessibility, live-link or source-document verification."
+    "qualification": "Source-level repository checks only; live HTTP, external-link, script-generated, PDF/EPUB and real-device tests remain outstanding.",
+    "latest_audit_record_commit": "0b20a2d85ac4f2937cdcd299348fc86e21a7f326",
+    "edition_local_link_audit": {
+      "pages": 112,
+      "initial_broken_references": 32,
+      "repairs": 32,
+      "affected_pages_rechecked": 9,
+      "remaining_unresolved_local_destinations": 0
+    },
+    "narration_route_check": {
+      "entries": 65,
+      "direct_page_links": 38,
+      "missing": 0
+    }
   },
   "canon_coverage_audit": {
     "checked": "2026-12-28",
@@ -209,5 +222,32 @@
     "qualification": "Direct source inspection of every HTML page in the two defined publication sets. Confirms script-reference presence and path form only; does not prove runtime execution, page-specific commentary quality, live link resolution, browser playback, accessibility, or full document integrity.",
     "exclusions": "Historical snapshots, preserved rendered source material, source captures and template files are not included in the visitor-facing integration totals."
   },
-  "publication_integrity_register_commit": "1cb5fb07ac72592ffa186faaa38d0e7812ce818c"
+  "publication_integrity_register_commit": "1cb5fb07ac72592ffa186faaa38d0e7812ce818c",
+  "edition_local_link_audit": {
+    "checked": "2026-12-28",
+    "html_pages_checked": 112,
+    "static_attributes": [
+      "href",
+      "src",
+      "poster",
+      "data-src"
+    ],
+    "initial_unresolved_references": 32,
+    "affected_pages": 9,
+    "repairs": "All 32 unresolved local references on nine pages were repaired. Links to source files absent from gh-pages now point to the exact matching preserved files on the main branch; internal publication links now point to existing pages.",
+    "post_repair_recheck": {
+      "affected_pages_checked": 9,
+      "unresolved_local_destinations": 0
+    },
+    "other_pages_initial_check": {
+      "pages": 103,
+      "unresolved_local_destinations": 0
+    },
+    "narrations": {
+      "entries": 65,
+      "direct_page_links": 38,
+      "missing_page_destinations": 0
+    },
+    "qualification": "Repository-path existence checks only. Does not test external HTTP responses, script-generated destinations, fragment targets, PDF/EPUB rendering or browser/device behavior."
+  }
 }
