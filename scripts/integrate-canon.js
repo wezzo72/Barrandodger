@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 "use strict";
 /*
- * Canon integration for the published visitor-facing website.
+ * Canon integration for the published visitor-facing website (build v2).
  * This script runs against the assembled _site artifact, not the source tree.
  * It therefore adds the narrator to the deployed visitor copy without
  * rewriting historical source HTML, original mirror files or repository records.
