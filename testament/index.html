@@ -56,21 +56,24 @@ a{color:#e6c98e}a:hover{color:#fff}.actions{display:flex;gap:12px;flex-wrap:wrap
 (async()=>{
  const total=13,root='./source-text-part-';
  const out=document.getElementById('manuscript'),status=document.getElementById('status'),list=document.getElementById('parts');
+ const names=[];
+ for(let i=1;i<=total;i++){
+  const name=root+String(i).padStart(3,'0')+'.txt';names.push(name);
+  const li=document.createElement('li'),a=document.createElement('a');
+  a.href=name;a.textContent='Open source-text segment '+String(i).padStart(3,'0');
+  li.appendChild(a);list.appendChild(li);
+ }
  try{
   const pieces=[];
-  for(let i=1;i<=total;i++){
-   const name=root+String(i).padStart(3,'0')+'.txt';
-   const response=await fetch(name);
-   if(!response.ok)throw new Error('Unable to load source segment '+i+' ('+response.status+').');
-   const value=await response.text();pieces.push(value);
-   const li=document.createElement('li'),a=document.createElement('a');
-   a.href=name;a.textContent='Open source-text segment '+String(i).padStart(3,'0');
-   li.appendChild(a);list.appendChild(li);
-   status.textContent='Loaded '+i+' of '+total+' source segments…';
+  for(let i=0;i<total;i++){
+   const response=await fetch(names[i]);
+   if(!response.ok)throw new Error('Unable to load source segment '+(i+1)+' ('+response.status+').');
+   pieces.push(await response.text());
+   status.textContent='Loaded '+(i+1)+' of '+total+' source segments…';
   }
   out.textContent=pieces.join('\n');
-  status.textContent='Complete source text loaded: all thirteen segments, in order.';
- }catch(error){status.textContent='The full reader could not load: '+error.message+' Use the individual source-segment links below.';}
+  status.textContent='Complete source text loaded: all thirteen segments, in original sequence. Individual source links remain available below.';
+ }catch(error){status.textContent='The combined reader could not load: '+error.message+' The thirteen individual source links below remain available.';}
 })();
 </script>
 <script src="../canon-sitewide.js" defer></script>
