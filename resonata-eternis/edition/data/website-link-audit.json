@@ -98,5 +98,46 @@
     "Test all 4,281 evidence inventory records for source availability and correct description routing",
     "Test six full reader journeys in a browser",
     "Test responsive layout and actual live Pages deployment"
-  ]
+  ],
+  "latest_checkpoint": {
+    "date": "2026-12-28",
+    "publication_commit": "054b913024f7e5d259461e09bbde37f07977129",
+    "github_pages_deployment": {
+      "run_id": 52219169639,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52219169639"
+    },
+    "homepage_change": "Added a public How to examine the archive section linking to the Website Link Audit, Sitewide Evidence Audit, Evidence Register and Source Register.",
+    "current_edition_inventory": {
+      "html_pages": 112,
+      "qualification": "Repository inventory count; not proof of substantive verification."
+    },
+    "focused_navigation_sample": {
+      "pages": 7,
+      "local_link_and_asset_references": 370,
+      "missing_internal_destinations_in_sample": 0,
+      "qualification": "Source-level path-existence check against the repository tree; not a live HTTP, external-link, PDF/EPUB, browser, or full-site test."
+    },
+    "narration_sample": {
+      "entries": 65,
+      "direct_page_links_checked": 38,
+      "qualification": "Repository-path check only; not end-to-end browser playback testing."
+    },
+    "canon_automation": {
+      "workflow_run_id": 52219171882,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52219171882",
+      "note": "The separate automated Canon integration workflow failed. The failure cause has not been established from the available run logs and remains under investigation. This does not reverse the successful GitHub Pages deployment."
+    },
+    "outstanding": [
+      "Obtain and diagnose the Canon integration workflow failure",
+      "Complete a live HTTP crawl of local and external links",
+      "Inspect all 112 edition pages and all script-generated destinations",
+      "Test six end-to-end reader journeys in browsers",
+      "Open and integrity-check PDFs and EPUBs",
+      "Test responsive layouts, keyboard access, screen readers and browser speech on real devices"
+    ]
+  }
 }
