@@ -27,7 +27,8 @@ const includedDirectories = [
   "tabs/",
   "the-witness-remains-ministry/",
   "gods-witness-remains/",
-  "evidence/"
+  "evidence/",
+  "ai-essays/"
 ];
 const scriptTag = '<script src="/Barrandodger/canon-sitewide.js" defer></script>';
 let scanned = 0, changed = 0, alreadyIntegrated = 0, preserved = 0;
@@ -44,7 +45,7 @@ function walk(dir) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       const relDir = path.relative(root, full).split(path.sep).join("/") + "/";
-      if (relDir === "tabs/" || relDir === "the-witness-remains-ministry/" || relDir === "gods-witness-remains/" || relDir === "evidence/") {
+      if (relDir === "tabs/" || relDir === "the-witness-remains-ministry/" || relDir === "gods-witness-remains/" || relDir === "evidence/" || relDir === "ai-essays/") {
         walk(full);
       }
     } else if (entry.isFile() && /\.html?$/i.test(entry.name)) {
