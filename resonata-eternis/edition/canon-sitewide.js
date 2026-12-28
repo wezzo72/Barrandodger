@@ -4,6 +4,14 @@
   "use strict";
   if (window.__resonataCanonLoaded) return;
   window.__resonataCanonLoaded = true;
+  // Install one shared page-view counter on every page using Canon; preserved snapshots are untouched.
+  if (!document.querySelector('script[src*="global-visitor-counter.js"]')) {
+    var counterScript = document.createElement("script");
+    counterScript.src = "/Barrandodger/resonata-eternis/edition/global-visitor-counter.js";
+    counterScript.async = false;
+    (document.head || document.documentElement).appendChild(counterScript);
+  }
+
 
   var base = "/Barrandodger/resonata-eternis/edition/";
   if (!document.querySelector('script[data-canon-enhancements]')) {
