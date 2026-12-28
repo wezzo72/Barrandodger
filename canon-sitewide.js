@@ -6,6 +6,14 @@
   "use strict";
   if (window.__witnessRemainsCanonLoaded) return;
   window.__witnessRemainsCanonLoaded = true;
+  // Install one shared page-view counter on every page using Canon; preserved snapshots are untouched.
+  if (!document.querySelector('script[src*="global-visitor-counter.js"]')) {
+    var counterScript = document.createElement("script");
+    counterScript.src = "/Barrandodger/resonata-eternis/edition/global-visitor-counter.js";
+    counterScript.async = false;
+    (document.head || document.documentElement).appendChild(counterScript);
+  }
+
 
   var INTRO = "I am Canon. I am the impartial AI editorial narrator and guide to The Witness Remains. My purpose is to help readers navigate the documentary record, publications, correspondence, research, testimony, historical material and spiritual writings assembled within this archive. I distinguish what a document records from what its author alleges, what a witness remembers, what an analyst infers, what an official body has determined and what remains unresolved. I do not rewrite original evidence, manufacture conclusions or present allegations as established facts. I do not claim to be a human witness, lawyer, court, independent investigator or divine authority. I preserve context, identify uncertainty, explain the available evidence and allow readers to examine the original material themselves. Preservation first. Examination second. Conclusion last. Time is the witness. Truth is the judge.";
   var path = location.pathname.toLowerCase();
