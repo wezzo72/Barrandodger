@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const root = process.cwd();
+// Full-site Canon rollout enabled 2026-12-28.\nconst root = process.cwd();
 const excluded = new Set(["index-before-humanitarian-redesign-2026-12-27.html"]);
 let scanned = 0, changed = 0, skipped = 0;
 function walk(dir) {
