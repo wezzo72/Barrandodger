@@ -1,14 +1,13 @@
 name: Integrate Canon across the complete site
 'on':
   push:
-    branches:
-      - gh-pages
-      - main
+    branches: [gh-pages]
     paths:
-      - '*.html'
       - '**/*.html'
+      - '*.html'
       - 'canon-sitewide.js'
       - 'scripts/integrate-canon.js'
+      - '.github/workflows/integrate-canon-sitewide.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,36 +18,24 @@ jobs:
   integrate:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out published site
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: gh-pages
-          fetch-depth: 0
-          persist-credentials: true
           token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Diagnose publishing environment
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Integrate Canon across HTML pages
+        run: node scripts/integrate-canon.js
+      - name: Commit updated pages
         run: |
-          set -euxo pipefail
-          git status --short
-          git branch --show-current
-          test -f scripts/integrate-canon.js
-          test -f canon-sitewide.js
-          node --version
-      - name: Integrate Canon into every remaining HTML page
-        run: |
-          set -euxo pipefail
-          node --check scripts/integrate-canon.js
-          node scripts/integrate-canon.js
-          git status --short
-      - name: Commit and publish the integration
-        run: |
-          set -euxo pipefail
-          if git diff --quiet; then
-            echo "All eligible HTML pages already load Canon."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- '*.html'
-          git commit -m "Integrate Canon impartial AI narrator across the complete site"
-          git push origin HEAD:gh-pages
+          git add -u
+          if git diff --cached --quiet; then
+            echo "No HTML changes were needed."
+          else
+            git commit -m "Integrate Canon impartial AI narrator across the complete site"
+            git push origin HEAD:gh-pages
+          fi
