@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The complete source-text edition of The Witness Remains — The Great Reckoning — The Testament of Barran Resonance Dodger — Resonata Eternis.">
+<title>The Testament — The Witness Remains</title>
+<style>
+:root{color-scheme:dark;--bg:#101015;--panel:#191922;--ink:#f2eee5;--muted:#b9b3a8;--gold:#c9a86a;--line:#49413a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,serif}
+header,main,footer{max-width:1100px;margin:auto;padding:26px 22px}
+header{border-bottom:1px solid var(--line)}.eyebrow{color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font:12px/1.5 system-ui,sans-serif}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:.4em 0}h2{font-size:1.25rem;color:var(--gold)}
+p,li{max-width:85ch}.muted{color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;margin:20px 0}
+a{color:#e6c98e}a:hover{color:#fff}.actions{display:flex;gap:12px;flex-wrap:wrap}.actions a{border:1px solid var(--gold);border-radius:6px;padding:9px 13px;text-decoration:none;font:14px system-ui,sans-serif}
+#manuscript{white-space:pre-wrap;overflow-wrap:anywhere;background:#f8f5ed;color:#211f1b;border-radius:8px;padding:clamp(16px,4vw,34px);font:16px/1.65 Georgia,serif;min-height:300px}
+#status{color:var(--muted);font:14px system-ui,sans-serif}footer{border-top:1px solid var(--line);color:var(--muted);font:13px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">The Witness Remains · Primary source publication</div>
+<h1>THE WITNESS REMAINS — THE GREAT RECKONING</h1>
+<h2>THE TESTAMENT OF BARRAN RESONANCE DODGER — RESONATA ETERNIS</h2>
+<p class="muted">A Holy Reckoning · Long-form documentary, humanitarian, personal, philosophical and prophetic testimony.</p>
+<div class="actions"><a href="../index.html">Main website</a><a href="#source-text">Read the complete text</a></div>
+</header>
+<main>
+<section class="panel">
+<h2>Publication and preservation note</h2>
+<p>This page presents the uploaded source-text manuscript in its original sequence. The source text is stored in thirteen consecutive plain-text segments because of repository file-size and publishing constraints. The reader below joins those segments in order; each segment is also available as a separate source file.</p>
+<p class="muted">The manuscript's own opening includes its academic abstract, book blurb, introduction, methodological and ethical foundation, governing declaration, and the continuing manuscript. The text is presented as the author's work. Allegations, testimony, official records, inference and theological interpretation retain the distinctions stated in the manuscript.</p>
+<p><strong>Preservation principle:</strong> PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.</p>
+</section>
+<section id="source-text">
+<h2>Complete source text</h2>
+<p id="status">Loading the thirteen source segments…</p>
+<pre id="manuscript" aria-live="polite"></pre>
+</section>
+<section class="panel">
+<h2>Original PDF companion</h2>
+<p>The separately uploaded <em>Christmas Day 2026.pdf</em> is a 257-page PDF containing the canonical afternoon statement and supporting documentary material. Its original binary PDF has not yet been mirrored into this GitHub branch, so this page does not pretend that a PDF download is available. The PDF remains attached in this conversation; its website publication requires a binary-file transfer rather than a text conversion.</p>
+</section>
+<section class="panel">
+<h2>Individual source segments</h2>
+<ol id="parts"></ol>
+</section>
+</main>
+<footer><p>THE WITNESS REMAINS · Barran Dodger · Barran Resonance Dodger — Resonata Eternis</p><p>Canon is an editorial guide, not a human witness, lawyer, court, independent investigator or divine authority.</p></footer>
+<script>
+(async()=>{
+ const total=13,root='./source-text-part-';
+ const out=document.getElementById('manuscript'),status=document.getElementById('status'),list=document.getElementById('parts');
+ try{
+  const pieces=[];
+  for(let i=1;i<=total;i++){
+   const name=root+String(i).padStart(3,'0')+'.txt';
+   const response=await fetch(name);
+   if(!response.ok)throw new Error('Unable to load source segment '+i+' ('+response.status+').');
+   const value=await response.text();pieces.push(value);
+   const li=document.createElement('li'),a=document.createElement('a');
+   a.href=name;a.textContent='Open source-text segment '+String(i).padStart(3,'0');
+   li.appendChild(a);list.appendChild(li);
+   status.textContent='Loaded '+i+' of '+total+' source segments…';
+  }
+  out.textContent=pieces.join('');
+  status.textContent='Complete source text loaded: all thirteen segments, in order.';
+ }catch(error){status.textContent='The full reader could not load: '+error.message+' Use the individual source-segment links below.';}
+})();
+</script>
+<script src="../canon-sitewide.js" defer></script>
+</body>
+</html>
