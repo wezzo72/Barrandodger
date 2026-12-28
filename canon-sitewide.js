@@ -42,7 +42,7 @@
   function stop() { if (window.speechSynthesis) window.speechSynthesis.cancel(); }
   function speak(text) {
     if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
-      var status=document.querySelector("#canon-sitewide .canon-status");
+      var status=document.querySelector("#canon-sitewide .cs-status");
       if(status) status.textContent="Spoken narration is not supported by this browser. The written commentary remains available.";
       return;
     }
