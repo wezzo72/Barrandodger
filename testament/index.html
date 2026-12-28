@@ -63,7 +63,7 @@ a{color:#e6c98e}a:hover{color:#fff}.actions{display:flex;gap:12px;flex-wrap:wrap
    li.appendChild(a);list.appendChild(li);
    status.textContent='Loaded '+i+' of '+total+' source segments…';
   }
-  out.textContent=pieces.join('');
+  out.textContent=pieces.join('\n');
   status.textContent='Complete source text loaded: all thirteen segments, in order.';
  }catch(error){status.textContent='The full reader could not load: '+error.message+' Use the individual source-segment links below.';}
 })();
