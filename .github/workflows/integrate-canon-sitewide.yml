@@ -17,22 +17,31 @@ concurrency:
 jobs:
   integrate:
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out publishing branch
+        uses: actions/checkout@v4
         with:
           ref: gh-pages
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ github.token }}
+          persist-credentials: true
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Validate integration script
+        run: |
+          test -f scripts/integrate-canon.js
+          test -f canon-sitewide.js
+          node --check scripts/integrate-canon.js
       - name: Integrate Canon across HTML pages
         run: node scripts/integrate-canon.js
-      - name: Commit updated pages
+      - name: Commit and publish updated pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -u
+          git add -u -- '*.html'
           if git diff --cached --quiet; then
             echo "No HTML changes were needed."
           else
