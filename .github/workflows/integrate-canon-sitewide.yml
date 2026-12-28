@@ -5,9 +5,11 @@ name: Integrate Canon across the complete site
       - gh-pages
       - main
     paths:
-      - '**.html'
+      - '*.html'
+      - '**/*.html'
       - 'canon-sitewide.js'
       - 'scripts/integrate-canon.js'
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
@@ -32,6 +34,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- '*.html'
+          git add -A -- '*.html'
           git commit -m "Integrate Canon impartial AI narrator across the complete site"
           git push origin HEAD:gh-pages
