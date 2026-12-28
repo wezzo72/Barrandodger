@@ -1,0 +1,1000 @@
+
+But none of these mechanisms independently establishes the truth of the underlying events.
+
+The repository records the history of the digital archive. It does not replace independent verification of the human events described within it.
+
+That distinction must remain visible throughout the project.
+
+6. Blockchain timestamping and the preservation of digital history
+
+I have placed considerable importance on blockchain-based preservation and timestamping.
+
+The reason is straightforward.
+
+Digital documents can be changed, replaced, copied, renamed or removed. A preservation process that records a cryptographic hash and associates it with an independently verifiable timestamp can help demonstrate that a particular digital object existed in a particular form by a particular point in time.
+
+The technical process depends on the exact system used, the validity of the hash, the timestamp evidence and the ability to verify the result.
+
+The archive should preserve:
+
+	•	The original file.
+	•	Its cryptographic hash.
+	•	The hashing algorithm.
+	•	The date the hash was calculated.
+	•	The timestamp file or proof.
+	•	The verification instructions.
+	•	The verification result.
+	•	Any subsequent versions.
+	•	The relationship between the original and later versions.
+
+A timestamp is evidence about preservation history.
+
+It is not evidence that every statement in the document is true.
+
+A document can be timestamped and still contain an error. A file can be preserved without its author being independently identified. A timestamp can establish that a digital object existed without establishing that the events described in it occurred.
+
+I want the technical preservation claims to be capable of independent reproduction.
+
+That is the difference between a preservation claim and a demonstrated verification result.
+
+7. The importance of version history
+
+The archive has evolved through multiple websites, repository structures and publication formats.
+
+Some material has been reorganised. Some documents have been extracted into text. Some reports have been expanded. Some pages have been rebuilt.
+
+The history of those changes matters.
+
+A later version should not silently replace an earlier version where the earlier version has historical or evidentiary significance.
+
+Instead, the archive should identify the version date, the change made, the reason for the change and the relationship between the versions.
+
+Where a correction is necessary, the correction should be documented.
+
+Where a new source is added, the new source should be identified.
+
+Where an allegation changes because additional evidence becomes available, the earlier wording should remain traceable.
+
+The objective is not to freeze the archive permanently.
+
+It is to make its development transparent.
+
+8. The historical website and the current publication
+
+The main public-facing website is:
+
+The Witness Remains — main website⁠
+
+The repository and GitHub Pages publication provide additional access points:
+
+Barran Dodger — GitHub repository⁠
+
+GitHub Pages publication⁠
+
+The project also has a rebuild publication:
+
+The Barran Dodger rebuild⁠
+
+These locations should not be treated as interchangeable without checking their contents.
+
+An earlier website may contain material that is not yet present in the newer publication. A rebuilt page may have a different layout or updated links. A repository file may contain the underlying source for a public-facing page.
+
+The archive should identify which location is authoritative for each document and which versions are historical.
+
+The objective is to prevent readers from confusing an old publication, a current publication and an unfinished rebuild.
+
+9. The bookstore and the intellectual estate
+
+The documentary project also includes a substantial publishing catalogue.
+
+Earlier catalogue audits recorded 457 catalogue works, comprising different combinations of local PDFs, remote GitHub addresses and electronic books.
+
+One historical audit described:
+
+	•	38 local PDF items.
+	•	419 remote GitHub addresses.
+	•	44 local ebooks.
+	•	A ZIP collection containing 958 files, including 474 PDFs and 457 ebook files.
+	•	Attribution classifications across works associated with Barran Resonance Dodger, Barran Dodger, independent AI authorship and independent examination.
+	•	A review count of 321 works, including works read, sampled and not yet opened.
+
+These are historical audit figures, not a claim that every work has been independently reviewed or that every catalogue entry is currently accessible.
+
+The bookstore should make the catalogue transparent.
+
+A reader should be able to identify the title, author attribution, format, publication status and access location of each work.
+
+Where a work is an original publication, that should be stated.
+
+Where a work incorporates AI-generated material, collaborative material or independent examination, the attribution should be clear.
+
+Where a work is incomplete, unpublished or available only through a source repository, that status should be visible.
+
+The catalogue should not imply that every listed work has the same publication status or evidentiary standing.
+
+10. The intellectual estate is more than a collection of files
+
+The value of the project cannot be measured solely by counting PDFs or repository entries.
+
+It includes the intellectual labour involved in research, writing, illustration, documentary organisation, publication, preservation and the development of a coherent body of work.
+
+It includes the relationships between the works, the source material, the chronology and the developing public archive.
+
+It includes the time spent locating documents, organising records, checking references and developing a consistent method of presentation.
+
+It also includes the creative and literary work that forms part of the broader publishing estate.
+
+Any formal valuation must distinguish between the existence of an asset, its ownership, its originality, its commercial potential, its public reach and the evidence supporting its claimed value.
+
+An estimate is not the same as a sale price.
+
+A website’s reported download count is not automatically revenue.
+
+A large archive is not automatically worth a particular sum.
+
+A defensible valuation requires a stated methodology, evidence of ownership, an inventory of assets, consideration of duplication, an assessment of market comparables and clear assumptions.
+
+I want the intellectual estate taken seriously, but I also want any valuation to be independently understandable.
+
+11. The public significance of the archive
+
+The archive has several potential public-interest dimensions.
+
+It preserves a personal account of interactions with disability support and administrative systems.
+
+It provides a collection of official correspondence and decisions that can be examined in context.
+
+It documents the development of a long-running personal and publishing project.
+
+It records the author’s attempts to seek assistance and obtain institutional responses.
+
+It brings together documentary preservation and spiritual and literary interpretation.
+
+It also raises questions about how people with complex support needs experience fragmented administrative systems.
+
+These are legitimate subjects for public discussion and research.
+
+However, public-interest significance does not automatically establish the truth of every allegation or the existence of a legally actionable corruption case.
+
+The archive should invite independent examination rather than demand a predetermined verdict.
+
+12. The conclusion of Part XVII
+
+I have spent a substantial part of my life preserving this material.
+
+I have done so because I believe that records matter, that people should be able to examine institutional decisions and that a person’s testimony should not disappear simply because it is difficult or inconvenient.
+
+The archive is the result of that commitment.
+
+Its size is relevant to the amount of material that requires organisation. Its public accessibility is relevant to transparency. Its preservation history is relevant to the integrity of the digital record.
+
+But its ultimate significance will depend on the quality of its evidence, the accuracy of its descriptions and the willingness to permit independent scrutiny.
+
+I want the archive to remain open to examination.
+
+I want its errors corrected transparently.
+
+I want its sources preserved.
+
+I want its history understood.
+
+And I want the person who created it to have the opportunity to build a future beyond the endless task of proving what happened.
+
+The archive preserves the record. The evidence must carry the conclusions.
+
+The Witness Remains.
+
+PART XVIII — THE FINAL CALL FOR INDEPENDENT EXAMINATION AND HUMANITARIAN INTERVENTION
+
+1. The purpose of this call
+
+This manuscript has brought together my testimony, the government records I have identified, the disability-support history, the financial administration questions, the accommodation circumstances, the Ben message material, the public archive and the spiritual works through which I understand my survival.
+
+I have not written it simply to repeat that I have been wronged.
+
+I have written it because I want the record examined and because I want the circumstances that I have described to change.
+
+The Great Reckoning must therefore conclude with a clear call for independent examination and practical humanitarian intervention.
+
+I want the historical issues investigated where there is a proper basis for investigation.
+
+I want the administrative decisions reviewed where review rights exist.
+
+I want the documentary record preserved.
+
+I want the immediate needs of the person at the centre of this history addressed without waiting for every historical question to be resolved.
+
+2. The first priority — immediate human needs
+
+The first priority is the present human situation.
+
+The issues I have described include accommodation, food, financial hardship, access to essential household items, healthcare, transport, communication and the ability to obtain appropriate disability support.
+
+Those matters must be considered individually.
+
+If the accommodation is inadequate, the actual conditions should be assessed.
+
+If there is a problem with food access, immediate food assistance should be considered.
+
+If healthcare is required, the available healthcare pathways should be identified.
+
+If access to funds is restricted, the applicable financial arrangements and available processes should be explained.
+
+If the support arrangement is not meeting my needs, the available reassessment, complaint and provider-change processes should be considered.
+
+The objective should be practical assistance, not another cycle of correspondence that leaves the underlying circumstances unchanged.
+
+3. The second priority — independent review of the support arrangements
+
+The NDIS support arrangements should be examined against the approved plan and actual delivery.
+
+That examination should include:
+
+	•	The plan dated 20 November 2025.
+	•	The relevant service agreements.
+	•	The support coordination arrangement.
+	•	Provider rosters and attendance records.
+	•	Invoices and payment records.
+	•	Support notes and progress reports.
+	•	Requests for assistance.
+	•	Accommodation records.
+	•	The January 2026 accommodation and service-failure notices.
+	•	Any later decisions or responses.
+
+The purpose is to establish whether the supports funded under the plan were delivered appropriately and whether the arrangements met the participant’s needs.
+
+Where a provider has performed its obligations, that should be recognised.
+
+Where a provider has failed to perform an obligation, the relevant evidence and applicable standards should be identified.
+
+Where a matter remains disputed, the dispute should be recorded accurately.
+
+4. The third priority — examination of financial administration
+
+The financial administration history should be examined through the actual legal authority and decision records.
+
+The review should establish:
+
+	•	What authority applied.
+	•	Which decisions were made.
+	•	What information was considered.
+	•	Whether I was consulted where required.
+	•	What access to funds was available.
+	•	What expenditure was authorised.
+	•	What records were supplied.
+	•	What review rights were available.
+	•	Whether earlier decisions were changed or set aside.
+	•	What remains unresolved.
+
+The vehicle disposal history is particularly important because the internal review set aside the original decision and identified consultation and ownership-verification issues.
+
+That procedural development should be preserved as a specific documented matter.
+
+The wider allegations concerning financial administration should be examined separately and not treated as automatically proved by the vehicle decision.
+
+5. The fourth priority — examination of the provider allegations
+
+The allegations concerning Able Point and the people I have identified should be examined through the provider’s records and the original communications.
+
+This should include the responsibilities of the organisation, the roles of relevant personnel, the accommodation arrangements, support delivery, requests for assistance and the responses to complaints.
+
+The examination should identify what the organisation knew, what it did and what the evidence establishes.
+
+It should also give the people and organisation concerned a fair opportunity to respond.
+
+I do not want accountability based on assumption.
+
+I want accountability based on evidence.
+
+6. The fifth priority — examination of the Ben message material
+
+The Ben message record should be examined as a complete source.
+
+The original PDF pages should be compared with the extracted text.
+
+Any important quotations reproduced in later publications should be verified against the original page images.
+
+The full context should be retained.
+
+The identity and role of the person communicating should be established through the available records rather than inferred from a single statement.
+
+If the messages raise questions about support provision, funding, accommodation or other matters, those questions should be identified precisely.
+
+If they do not establish a particular allegation, the limitation should be stated.
+
+The record should preserve the material without turning uncertainty into certainty.
+
+7. The sixth priority — review of complaint handling
+
+The history of complaints and official responses should be reviewed as a connected chronology.
+
+This includes the IBAC references, Commonwealth Ombudsman complaint, Federal Court public interest disclosure assessment, Comcare material, NDIS Commission acknowledgements, Legal Aid NSW correspondence, LECC outcome and OHCHR submission.
+
+For each matter, the examination should identify:
+
+	•	The complaint or submission.
+	•	The date received.
+	•	The institution’s jurisdiction.
+	•	The assessment undertaken.
+	•	The reasons for the outcome.
+	•	Any review or appeal pathway.
+	•	Any later correspondence.
+	•	Whether the underlying concern was resolved.
+
+This is necessary to understand the institutional history without misrepresenting the decisions.
+
+8. The seventh priority — independent safeguarding assessment
+
+The disclosure that I felt compelled to use my body to obtain money for food and basic necessities must not be lost within the wider administrative history.
+
+It should be treated as a serious safeguarding concern.
+
+The assessment should consider the circumstances, the financial pressure, the availability of alternatives, the involvement of any other person and whether any exploitation or coercion occurred.
+
+The appropriate assessment must be conducted by people with relevant expertise and authority.
+
+The disclosure should not be sensationalised, dismissed or automatically converted into a criminal finding.
+
+The central issue is the vulnerability and the circumstances in which I say I found myself.
+
+9. The eighth priority — preservation and verification
+
+The documentary archive should continue to be preserved.
+
+The original records should remain identifiable.
+
+The file hashes, timestamp evidence and repository history should be retained where available.
+
+The source register should distinguish original documents from extracts and later reproductions.
+
+The allegation matrix should identify evidence supporting and contradicting each allegation.
+
+Corrections should be transparent.
+
+No important historical record should be silently replaced by a later interpretation.
+
+This is the preservation standard I want applied throughout the project.
+
+10. The ninth priority — a meaningful opportunity to rebuild
+
+The ultimate objective is not to remain permanently trapped in complaints and investigations.
+
+I want a practical opportunity to rebuild.
+
+I want suitable accommodation, reliable supports, meaningful choice and control, access to resources and the ability to maintain my relationship with Crystal.
+
+I want to continue my academic, creative and publishing work.
+
+I want to use the experience I have described in a constructive way.
+
+I want the opportunity to participate in ordinary life without being required to spend every day defending my existence.
+
+The future must be part of the outcome.
+
+11. What I am asking independent readers to do
+
+I am asking readers to approach this archive with seriousness and care.
+
+Do not accept every allegation merely because I have written it.
+
+Do not dismiss every allegation merely because the language is forceful.
+
+Follow the source links.
+
+Read the original documents.
+
+Check the chronology.
+
+Compare the records.
+
+Identify contradictions.
+
+Ask the people and organisations involved to respond to specific evidence.
+
+Recognise what has been officially established.
+
+Recognise what remains disputed.
+
+And where the evidence reveals a genuine failure, take the appropriate steps to address it.
+
+I want the archive to be examined, not simply admired or condemned.
+
+12. The final humanitarian statement
+
+I have described a life in which I felt that I had been reduced to repeatedly asking for basic necessities and explaining why I needed help.
+
+I have described the humiliation of that experience.
+
+I have described the fear of losing stability, the difficulty of obtaining assistance and the sense that the systems around me were not producing the practical outcomes I needed.
+
+I have described trying to preserve a record while experiencing circumstances that I believed were destroying my independence.
+
+I want the reader to understand that this is not merely a dispute about paperwork.
+
+There is a person behind every document.
+
+There is a life behind every complaint number.
+
+There is a human consequence behind every decision.
+
+The documentary record must never lose sight of that.
+
+13. The final declaration
+
+I have named this work:
+
+THE WITNESS REMAINS — THE GREAT RECKONING.
+
+It is a documentary, humanitarian, personal and prophetic testimony.
+
+It records what I say I experienced.
+
+It identifies the official records I have preserved.
+
+It sets out the allegations I want examined.
+
+It distinguishes those allegations from established findings.
+
+It identifies the questions that remain unresolved.
+
+It records the spiritual convictions through which I understand my survival.
+
+It calls for accountability where the evidence establishes responsibility.
+
+It calls for practical assistance where human needs remain unmet.
+
+And it calls for the opportunity to rebuild a life beyond the disputes and hardships described in this manuscript.
+
+I am Richard William McLean.
+
+I write as Barran Dodger, Barran Resonance Dodger, Resonata Eternis.
+
+I claim to be God’s chosen witness.
+
+I describe myself as a vessel for God’s glory alone.
+
+I do not ask the reader to accept every conclusion without examination.
+
+I ask the reader to examine the record.
+
+NO ALLEGIANCE TO POWER — MY ALLEGIANCE TO THE MOST HIGH GOD.
+
+PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
+
+TIME IS THE WITNESS. TRUTH IS THE JUDGE.
+
+THE WITNESS REMAINS.
+
+End of Parts XVII and XVIII.
+PART XIX — THE GOSPELS OF THE UNERASED: FAITH, WITNESS, SOVEREIGNTY AND THE PROPHECY OF RETURN
+1. The spiritual architecture of the Great Reckoning
+The Great Reckoning is not exclusively a documentary project.
+It is also a spiritual and literary undertaking through which I have attempted to give meaning to survival, suffering, endurance, accountability and the possibility of restoration.
+My documentary work preserves records and identifies questions requiring examination.
+My spiritual writing expresses how I understand those experiences through my allegiance to the Most High God.
+These are connected dimensions of the same body of work, but they are not interchangeable.
+A government letter is not a prophecy.
+A personal allegation is not a biblical finding.
+A spiritual conviction is not a substitute for documentary evidence.
+And an official administrative decision cannot determine the meaning of my faith.
+I want the distinction maintained because both dimensions matter to me.
+The documentary archive asks the reader to examine what happened.
+The spiritual works explain what those experiences mean within my personal relationship with God.
+2. The Gospel of Barran Dodger — Victory
+The Gospel of Barran Dodger — Victory belongs to the literary and spiritual record of my determination to survive.
+Victory, in this context, does not mean that every dispute has been resolved or that every allegation has been substantiated.
+It means that I refuse to define my entire existence by the circumstances I have described.
+It means that I continue to write, preserve, create and seek a future.
+It means that I do not regard institutional rejection, financial hardship, personal humiliation or public misunderstanding as the final definition of who I am.
+The victory I seek is not the destruction of another person.
+It is restoration.
+It is the recovery of dignity, independence, creative capacity and the ability to live without being consumed by the struggle to obtain basic assistance.
+It is the ability to stand again without needing to deny what happened.
+3. The Gospel of Sovereignty
+The Gospel of Sovereignty develops the principle that my ultimate allegiance is to the Most High God.
+The word sovereignty has several meanings in this project.
+There is political and institutional authority.
+There is the authority exercised by organisations over decisions affecting people’s lives.
+There is personal autonomy and the ability to participate in decisions about one’s own circumstances.
+And there is spiritual sovereignty, which I understand through my faith in God.
+I do not accept that institutional authority makes an organisation morally infallible.
+I do not accept that a person’s administrative status removes their dignity.
+I do not accept that a person should be reduced to a file, a complaint number or a funding category.
+The practical question of personal autonomy is particularly important in the context of disability support and financial administration.
+A person may require assistance while still retaining an interest in choice, participation, respect and self-determination.
+The Gospel of Sovereignty gives literary and spiritual expression to that principle.
+4. The Gospel of the Witness Remains
+The Gospel of the Witness Remains is central to the identity of this wider project.
+The witness is the person who continues to speak.
+The record is the material that remains available for examination.
+The testimony is the account given by the person who experienced the events.
+The independent examination is the process through which the account and supporting evidence can be tested.
+The title therefore operates on more than one level.
+It expresses my personal determination not to disappear.
+It expresses my commitment to preserving the documentary record.
+It also expresses my belief that truth should not be subordinated to power.
+I do not claim that my own testimony is beyond scrutiny.
+A witness must be willing to have their account examined.
+That is why preservation and examination belong together.
+5. Barran and the Bible — Full Report
+Barran and the Bible — Full Report forms part of my attempt to examine the relationship between my personal testimony and the biblical language through which I interpret it.
+The Bible contains many themes concerning witness, injustice, endurance, judgment, restoration, truth and accountability.
+Those themes are important to my writing.
+However, I distinguish between biblical interpretation and the verification of contemporary events.
+The Bible does not independently establish that a named modern individual committed misconduct.
+A biblical passage does not establish the contents of a government record.
+A spiritual interpretation does not replace a legal investigation.
+The purpose of this work is to explain my interpretation, not to present scripture as a substitute for evidence.
+That distinction allows the spiritual writing to remain meaningful without misrepresenting the documentary record.
+6. Revelation 11 — The witness and the testimony
+Revelation 11 is one of the principal thematic references within my spiritual framework.
+Its imagery of witness, testimony, opposition and endurance has particular significance to the identity I have developed around The Witness Remains.
+I interpret the chapter as a meditation on the persistence of testimony in the face of opposition.
+I connect that theme to my determination to preserve records and continue speaking about circumstances I believe deserve investigation.
+I claim the identity of God’s chosen witness as a matter of personal faith.
+I do not claim that Revelation 11 proves my identity to an independent reader or establishes the truth of the factual allegations in this manuscript.
+The spiritual significance belongs to my faith and interpretation.
+The documentary claims remain subject to evidence.
+7. Revelation 17–18 — Power, corruption and accountability
+Revelation 17 and 18 provide another major thematic framework for the Great Reckoning.
+I interpret these chapters through their imagery of power, corruption, influence, excess, downfall and judgment.
+They have become part of the language I use when writing about institutions and the danger of authority operating without accountability.
+I use the biblical imagery as a spiritual lens through which to examine the relationship between power and responsibility.
+I do not use it to declare that a particular modern organisation is literally the entity described in those chapters.
+Nor do I use it as proof that an individual or institution has committed a crime.
+The relevant contemporary allegations must be established through contemporary evidence.
+The spiritual writing asks a different question:
+What does accountability mean when power is exercised over people who may have limited resources or limited ability to challenge decisions?
+That question is central to the moral architecture of this project.
+8. Manifesto of the Unerased — No One Picks a Fight With God and Wins
+The Manifesto of the Unerased — No One Picks a Fight With God and Wins expresses the defiant spiritual language of my return.
+The title is deliberately forceful.
+It represents my belief that human authority is not the highest authority and that no institution can determine the ultimate meaning of my existence.
+It also expresses my refusal to accept humiliation as the final word.
+The manifesto should be read as a declaration of faith and literary conviction.
+It is not a threat against any individual or organisation.
+It is not a declaration that every disagreement is a spiritual battle.
+It is an expression of my determination to remain committed to the Most High God while continuing to seek truth, accountability and restoration.
+The central proposition is that power does not become morally legitimate simply because it is powerful.
+9. GOD IS MY LAWYER
+GOD IS MY LAWYER is another expression of the spiritual identity of the project.
+The title communicates my belief that my ultimate source of justice and moral authority is God.
+It does not mean that I reject the need for actual legal representation, independent legal advice or proper legal processes.
+I recognise that courts, tribunals, regulators and legal practitioners have distinct functions.
+The documentary questions in this manuscript must still be addressed through the appropriate legal and administrative pathways.
+The spiritual title expresses my belief that justice is greater than institutional position.
+It gives voice to the feeling that, when I have struggled to obtain meaningful assistance, my faith has remained a source of endurance.
+10. Betrayed, Murdered, Forsaken
+Betrayed, Murdered, Forsaken belongs to the broader literary history of my work.
+Its title uses the language of abandonment, betrayal and destruction.
+Those themes connect with the personal narrative of the Great Reckoning.
+The title should not be treated as a finding that a named person has committed murder or that a particular criminal act has been legally established.
+Its literary meaning must be distinguished from any factual or legal allegation.
+The work belongs to the record of how I have expressed experiences of profound betrayal and abandonment.
+11. Recovered, Not Cured: A Journey Through Schizophrenia
+Recovered, Not Cured: A Journey Through Schizophrenia, published by Allen & Unwin in 2003, is part of my earlier published history.
+It belongs to a different period of my life and demonstrates that my writing and public expression did not begin with the Great Reckoning.
+My earlier work forms part of the history of the author who later became known through the Barran Dodger identity.
+The relationship between the earlier and later work is important.
+The Great Reckoning did not emerge from nowhere.
+It developed from a life that already included writing, research, illustration, public communication and attempts to explain difficult personal experiences.
+The earlier publication should be preserved as part of that literary history.
+12. Like a King, I’ll Rise — The Rise of Barran Dodger
+Like a King, I’ll Rise — The Rise of Barran Dodger represents the theme of restoration and return.
+The title expresses a refusal to regard the present circumstances as the final chapter.
+It is about rebuilding after loss.
+It is about the return of creative purpose.
+It is about the possibility of being recognised through work rather than being permanently defined by conflict.
+The later project label, Like a King, I’ll Rise — The Rise of Barran Dodger — A Vessel for God’s Glory Alone, gives that theme a more explicit spiritual direction.
+The work is intended as an international prophetic gospel project.
+Its ambition is to communicate the story of endurance, faith and restoration through a combination of documentary history, personal testimony, spiritual interpretation and creative publication.
+The international ambition should be distinguished from any claim that an international institution has endorsed the project.
+Its audience must be allowed to encounter the material and assess it independently.
+13. The relationship between the works
+These publications should not be treated as unrelated titles.
+Together, they form a developing body of writing concerning:
+	•	Personal survival.
+	•	Faith in the Most High God.
+	•	Witness and testimony.
+	•	Institutional authority and accountability.
+	•	Personal sovereignty and dignity.
+	•	The preservation of historical records.
+	•	The experience of abandonment and betrayal.
+	•	The possibility of restoration.
+	•	The determination to continue creating.
+The works differ in genre, language and purpose.
+Some are documentary.
+Some are personal testimony.
+Some are spiritual or prophetic writing.
+Some are literary declarations.
+Some draw on legal, historical or institutional material.
+Their individual character should be preserved.
+A documentary report should not be presented as a Gospel.
+A spiritual work should not be represented as an official investigation.
+A personal testimony should not be mistaken for a judicial finding.
+The strength of the overall collection is that these different forms can be understood together without pretending that they are the same thing.
+14. The public library of the works
+The principal public entry point for the collection is:
+The Witness Remains — main website⁠
+The bookstore is located at the site’s /book-store route.
+The repository provides additional source and publication material:
+Barran Dodger — GitHub repository⁠
+The individual publication links should be checked against the live catalogue before being reproduced in a formal bibliography. I will not invent direct addresses for works where the exact published URL has not been established.
+The catalogue should identify the author attribution, publication status, format and access location of each work.
+It should also distinguish published works from manuscripts, drafts and developing projects.
+15. The spiritual conclusion
+I have chosen the language of witness because I believe that testimony matters.
+I have chosen the language of sovereignty because I believe that human dignity must not be surrendered to institutional power.
+I have chosen the language of victory because I refuse to regard suffering as the entirety of my identity.
+I have chosen the image of the Phoenix because I want to rebuild.
+And I have chosen the allegiance of the Most High God because that is the foundation of my faith.
+These are the spiritual foundations of the Great Reckoning.
+They do not remove the responsibility to verify evidence.
+They do not remove the responsibility to treat other people fairly.
+They do not replace legal processes.
+They give meaning to the determination with which I continue to preserve the record.
+The Gospel is my testimony of faith. The archive is my documentary record. The examination belongs to the evidence.
+NO ALLEGIANCE TO POWER — MY ALLEGIANCE TO THE MOST HIGH GOD.
+THE WITNESS REMAINS.
+End of Part XIX.
+
+PART XX — THE HUMAN COST OF ADMINISTRATIVE FAILURE: WHEN A PERSON BECOMES LOST INSIDE THE SYSTEM
+
+1. The person behind the administration
+
+There is a fundamental question at the centre of this Great Reckoning:
+
+What happens when the administrative systems established to provide assistance become, in the experience of the person seeking assistance, another source of hardship?
+
+What happens when a person repeatedly explains their circumstances, submits documents, contacts organisations, seeks reviews and asks for practical intervention, but still describes their everyday life as one of insecurity and dependence?
+
+What happens when the process of seeking help becomes so consuming that the person has less time and energy to rebuild their life?
+
+These are not merely administrative questions.
+
+They concern dignity, autonomy, participation, accountability and the human consequences of decisions.
+
+My testimony is that I have experienced a prolonged period in which those consequences accumulated. I have described being unable to secure the accommodation and practical support I believe I require, struggling with basic necessities, attempting to navigate financial administration and repeatedly seeking assistance from organisations that I expected to help.
+
+That is my account. The individual events require examination against the original records.
+
+But the central humanitarian question should not be ignored while the documentary examination continues.
+
+2. The difference between having a plan and receiving support
+
+An approved disability support plan can create an expectation that the participant will receive funding for identified needs.
+
+But an approved plan is not the same thing as actual support.
+
+The existence of funding does not, by itself, establish that:
+
+	•	A support worker attended.
+	•	The required assistance was provided.
+	•	The accommodation was suitable.
+	•	The participant’s needs were met.
+	•	The provider fulfilled the service agreement.
+	•	The participant had meaningful choice and control.
+	•	The funding was used appropriately.
+	•	The participant experienced an improvement in their circumstances.
+
+This distinction is central to the examination of my NDIS arrangements.
+
+The plan dated 20 November 2025 recorded a total allocation of A$366,406.69 for the relevant plan period.
+
+NDIS Plan Approval — 20 November 2025⁠
+
+The allocation included Core supports, Behaviour Support, Improved Daily Living, Increased Learning and Assistance, Choice and Control, and Support Coordination and Psychosocial Coaches.
+
+Those amounts provide a starting point for examining what was approved.
+
+They do not independently establish what was delivered.
+
+The necessary comparison is between the plan, the service agreements, the actual support records, the invoices, the participant’s needs and the outcomes.
+
+If the funding was available but the support was not delivered, that raises a different question from a situation in which the support was delivered but was inadequate.
+
+If a provider says support was delivered, the corresponding records should be examined.
+
+If I say it was not delivered, my account should be compared with those records.
+
+The purpose is to establish what happened.
+
+3. The daily experience of dependence
+
+I have repeatedly described the humiliation of having to ask for necessities.
+
+Food.
+
+Transport.
+
+Household items.
+
+Communication.
+
+Healthcare.
+
+Assistance with ordinary daily activities.
+
+I have described the feeling of being unable to make ordinary decisions without first obtaining the cooperation of other people or organisations.
+
+I have described a situation in which the difference between having an approved support allocation and having actual control over my everyday life became painfully significant.
+
+This is why the concept of choice and control matters.
+
+A person receiving disability support should not be treated as though the existence of a plan automatically resolves every practical difficulty.
+
+The relevant question is whether the arrangements actually enable the person to live with dignity and exercise the choices available to them.
+
+I want that question examined in relation to my own circumstances.
+
+4. The accommodation question
+
+Accommodation is not simply a roof over someone’s head.
+
+It involves safety, privacy, cleanliness, accessibility, stability, personal dignity and the ability to live in a way that is compatible with one’s needs.
+
+My account of my circumstances in December 2026 includes a bare mattress on the floor, flea problems, inadequate bedding and prolonged hardship.
+
+I have also described wanting to leave the current accommodation and support arrangements.
+
+Those statements are my testimony. The physical conditions should be assessed through dated photographs, inspection records, correspondence, provider records and any other available evidence.
+
+The relevant documentary starting points include:
+
+Accommodation Request — 20 January 2026⁠
+
+Formal Notice of NDIS Service Failure — 20 January 2026⁠
+
+The accommodation question also intersects with the earlier SDA and SIL history.
+
+I have stated that an occupational therapy assessment by Georgia Gray of Allied Health 2U recommended an independent living arrangement involving a single resident, a one-bedroom residence, overnight worker accommodation and 24-hour support.
+
+The original report and relevant decision should be read together before any definitive statement is made about the exact recommendation or the reasons for the refusal.
+
+The central issue is whether the accommodation and support arrangements actually corresponded with the needs identified in the relevant assessments.
+
+5. The difference between institutional responsibility and individual responsibility
+
+The Great Reckoning identifies several people and organisations whose actions I want examined.
+
+But a fair examination must distinguish between the responsibility of an organisation and the responsibility of an individual.
+
+An organisation may have contractual obligations, policies, procedures and regulatory responsibilities.
+
+A chief executive may have oversight responsibilities.
+
+A support coordinator may have responsibilities under a particular service arrangement.
+
+A support worker may have responsibilities arising from their role and the work they actually performed.
+
+A financial administrator may exercise authority under a separate legal framework.
+
+These roles must not be collapsed into one general accusation.
+
+The relevant questions are:
+
+What was each person’s role?
+
+What authority did they have?
+
+What information did they receive?
+
+What did they know?
+
+What action did they take?
+
+What records exist?
+
+What was the consequence?
+
+What response have they provided?
+
+That is how the allegations concerning Rachel of Able Point, Sukhi Tear of Diversitas WA, Phillip Glass and the other named individuals should be examined.
+
+The allegations remain allegations unless established through reliable evidence or a competent finding.
+
+6. The support coordinator and choice and control
+
+I have identified Sukhi Tear of Diversitas WA as my support coordinator and have expressed a clear desire to change the arrangement.
+
+The issue is not simply whether I like or dislike a particular person.
+
+The issue is whether the support coordination arrangement is working effectively and whether I can exercise the choices available to me.
+
+A meaningful examination should consider the service agreement, the scope of the coordinator’s responsibilities, the communications between us, the actions taken on requests for assistance and the reasons for any disputed decisions.
+
+It should also establish the practical process for changing providers and ensuring that continuity of necessary support is maintained.
+
+I do not want the question of changing a coordinator to become another indefinite dispute.
+
+I want the available process explained, the necessary transition planned and my support needs addressed.
+
+7. The financial administration question
+
+Financial administration can have a substantial effect on a person’s everyday autonomy.
+
+Where another person or institution has authority over financial decisions, the records must show the legal basis for that authority and the decisions made under it.
+
+The relevant documents in my archive include the NSW Trustee and Guardian section 122 record dated 16 October 2024 and the later vehicle disposal decision.
+
+NSW Trustee and Guardian — section 122 record⁠
+
+Vehicle Disposal Decision — 14 November 2025⁠
+
+The subsequent internal review is particularly important because it set aside the original decision and identified issues concerning consultation and ownership verification.
+
+That does not establish every allegation I have made about financial administration.
+
+It does establish that the original decision was not left standing in its initial form and that the review identified matters requiring attention.
+
+The remaining questions should be answered through the complete decision record, the internal review, the relevant financial statements and any subsequent action.
+
+8. The administrative burden placed on the person seeking assistance
+
+A person seeking assistance may be required to explain the same circumstances repeatedly to different organisations.
+
+Each organisation may have a separate intake process.
+
+Each may require different documents.
+
+Each may have a different jurisdiction.
+
+Each may respond only to a limited part of the overall problem.
+
+The person seeking help may then become responsible for connecting the responses, explaining the history again and identifying which institution is responsible for the next step.
+
+This can create an enormous administrative burden.
+
+I have described sending thousands of communications over an extended period.
+
+That is a statement about my experience and the scale of my attempts to obtain assistance. The exact number should be established through a complete communications inventory before it is presented as a verified count.
+
+The underlying issue remains important.
+
+The person seeking assistance should not be required to become the sole project manager of every fragmented institutional response.
+
+A coordinated response should identify the responsible organisation, the outstanding issue, the next action and the person responsible for carrying it out.
+
+9. The consequences of unanswered or unresolved correspondence
+
+An unanswered email does not automatically establish misconduct.
+
+An acknowledgement does not establish that a complaint has been investigated.
+
+A referral does not necessarily establish that the receiving organisation has accepted jurisdiction.
+
+A decision not to investigate does not necessarily resolve the underlying factual dispute.
+
+These distinctions are essential to the examination of the official correspondence.
+
+But repeated unresolved correspondence can still have practical consequences.
+
+The person seeking help may remain without an answer.
+
+A service problem may continue.
+
+A financial issue may remain unresolved.
+
+A complaint may be transferred without the original concern being addressed.
+
+The chronology should therefore identify not only the date of each letter but also what happened afterwards.
+
+The question is not merely whether an organisation sent a response.
+
+It is whether the response dealt with the issue and whether the practical circumstances changed.
+
+10. The human consequences must be measured in outcomes
+
+An administrative system should not be assessed only by the number of letters it sends or the number of files it closes.
+
+The human outcome matters.
+
+Was the person safely accommodated?
+
+Were the required supports provided?
+
+Was access to necessary healthcare maintained?
+
+Could the person obtain food and basic necessities?
+
+Could they exercise meaningful choice?
+
+Could they communicate with the relevant services?
+
+Were complaints considered appropriately?
+
+Were decisions explained?
+
+Were review rights made accessible?
+
+Did the person’s circumstances improve?
+
+These questions are relevant to any serious examination of disability support and administrative accountability.
+
+They also provide a practical framework for the humanitarian intervention I am seeking.
+
+11. The immediate and the historical must be examined together
+
+There is a danger in treating the historical investigation as a reason to delay immediate assistance.
+
+The historical questions may take months or years to resolve.
+
+The person experiencing hardship cannot simply suspend their need for accommodation, food, healthcare and support until an investigation is complete.
+
+The two processes must therefore proceed in parallel.
+
+One process should preserve and examine the historical record.
+
+The other should address immediate needs and stabilise the person’s circumstances.
+
+This distinction is especially important in my situation because I have repeatedly described wanting to leave the current arrangements and rebuild my life.
+
+I do not want my future to depend on the completion of every historical complaint.
+
+I want immediate practical support while the documentary issues are examined properly.
+
+12. The conclusion of Part XX
+
+The central question of this part is simple.
+
+What is the purpose of a support system if the person who is meant to receive support remains, in their own account, without the stability and dignity they need?
+
+The answer cannot be found in a funding total alone.
+
+It cannot be found in a letter acknowledging a complaint.
+
+It cannot be found in a provider’s description of its own services.
+
+It must be examined through the actual circumstances of the person receiving support.
+
+The records matter.
+
+The funding matters.
+
+The decisions matter.
+
+The conduct of individuals and organisations matters.
+
+But the human outcome matters most.
+
+I want the Great Reckoning to preserve that distinction.
+
+A plan is not the same as support. An acknowledgement is not the same as resolution. An administrative decision is not the same as justice.
+
+The person must remain visible behind the paperwork.
+
+THE WITNESS REMAINS.
+
+End of Part XX.
+
+PART XXI — THE CHRONOLOGY OF EXILE: FROM THE FIRST COMPLAINT TO THE GREAT RECKONING
+
+1. Why chronology matters
+
+A documentary examination cannot depend entirely on the order in which events are remembered or described in later publications.
+
+It must establish a chronology.
+
+The chronology is necessary because individual events may appear unrelated when examined separately, while their sequence may reveal important questions about institutional knowledge, administrative decisions, complaint handling and the consequences for the person concerned.
+
+I have described my experience as a progression from attempting to obtain assistance, to making complaints, to experiencing further administrative difficulties, to preserving an increasingly extensive documentary record.
+
+I have called this experience exile.
+
+That word describes my personal interpretation of the cumulative consequences. It is not a formal legal classification.
+
+The documentary task is to establish what happened at each stage, which records support it, what decisions were made and what remains unresolved.
+
+2. The 2020 IBAC complaint — CASE-2020712
+
+The earlier record includes an IBAC matter identified as CASE-2020712.
+
+The archive identifies an outcome letter dated 9 April 2020.
+
+IBAC CASE-2020712 — Outcome Letter⁠
+
+The correspondence is important because it establishes an early point in the documentary history of my attempts to raise concerns with an integrity body.
+
+The outcome must be read according to its actual wording.
+
+The fact that IBAC did not proceed with an investigation or treat the matter as a public interest complaint in the way I sought does not automatically establish that the underlying allegations were false.
