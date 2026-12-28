@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   integrate:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - name: Check out publishing branch
