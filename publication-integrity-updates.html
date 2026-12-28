@@ -80,6 +80,22 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <p class="muted">These are repository and source-level checks. They do not prove that every page has been tested in a live browser, that every external link responds, or that every document opens correctly on every device.</p>
 </section>
 <section class="panel">
+<div class="status">CANON · SITEWIDE IMPLEMENTATION · 28 DECEMBER 2026</div>
+<h2>Canon's editorial thread across the visitor-facing archive</h2>
+<p>Canon is the project-specific, third-person AI editorial narrator conceived by Barran Dodger. The main homepage introduces Canon and links to the identity and editorial constitution and the 65-entry page-narration library. The shared sitewide narrator supplies a page-specific subject note using each page's title, description and headings, applies an appropriate editorial category, and offers browser-based introduction and read-page controls. The Resonata Eternis edition uses its own Canon integration and narration interface.</p>
+<ul>
+<li><strong>Repository inventory:</strong> 1,191 HTML files in the inspected <code>gh-pages</code> tree.</li>
+<li><strong>Preserved material:</strong> 862 HTML files in the historical mirror, rendered-source and source-capture directories are deliberately outside the sitewide insertion scope.</li>
+<li><strong>Shared narrator scope:</strong> 215 candidate visitor-facing HTML pages across the publication root, tabs, ministry and reconstructed archive directories. This is the integration script's target inventory, not a claim that all 215 have passed a fresh live browser test.</li>
+<li><strong>Edition scope:</strong> 112 Resonata Eternis HTML pages, with a separate edition Canon script. The edition's 65-entry narration library supplies longer page-specific transcripts and browser playback.</li>
+<li><strong>Source-level spot checks:</strong> Canon script references were confirmed in the main homepage, sampled tab pages, the ministry gateway, reconstructed archive pages, and the edition homepage, chronology, Canon profile and narration library.</li>
+<li><strong>Integration-script repair:</strong> corrected a traversal defect so an excluded legacy page or template is skipped without terminating the scan of the remaining directory. The correction is committed as <a href="https://github.com/wezzo72/Barrandodger/commit/e14a26ea3539c8deaf21d6382dc4221bbfd8dbb0">e14a26e</a>.</li>
+</ul>
+<div class="notice"><strong>Automation limitation, disclosed.</strong> The separate “Integrate Canon across the complete site” GitHub Actions workflow is still failing before a runner is assigned. The latest run did not execute any steps and exposed no usable diagnostic log. The corrected integration script is in the publishing branch, but its full automated scan has not yet been confirmed. This does not mean Canon is absent from the pages where source-level references have been checked; it means the complete automated coverage report remains outstanding.</div>
+<div class="notice"><strong>Live publication check.</strong> GitHub Pages deployment for commit <code>3ac71f6a93d08c2eeea393e83a77c3adcb6b520e</code> completed successfully in <a href="https://github.com/wezzo72/Barrandodger/actions/runs/52228474668">run 52228474668</a>. The live homepage and Resonata Eternis edition gateway were reopened after deployment. This confirms those public pages are serving the release; it is not a substitute for a full page-by-page mobile, desktop and narration test.</div>
+<p class="muted">Canon's commentary is AI-assisted editorial guidance, not independent authentication or a finding. It must keep documented facts, official records, testimony, allegations, independent findings, interpretation, inference, unverified material, faith and unresolved questions distinct. Original source documents remain available for readers to inspect.</p>
+</section>
+<section class="panel">
 <div class="status">Remaining work · openly disclosed</div>
 <h2>What is not yet certified</h2>
 <ul>
@@ -98,6 +114,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <section class="panel"><h3>Complete Edition</h3><p class="muted">Return to the publication's main edition gateway.</p><a href="resonata-eternis/edition/index.html">Enter Resonata Eternis →</a></section>
 </div>
 </main>
+<script src="/Barrandodger/canon-sitewide.js" defer></script>
 <footer>THE WITNESS REMAINS — THE GREAT RECKONING · Publication maintenance register · Preservation first. Examination second. Conclusion last.</footer>
 </body>
 </html>
