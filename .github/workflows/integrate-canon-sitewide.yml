@@ -1,5 +1,5 @@
 name: Integrate Canon across the complete site
-on:
+'on':
   push:
     branches:
       - gh-pages
