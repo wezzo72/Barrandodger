@@ -296,5 +296,68 @@
     "real_device_browser_tests": false,
     "screen_reader_tests": false,
     "qualification": "Source-level improvements only; no claim of real-device or assistive-technology verification."
+  },
+  "latest_current_checkpoint": {
+    "date": "2026-12-28",
+    "publishing_branch": "gh-pages",
+    "audited_source_commit": "1092ac188f0d98ed247acd3058768c2df04fb7db",
+    "github_pages_deployment": {
+      "run_id": 52250583951,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52250583951"
+    },
+    "canon_integration_workflow": {
+      "run_id": 52250585697,
+      "status": "completed",
+      "conclusion": "failure",
+      "runner_assigned": false,
+      "steps_executed": 0,
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52250585697"
+    },
+    "canon_coverage": {
+      "main_site_pages": 273,
+      "main_site_valid_references": 273,
+      "edition_pages": 112,
+      "edition_valid_references": 112,
+      "combined_pages": 385,
+      "combined_valid_references": 385,
+      "missing": 0,
+      "qualification": "Direct source-level reference checks across the current integration scope; not a runtime browser audit."
+    },
+    "archive_navigation": {
+      "pages_with_static_local_destinations_checked": 57,
+      "unresolved_local_destinations": 0,
+      "static_attributes_checked": [
+        "href",
+        "src",
+        "poster",
+        "data-src"
+      ],
+      "pdf_destinations_routed_to_exact_preserved_source_files": 13,
+      "source_branch": "grok-site-reconstruction"
+    },
+    "sitemap": {
+      "public_in_scope_routes": 384,
+      "missing_in_scope_routes": 0,
+      "technical_404_excluded": true,
+      "added_routes": 60
+    },
+    "runtime_limitations": {
+      "newly_restored_page_live_http_checks": "not fully verified by available browser crawler",
+      "mobile_real_device": "not tested",
+      "screen_reader": "not tested",
+      "browser_speech_playback": "not tested",
+      "pdf_epub_integrity": "not tested",
+      "external_http_and_script_generated_links": "not fully tested"
+    }
+  },
+  "latest_canon_coverage_audit": {
+    "main_site": "273/273",
+    "resonata_eternis": "112/112",
+    "combined": "385/385",
+    "missing_script_references": 0,
+    "source_commit": "1092ac188f0d98ed247acd3058768c2df04fb7db",
+    "qualification": "Source-reference presence only; does not prove page runtime or device accessibility."
   }
 }

@@ -32,16 +32,30 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <p class="lead">A public record of improvements to the visitor experience, Canon's editorial tools, navigation and the checks performed on this publication. The purpose is to make the archive easier to use while being honest about what has—and has not—been verified.</p>
 <div class="notice"><strong>Editorial rule:</strong> Preservation first. Examination second. Conclusion last. Original source records and authored works are not replaced by this maintenance register. A technical check does not establish the truth of a disputed claim or amount to an independent investigation.</div>
 <section class="panel">
-<div class="status">Publication checkpoint · 28 December 2026 · GitHub Pages deployment confirmed</div>
+<div class="status">Current integrated publication audit · 28 December 2026</div>
+<h2>Expanded archive coverage and restored source navigation</h2>
+<p>The latest audited <code>gh-pages</code> source state is commit <a href="https://github.com/wezzo72/Barrandodger/commit/1092ac188f0d98ed247acd3058768c2df04fb7db"><code>1092ac1</code></a>. Its GitHub Pages deployment <a href="https://github.com/wezzo72/Barrandodger/actions/runs/52250583951">52250583951</a> completed successfully.</p>
+<ul>
+<li><strong>Main-site Canon integration:</strong> 273 of 273 HTML pages in the expanded shared integration scope contain the correct main-site script reference.</li>
+<li><strong>Resonata Eternis:</strong> 112 of 112 edition HTML pages contain the edition's own Canon script reference.</li>
+<li><strong>Combined source coverage:</strong> 385 of 385 in-scope HTML pages have the expected Canon reference. This confirms source-level integration, not browser execution on every page.</li>
+<li><strong>Archive navigation:</strong> 57 restored or newly recovered pages were checked for static local <code>href</code>, <code>src</code>, <code>poster</code> and <code>data-src</code> destinations against the publishing-branch tree. No unresolved local destinations remained in that sample.</li>
+<li><strong>Original documents:</strong> 13 PDF links were routed to their exact preserved files in the <code>grok-site-reconstruction</code> branch. The PDF source files were not rewritten or replaced.</li>
+<li><strong>Sitemap:</strong> all 384 public in-scope HTML routes are now listed; the technical <code>404.html</code> page is intentionally omitted.</li>
+</ul>
+<p class="muted">The separate Canon integration workflow still fails before execution because GitHub assigns no runner; its latest recorded run is <a href="https://github.com/wezzo72/Barrandodger/actions/runs/52250585697">52250585697</a>, with no runner and zero executed steps. Direct source inspection was used instead. New restored pages could not all be independently fetched by the available browser crawler, so live HTTP, script execution, PDF/EPUB rendering, real-device mobile, screen-reader and speech-playback testing remain outstanding.</p>
+</section>
+<section class="panel">
+<div class="status">Earlier publication checkpoint · 28 December 2026</div>
 <h2>Homepage verification gateway published</h2>
 <p>The homepage now includes a dedicated <a href="index.html#verification">How to examine the archive</a> section linking directly to the Website Link Audit, Sitewide Evidence Audit, Evidence Register and Source Register. This is a navigation improvement: it does not certify the archive or replace inspection of the underlying material.</p>
 <ul>
-<li><strong>Latest confirmed published branch:</strong> <a href="https://github.com/wezzo72/Barrandodger/commit/efbd4d13e5384f54ffdc9120756255e8de94e515"><code>68eb2df7befd31b0019bc29e903c09fa36249ed2</code></a>; GitHub Pages deployment run <a href="https://github.com/wezzo72/Barrandodger/actions/runs/52244449582">52243559633 completed successfully</a>.</li>
+<li><strong>Latest confirmed published branch:</strong> <a href="https://github.com/wezzo72/Barrandodger/commit/efbd4d13e5384f54ffdc9120756255e8de94e515"><code>efbd4d13e5384f54ffdc9120756255e8de94e515</code></a>; GitHub Pages deployment run <a href="https://github.com/wezzo72/Barrandodger/actions/runs/52244449582">52244449582 completed successfully</a>.</li>
 
 <li><strong>Repository source check:</strong> the homepage contains the new section and the linked audit, evidence and source-register HTML files are present in the publishing branch.</li>
 <li><strong>Focused route sample:</strong> the existing link-audit register records 370 local link and asset references across seven entry pages, with no missing internal destinations in that sample. The Narrations library records 65 entries and 38 direct page links checked against the repository inventory.</li>
 </ul>
-<div class="notice"><strong>Automation issue — openly disclosed.</strong> The separate “Integrate Canon across the complete site” workflow continues to fail before execution: GitHub assigns no runner and the job contains no executed steps. The latest recorded failure is <a href="https://github.com/wezzo72/Barrandodger/actions/runs/52244415051">run 52243561166</a>. This is a workflow scheduling failure, not evidence that the integration script itself ran and failed. The page-by-page source audit below was therefore performed directly against the publishing branch.</div>
+<div class="notice"><strong>Automation issue — openly disclosed.</strong> The separate “Integrate Canon across the complete site” workflow continues to fail before execution: GitHub assigns no runner and the job contains no executed steps. The earlier recorded failure was <a href="https://github.com/wezzo72/Barrandodger/actions/runs/52244415051">run 52244415051</a>. This is a workflow scheduling failure, not evidence that the integration script itself ran and failed. The page-by-page source audit below was therefore performed directly against the publishing branch.</div>
 <p class="muted">These are repository and deployment checks. They do not establish that every destination responds in a live browser, that every document opens, or that every page has passed substantive editorial examination.</p>
 </section>
 <section class="panel">
@@ -80,14 +94,14 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <p class="muted">These are repository and source-level checks. They do not prove that every page has been tested in a live browser, that every external link responds, or that every document opens correctly on every device.</p>
 </section>
 <section class="panel">
-<div class="status">CANON · FULL SOURCE-REFERENCE AUDIT · 28 DECEMBER 2026</div>
-<h2>Canon is integrated across the two publication scopes</h2>
+<div class="status">HISTORICAL BASELINE · 28 DECEMBER 2026 · BEFORE ARCHIVE RESTORATION</div>
+<h2>Earlier 327-page Canon source-reference baseline</h2>
 <p>Canon is the project-specific, third-person AI editorial narrator conceived by Barran Dodger. The current publishing branch was audited directly because the separate automation workflow did not receive a GitHub runner. Each in-scope HTML file was retrieved from <code>gh-pages</code> and checked for its relevant Canon script reference.</p>
 <ul>
 <li><strong>Shared visitor-facing site:</strong> all 215 of 215 HTML pages in the script's defined scope contain the shared <code>/Barrandodger/canon-sitewide.js</code> reference. No missing references were found.</li>
 <li><strong>Resonata Eternis edition:</strong> all 112 of 112 edition HTML pages contain the edition's own <code>/Barrandodger/resonata-eternis/edition/canon-sitewide.js</code> reference. No missing references were found.</li>
 <li><strong>Combined result:</strong> 327 of 327 in-scope HTML pages contain the expected Canon integration reference. This is a source-level integration audit, not a claim that all 327 pages have passed individual live-browser, screen-reader or speech-playback tests.</li>
-<li><strong>Public audit registers:</strong> the same 327-page result is recorded in the <a href="resonata-eternis/edition/website-link-audit.html">Website Link Audit</a> and its <a href="resonata-eternis/edition/data/website-link-audit.json">machine-readable JSON register</a>.</li>
+<li><strong>Public audit registers:</strong> the earlier 327-page result is recorded in the <a href="resonata-eternis/edition/website-link-audit.html">Website Link Audit</a> and its <a href="resonata-eternis/edition/data/website-link-audit.json">machine-readable JSON register</a>.</li>
 <li><strong>Preservation boundary:</strong> historical mirror pages, rendered source captures, source-sweep material, the legacy homepage snapshot and the tabs template remain outside the shared insertion scope, as specified by the integration policy.</li>
 <li><strong>Edition homepage cleanup:</strong> three stray literal backslash-n sequences that appeared as text in the edition homepage source were removed in commit <a href="https://github.com/wezzo72/Barrandodger/commit/7140f55d9cd92705340d075b8d98e253e007a0b6">7140f55</a>. Its deployment is checked separately from the earlier successful publication.</li>
 <li><strong>Canon profile cleanup:</strong> one stray escaped newline was removed from <code>canon.html</code> in commit <a href="https://github.com/wezzo72/Barrandodger/commit/68eb2df7befd31b0019bc29e903c09fa36249ed2">68eb2df</a>.</li>
@@ -110,7 +124,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px;color:#a6a6a2;font-siz
 <li>Checking all external destinations and every visitor journey. The existing focused route sample is not a full-site live link crawl.</li>
 <li>Substantive page-by-page review of the accuracy and balance of each page's claims, source classifications and contrary material. Canon's automated page category is editorial guidance, not a human fact-check.</li>
 </ul>
-<p class="muted">The website is published and the 327-page Canon source-reference audit is complete. These remaining checks are deliberately not described as passed.</p>
+<p class="muted">The earlier 327-page Canon source-reference baseline was complete at that checkpoint. These remaining checks are deliberately not described as passed.</p>
 </section>
 <div class="grid">
 <section class="panel"><h3>Website Link Audit</h3><p class="muted">See the focused navigation review, repaired destination and scope limitations.</p><a href="resonata-eternis/edition/website-link-audit.html">Read the link audit →</a></section>
