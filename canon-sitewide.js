@@ -1,5 +1,5 @@
 /* CANON — sitewide impartial AI editorial narrator for The Witness Remains.
-   Full-site rollout: all 1,075 non-edition HTML pages are in scope; the separate 113-page Resonata Eternis edition retains its existing Canon integration. Publishing workflow runs on gh-pages changes and reports exact changed/skipped counts.
+   Full-site rollout: 1,075 non-edition HTML pages are in scope; the 113-page Resonata Eternis edition retains its separate Canon integration. Diagnostic publishing run.
    Commentary is AI-generated editorial guidance, not independent verification.
    Speech uses the visitor's browser/device; it is not a studio recording. */
 (function () {
