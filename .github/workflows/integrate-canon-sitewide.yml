@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - gh-pages
+      - main
     paths:
       - '**.html'
       - 'canon-sitewide.js'
