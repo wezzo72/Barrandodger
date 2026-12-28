@@ -109,3 +109,13 @@ The exact 2024 annual all-domain sent query was replayed and paginated through s
 Additional threads opened: IBAC acknowledgement `18efbb057a590b49` (4 messages; automated receipt and assessment-process guidance, no decision in thread); multi-recipient ICAC/IBAC-related thread `18efa73d99e04fc6` (5 messages; delivery failures and no substantive institutional reply in the retrieved thread); multi-recipient Legal Aid/Ombudsman/AGS/parliamentary letter `18eee9275f4ac9ea` (1 sent message; no reply in thread). Sensitive user-authored allegations and personal/legal details are not reproduced in the public archive.
 
 The 2016 annual query was exhausted at 113 rows over three pages (50 + 50 + 13), with no further token; recipient screening remains incomplete and two academic-contact leads were noted. The recent 2026-12-27/28 query returned 20 thread rows against estimate 22; Gmail identified two SPAM-filtered omissions and returned no continuation token. Remaining gaps include cross-year deduplication, full thread classification, attachment retrieval, security-filtered content, and unfinished annual searches for other years. Coverage remains partial.
+
+
+## 29 December 2026 continuation
+
+- Recent sent query 27–29 December: 9 thread rows, no continuation token, no security omissions reported. Two institutional candidate threads were opened: NSW Police subpoena correspondence (6 messages) and a broad multi-agency message blocked by Gmail sending limit (2 messages; message was not sent).
+- 2023 Q3 sent query: 11 pages, 506 thread rows, no further token; one suspicious-content omission reported.
+- 2023 Q4 sent query: 4 pages, 178 thread rows, no further token; one suspicious-content omission reported.
+- Full thread bodies retrieved for NDIA section 100 internal review notification (3 messages; decision PDF still not inspected), Victoria Police assistance correspondence (6 messages), NDIA ministerial representation acknowledgement (3 messages), and IBAC PID follow-up (2 messages). Full police-originating wording and institutional responses are transcribed in the dated batch; unnecessary sensitive user-authored content is excluded.
+- Additional WIC/WorkSafe, Legal Services Board Victoria, National Redress Scheme and Thorne Harbour Health threads are candidates for full review. Gmail links and IDs are in the batch record.
+- These page totals are query rows, not deduplicated unique institutional thread totals. Two suspicious-content omissions, cross-batch reconciliation, attachment recovery, and remaining years/quarters are outstanding. No completeness claim.
