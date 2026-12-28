@@ -10,7 +10,7 @@
  * Deliberately preserved without modification:
  *   - site-mirror/ historical source snapshots
  *   - rendered-html/ preserved source/rendered material
- *   - resonata-eternis/edition/ (has its own Canon implementation)
+ *   - resonata-eternis/edition/ (separately integrated and verified in its own edition)
  *   - gmail-drive-sweep/ source captures
  *   - the pre-redesign homepage and tabs/_template.html
  *
@@ -48,7 +48,7 @@ function walk(dir) {
       }
     } else if (entry.isFile() && /\.html?$/i.test(entry.name)) {
       const rel = path.relative(root, full).split(path.sep).join("/");
-      if (!isVisitorFacing(rel)) { preserved++; return; }
+      if (!isVisitorFacing(rel)) { preserved++; continue; }
       processFile(full, rel);
     }
   }
