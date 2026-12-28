@@ -68,7 +68,7 @@
   ],
   "reader_entry_pages_checked": 13,
   "automated_live_tests": 0,
-  "remaining": "Audit all HTML files and JavaScript-generated links; validate every local destination; inspect every publication/source landing page; test mobile/desktop and the six reader journeys; verify Pages deployment.",
+  "remaining": "Complete live HTTP testing of local and external links; inspect the remaining 112 edition pages substantively; test the six end-to-end reader journeys, mobile and desktop accessibility, browser speech, and PDF/EPUB integrity. The 327-page Canon source-reference audit is complete.",
   "latest_update": "2026-12-28",
   "additional_work": {
     "evidence_inventory_records": 4281,
@@ -101,12 +101,12 @@
   ],
   "latest_checkpoint": {
     "date": "2026-12-28",
-    "publication_commit": "00bf7d541a81722e8786e963de577218e24663b6",
+    "publication_commit": "efbd4d13e5384f54ffdc9120756255e8de94e515",
     "github_pages_deployment": {
-      "run_id": 52241533121,
+      "run_id": 52244449582,
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52241533121"
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52244449582"
     },
     "homepage_change": "Added a public How to examine the archive section linking to the Website Link Audit, Sitewide Evidence Audit, Evidence Register and Source Register.",
     "current_edition_inventory": {
@@ -125,11 +125,11 @@
       "qualification": "Repository-path check only; not end-to-end browser playback testing."
     },
     "canon_automation": {
-      "workflow_run_id": 52219171882,
+      "workflow_run_id": 52244415051,
       "status": "completed",
       "conclusion": "failure",
-      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52219171882",
-      "note": "The separate automated Canon integration workflow failed. The failure cause has not been established from the available run logs and remains under investigation. This does not reverse the successful GitHub Pages deployment."
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52244415051",
+      "note": "GitHub assigned no runner and no job steps executed. The direct source-reference audit was completed separately."
     },
     "outstanding": [
       "Obtain and diagnose the Canon integration workflow failure",
@@ -170,17 +170,19 @@
     },
     "publication_integrity_register_commit": "8ff743d8c22021dd7b4c6ea41def6bc234a61e4d",
     "canon_integration_workflow": {
-      "run_id": 52241535088,
+      "run_id": 52244415051,
       "status": "completed",
       "conclusion": "failure",
-      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52241535088",
-      "note": "The workflow again failed before any job step ran because no runner was assigned. Direct source-level integration audit was completed independently."
+      "url": "https://github.com/wezzo72/Barrandodger/actions/runs/52244415051",
+      "note": "The automation workflow failed before execution because no runner was assigned. Direct source-level coverage was checked across both publication scopes."
     },
     "canon_coverage_audit": {
       "main_pages": "215/215",
       "edition_pages": "112/112",
       "combined": "327/327",
-      "missing_script_references": 0
+      "missing_script_references": 0,
+      "source_audit_commit": "1a6dd02da130f2dc7c549fe393f29413ef590490",
+      "qualification": "Every in-scope HTML file contains the expected Canon script reference. This is source-level coverage, not live browser or substantive evidence verification."
     },
     "qualification": "Successful Pages deployment and complete source-level Canon script-reference coverage do not constitute a complete browser, accessibility, live-link or source-document verification."
   },
@@ -206,5 +208,6 @@
     },
     "qualification": "Direct source inspection of every HTML page in the two defined publication sets. Confirms script-reference presence and path form only; does not prove runtime execution, page-specific commentary quality, live link resolution, browser playback, accessibility, or full document integrity.",
     "exclusions": "Historical snapshots, preserved rendered source material, source captures and template files are not included in the visitor-facing integration totals."
-  }
+  },
+  "publication_integrity_register_commit": "1cb5fb07ac72592ffa186faaa38d0e7812ce818c"
 }
