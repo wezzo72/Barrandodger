@@ -114,7 +114,7 @@ header{align-items:flex-start;flex-direction:column}
       <div><strong>Examination second</strong><span>Explain what a record supports—and what it does not.</span></div>
       <div><strong>Conclusion last</strong><span>Leave uncertainty visible and readers free to verify.</span></div>
     </div>
-    <div class="actions"><a class="btn primary" href="/Barrandodger/resonata-eternis/edition/canon.html">Meet Canon</a><a class="btn secondary" href="/Barrandodger/resonata-eternis/edition/narrations.html">Hear the page narrations</a></div>
+    <div class="actions"><a class="btn primary" href="/Barrandodger/resonata-eternis/edition/canon.html">Meet Canon</a><a class="btn secondary" href="/Barrandodger/resonata-eternis/edition/narrations.html">Hear the page narrations</a><button class="btn secondary" type="button" id="canon-home-speak">Hear Canon’s introduction</button></div>
   </div>
 </section>
 
@@ -242,5 +242,8 @@ Free GitHub Pages edition · Original source material remains preserved in the a
 <script src="/Barrandodger/resonata-eternis/edition/global-visitor-counter.js" defer></script>
 <script src="/Barrandodger/resonata-eternis/edition/canon-sitewide.js" defer></script>
 <script src="/Barrandodger/canon-sitewide.js" defer></script>
+<script>
+(()=>{const b=document.getElementById("canon-home-speak");if(!b)return;b.addEventListener("click",()=>{if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){const n=document.getElementById("canon-home-audio-note");if(n)n.textContent="Spoken narration is not supported by this browser. The written introduction remains available.";return;}window.speechSynthesis.cancel();const t=new SpeechSynthesisUtterance("I am Canon. I am the impartial AI editorial narrator and guide to The Witness Remains. My purpose is to help readers navigate the documentary record, publications, correspondence, research, testimony, historical material and spiritual writings assembled within this archive. I distinguish what a document records from what its author alleges, what a witness remembers, what an analyst infers, what an official body has determined and what remains unresolved. I do not rewrite original evidence, manufacture conclusions or present allegations as established facts. I do not claim to be a human witness, lawyer, court, independent investigator or divine authority. I preserve context, identify uncertainty, explain the available evidence and allow readers to examine the original material themselves. Preservation first. Examination second. Conclusion last. Time is the witness. Truth is the judge.");t.lang="en-AU";t.rate=.94;window.speechSynthesis.speak(t);});})();
+</script>
 </body>
 </html>
