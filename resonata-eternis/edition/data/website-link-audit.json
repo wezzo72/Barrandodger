@@ -286,5 +286,15 @@
       "remaining_item": "The S48 plan-review PDF above."
     },
     "qualification": "Source-level link/path review only. The 23 preserved bulk-import/reconstructed snapshots retain their original root-relative structure. External HTTP responses, generated links, fragment targets, document rendering and real-device accessibility remain unverified."
+  },
+  "accessibility_source_review": {
+    "checked": "2026-12-28",
+    "canon_panels_mobile_breakpoints": true,
+    "keyboard_focus_visible": true,
+    "narration_status_aria_live": "polite",
+    "prefers_reduced_motion": true,
+    "real_device_browser_tests": false,
+    "screen_reader_tests": false,
+    "qualification": "Source-level improvements only; no claim of real-device or assistive-technology verification."
   }
 }

@@ -79,6 +79,7 @@
     "#canon-reader-tools{position:fixed;z-index:9998;right:14px;bottom:14px;display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100vw - 28px);padding:5px;background:#080b12eF;border:1px solid #b99a6277;border-radius:8px;box-shadow:0 8px 28px #0008}" +
     "#canon-page-divider{height:1px;max-width:1160px;margin:34px auto;background:linear-gradient(90deg,transparent,#d4b477aa,#75434a88,transparent)}" +
     "@media(max-width:600px){#canon-public-face{margin:16px 10px 26px;padding:20px 17px}#canon-reader-tools{right:7px;bottom:7px;left:7px;justify-content:center;max-width:none}#canon-reader-tools button{padding:10px 11px;font-size:9px}}";
+  css.textContent += "#canon-public-face button:focus-visible,#canon-public-face a:focus-visible,#canon-reader-tools button:focus-visible{outline:3px solid #fff;outline-offset:3px}@media(prefers-reduced-motion:reduce){#canon-public-face,#canon-reader-tools{scroll-behavior:auto;animation:none;transition:none}}";
   document.head.appendChild(css);
 
   function say(text) {
@@ -108,7 +109,7 @@
       '<div class="cpf-label cpf-category" style="margin-top:13px"></div>' +
       '<h2 id="canon-public-title"></h2>' +
       '<p class="cpf-copy"></p><p class="cpf-context"></p>' +
-      '<p class="cpf-small">I am Canon, the impartial AI editorial narrator of The Witness Remains. I am an AI guide, not a human witness, lawyer, court, independent investigator or divine authority. My commentary is distinct from the original evidence and is not authentication or an independent finding.</p>' +
+      '<p class="cpf-small" role="status" aria-live="polite">I am Canon, the impartial AI editorial narrator of The Witness Remains. I am an AI guide, not a human witness, lawyer, court, independent investigator or divine authority. My commentary is distinct from the original evidence and is not authentication or an independent finding.</p>' +
       '<div><button type="button" class="cpf-intro">▶ Hear Canon’s introduction</button>' +
       '<button type="button" class="cpf-page">▤ Read this page aloud</button>' +
       '<button type="button" class="cpf-stop">■ Stop</button>' +
