@@ -1,0 +1,68 @@
+:root{
+  --bg:#EDE5D5;
+  --ink:#1A1612;
+  --muted:#718078;
+  --panel:#F7F1E6;
+  --line:#B99A55;
+  --accent:#702B32;
+  --urgent:#702B32;
+  --link:#702B32;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Palatino Linotype",Palatino,"Iowan Old Style","Times New Roman",serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  font-size:18px;
+}
+h1,h2,h3,.brand,.eyebrow,.tab{
+  font-family:"Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
+  letter-spacing:.02em;
+}
+h1{font-weight:700;line-height:1.15;color:#111B2C}
+h2{color:var(--accent)}
+a{color:var(--link);text-underline-offset:3px}
+a:hover{color:#111B2C}
+.site-header{background:#111B2C;color:#EDE5D5;border-bottom:3px solid var(--urgent)}
+.header-inner{max-width:1180px;margin:0 auto;padding:1.5rem 1.25rem 1.2rem}
+header a{color:#EDE5D5;text-decoration:none}
+.brand{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.sub{color:var(--muted);font-size:.9rem;margin-top:.3rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.1rem;margin-top:1.2rem;font-size:.85rem;font-family:"Avenir Next","Segoe UI",sans-serif}
+nav a{opacity:.92}
+nav a:hover{opacity:1;text-decoration:underline}
+main{max-width:1180px;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+.card,.panel,.box,.now{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-left:4px solid var(--urgent);
+  padding:1.1rem 1.2rem;
+  margin:1rem 0;
+}
+
+@media (max-width: 760px) {
+  body { font-size: 20px; line-height: 1.65; }
+  .brand { font-size: .95rem; }
+  .sub { font-size: 1.05rem; }
+  nav { font-size: 1.05rem; gap: .7rem 1rem; }
+  h1 { font-size: 1.85rem; }
+  h2 { font-size: 1.4rem; }
+  .card, .panel, .box, .now { font-size: 1.05rem; }
+}
+.emergency-sos-banner{background:#b30000;color:#fff;border-bottom:4px solid #ffd400;font-family:Arial,Helvetica,sans-serif;padding:18px 16px;text-align:center}
+.sos-inner{max-width:1100px;margin:0 auto}
+.sos-alert{display:inline-block;background:#ffd400;color:#7a0000;font-weight:800;font-size:1.15rem;letter-spacing:.03em;padding:8px 14px;border-radius:6px;margin-bottom:12px}
+.sos-message{max-width:900px;margin:8px auto;font-size:1rem;line-height:1.5}
+.sos-contact{margin-top:14px;padding:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:8px;display:inline-block;text-align:left}
+.sos-contact p{margin:4px 0;font-size:1rem}
+.sos-contact a{color:#ffe066;font-weight:700}
+.sos-note{margin-top:12px;font-size:.9rem;opacity:.95}
+
+@media (max-width:600px){
+  .emergency-sos-banner{padding:14px 10px}
+  .sos-alert{font-size:1rem}
+  .sos-message{font-size:.95rem}
+}
+
