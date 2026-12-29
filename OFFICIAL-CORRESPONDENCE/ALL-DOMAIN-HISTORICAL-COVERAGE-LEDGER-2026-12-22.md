@@ -119,3 +119,13 @@ The 2016 annual query was exhausted at 113 rows over three pages (50 + 50 + 13),
 - Full thread bodies retrieved for NDIA section 100 internal review notification (3 messages; decision PDF still not inspected), Victoria Police assistance correspondence (6 messages), NDIA ministerial representation acknowledgement (3 messages), and IBAC PID follow-up (2 messages). Full police-originating wording and institutional responses are transcribed in the dated batch; unnecessary sensitive user-authored content is excluded.
 - Additional WIC/WorkSafe, Legal Services Board Victoria, National Redress Scheme and Thorne Harbour Health threads are candidates for full review. Gmail links and IDs are in the batch record.
 - These page totals are query rows, not deduplicated unique institutional thread totals. Two suspicious-content omissions, cross-batch reconciliation, attachment recovery, and remaining years/quarters are outstanding. No completeness claim.
+
+
+## 30 December 2026 continuation
+
+- 2023 Q2 (`after:2023/04/01 before:2023/07/01`): page 1 = 50 thread rows; page 2 = 50 thread rows; continuation token remains after page 2. Page 1 reported one SUSPICIOUS_CONTENT omission. This exact query is not exhausted.
+- 2022 Q4 (`after:2022/10/01 before:2023/01/01`): page 1 = 50 thread rows; continuation token remains. This exact query is not exhausted.
+- 29–30 December 2026 (`after:2026/12/29 before:2026/12/31`): 2 thread rows / 34 messages by thread metadata; no continuation token.
+- Six selected threads fully retrieved for review: NDIS Commission (3), PWDA (10), IBAC CASE-20231101 (4), IBAC CASE-20233846 (2), PM&C FOI (3), IMHA (6). Classification and Gmail links are in the 30 December batch record.
+- The NDIS Commission thread lists the 28 October 2022 provider-registration decision PDF; the attachment is not yet downloaded or examined. Other attachments remain uncollected.
+- No annual or whole-mailbox completeness claim. Cross-batch thread-ID reconciliation, later outcome searches, outstanding pages and security-filtered content remain open.
