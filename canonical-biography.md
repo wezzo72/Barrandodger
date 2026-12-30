@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: canonical-biography
 title: "The Witness Remains — Complete Canonical Biography"
 permalink: /canonical-biography.html
 ---
