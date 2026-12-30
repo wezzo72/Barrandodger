@@ -402,7 +402,34 @@ Likewise, my failure to respond immediately to a communication must not automati
 
 I reserve my right to clarify, correct, supplement or provide further evidence concerning this declaration.
 
-11. FINAL DECLARATION
+11. AUDIO HARASSMENT, ELECTRONIC HARASSMENT, SURVEILLANCE AND VOICE-TO-SKULL
+
+I report audio harassment, electronic harassment and surveillance. I have identified the experiences I describe as V2K, voice-to-skull. I have documented that identification in my forensic analysis. I ask that those reports be examined. I do not ask that they be treated as an established finding merely because I state them.
+
+I identify the mechanism I have examined as the microwave auditory effect, also called the Frey effect. In 1962 Allan H. Frey reported that modulated electromagnetic energy could induce an auditory perception in human subjects. The paper is Human Auditory System Response to Modulated Electromagnetic Energy, Journal of Applied Physiology, volume 17, pages 689 to 692. That paper documents a studied effect. It does not, by itself, establish that the effect was directed at me, and it does not establish the identity of any person responsible.
+
+I have also documented patents that describe proposed apparatus for inducing a sensation of sound without an ordinary external speaker. A patent confirms that an inventor described a proposed apparatus and that a patent office published the description. It does not confirm that the apparatus was built, that it works as claimed, that it was deployed, or that it was aimed at me. I state that limit because my own forensic analysis states it. I do not consent to the existence of the patents being treated as proof that any person used them against me. I equally do not consent to the unsettled mechanism being used as a reason to ignore the harassment I report, the distress, or the request for protection.
+
+The public documents named in that analysis are these:
+
+* Allan H. Frey, Human Auditory System Response to Modulated Electromagnetic Energy, Journal of Applied Physiology, 1962, volume 17, pages 689 to 692. https://journals.physiology.org/doi/abs/10.1152/jappl.1962.17.4.689
+* United States patent 4,877,027, Hearing System, Wayne B. Brunkan, issued 31 October 1989. It describes inducing sound in the head by modulated microwave. https://patents.google.com/patent/US4877027A
+* United States patent 6,470,214, Method and device for implementing the radio frequency hearing effect, assigned to the United States Air Force, issued 22 October 2002. On the patent’s own wording, it describes intelligible subjective sound produced by means of the radio-frequency hearing effect. https://patents.google.com/patent/US6470214B1
+* United States patent 6,052,336, Apparatus and method of broadcasting audible sound using ultrasonic sound as a carrier, Austin Lowrey III, issued 18 April 2000. This patent concerns an ultrasonic carrier. It is not the Frey effect. I include it because my analysis names it as a separate documented proposal. https://patents.google.com/patent/US6052336A
+* United States patent 5,159,703, Silent Subliminal Presentation System, Oliver M. Lowery, issued 27 October 1992. This patent concerns a subliminal carrier. It is not itself the Frey effect. https://patents.google.com/patent/US5159703A
+* The Air Force Research Laboratory paper I cite as Bioeffects of Selected Non-Lethal Weapons. A declassified paper documents what that paper says. It does not document that any system described in it was used on me.
+
+I do not set out operating parameters, waveforms or construction details in this declaration. The patents are public. The question for investigation is not how to build an apparatus. The question is whether any such mechanism, or any other form of audio harassment, electronic harassment or surveillance, occurred in my circumstances and, if it did, who was responsible.
+
+The examination already on this record is the electronic surveillance and voice-to-skull page: https://gods-witness-remains.grok.me/electronic-surveillance-v2k . The index of those papers is https://gods-witness-remains.grok.me/every-page.html . The Technology of Torture dossier is https://github.com/wezzo72/Barrandodger/blob/main/myaidrive-pdfs/ASIC/THE%20TECHNOLOGY%20OF%20TORTURE%20A%20FORENSIC%20DOSSIER%20ON%20VOICE-TO-SKULL%20_V2K__%20NEUROWEAPO.pdf . The forensic statement on entrapment, poverty and V2K is https://github.com/wezzo72/Barrandodger/blob/main/rendered-pdfs/forensic-entrapment-poverty-v2k.pdf . The recording I identify as audio harassment through the speakers is https://github.com/wezzo72/Barrandodger/blob/main/TV%20recording%20%E2%80%94%20audio%20harassment%20through%20the%20speakers.pdf .
+
+I report hearing degrading, threatening and intrusive voices, including voices I have described as coming through a television or through speakers, and voices I have described as seeming to arise without an ordinary speaker. I allege that these are real experiences I have endured. I have not obtained an independent technical determination establishing the source, the mechanism, or the identity of any person responsible. I request that the reports be recorded accurately and examined, including any original recordings, rather than dismissed by assumption or treated as proved because a patent exists.
+
+I do not consent to audio harassment, electronic harassment, surveillance, or the use of any technology of the kind described in the documents above, to intimidate me, degrade me, isolate me, interfere with my sleep or my faith, or make me more vulnerable to exploitation.
+
+A PATENT IS NOT A FINDING THAT THE APPARATUS WAS USED ON ME. THE REPORT IS NOT A REASON TO IGNORE THE HARM.
+
+12. FINAL DECLARATION
 
 I am entitled to live without exploitation, coercion, intimidation, abuse or retaliation.
 
