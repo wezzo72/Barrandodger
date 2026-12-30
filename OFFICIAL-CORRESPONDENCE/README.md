@@ -268,3 +268,10 @@ A further 12 recent 2026 threads were retrieved in plain-text format for full-me
 ## 31 December 2026 — 2023 Q2 Gmail continuation
 
 - [31 December 2026 Gmail continuation — 2023 Q2 pages 1–4](2026/2026-12-31-gmail-continuation-2023-q2-pages-1-4.md): all-domain sent query `in:sent after:2023/04/01 before:2023/07/01`; pages 1–4 returned 200 raw thread-summary rows, page 4 still has a continuation token, and page 1 reported one SUSPICIOUS_CONTENT omission. Selected full threads examined: NDIS Commission (3 messages; provider-registration explanation, separate reportable-incident concerns not determined), Commonwealth Ombudsman (2; no Ombudsman reply in retrieved thread; includes third-party clarification), and Victoria Police Police Conduct Unit / Ombudsman / IBAC complaint (1 sent message; no reply in thread). Other candidates include MHT, IMHA, Victorian BDM, OPA, NDIS PID, Monash Health, PM&C PID, AFCA, ASIC and National Security Hotline. No unique total is claimed; deduplication, further pages, full bodies and attachment recovery remain outstanding.
+
+
+## 31 December 2026 — further historical Gmail continuation
+
+- [2023 Q2 pages 1–4](2026/2026-12-31-gmail-continuation-2023-q2-pages-1-4.md): 200 raw thread-summary rows, continuation remains after page 4; one suspicious-content omission on page 1. Selected NDIS Commission, Commonwealth Ombudsman and Victoria Police/IBAC/Ombudsman threads retrieved in full and classified.
+- [2022 Q4 page 1](2026/2026-12-31-gmail-continuation-2022-q4-page-1.md): 50 raw rows, continuation remains; institutional candidates include PM&C, NDIA, DSS, WorkSafe Victoria, courts, Attorney-General, MPs and IMHA. Pets of the Homeless full 4-message thread records a substantive response, an offer of temporary foster-care assistance for Crystal, and closure without consent. PM&C thread is a previously indexed duplicate.
+- These are partial date-partition batches, not a complete historical archive. Deduplication, further pages, full bodies, attachment bytes and later outcome searches remain outstanding.
