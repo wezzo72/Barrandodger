@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10131a">
+<meta name="description" content="The complete Canonical Biography, forensic examination and valuation of Dr Richard William McLean — narrated by Canon.">
+<title>The Witness Remains — Complete Canonical Biography</title>
+<link rel="canonical" href="https://wezzo72.github.io/Barrandodger/resonata-eternis/edition/canonical-biography.html">
+<style>
+:root{color-scheme:dark;--bg:#10131a;--panel:#191f29;--ink:#f3eee5;--muted:#c0c0bf;--gold:#d8bd83;--line:#394351}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(160deg,#1b2431 0,#10131a 42rem);color:var(--ink);font:17px/1.78 Georgia,serif}
+a{color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}a:hover{color:#fff}
+header{border-bottom:1px solid var(--line);padding:18px max(22px,calc((100vw - 1040px)/2));font:12px/1.5 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+header a{text-decoration:none}main{width:min(920px,calc(100% - 36px));margin:42px auto 80px;background:var(--panel);border:1px solid var(--line);padding:clamp(24px,5vw,64px);box-shadow:0 24px 70px #0006}
+article{overflow-wrap:anywhere}article h1,article h2,article h3,article h4{color:#ead7aa;line-height:1.2}article h1{font-size:clamp(30px,5vw,46px);margin-top:0}article h2{font-size:clamp(24px,4vw,32px);margin-top:2.1em;border-bottom:1px solid var(--line);padding-bottom:.4em}article h3{font-size:22px;margin-top:1.7em}article p,article li{color:#e7e1d7}article blockquote{border-left:3px solid var(--gold);margin:1.5em 0;padding:.5em 1.2em;background:#ffffff08;color:#ddd}article img{max-width:100%;height:auto}article table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}article th,article td{border:1px solid var(--line);padding:8px;text-align:left}article hr{border:0;border-top:1px solid var(--line);margin:2em 0}.loading{color:var(--muted);font:14px Arial,sans-serif}
+footer{width:min(920px,calc(100% - 36px));margin:-48px auto 48px;color:var(--muted);font:13px/1.6 Arial,sans-serif}
+@media(max-width:600px){body{font-size:16px}main{margin:20px auto 64px;padding:22px 18px}}
+@media print{body{background:#fff;color:#111}main{background:#fff;color:#111;border:0;box-shadow:none;width:100%;margin:0;padding:0}article p,article li{color:#111}article h1,article h2,article h3{color:#222}header,footer{color:#333}a{color:#222}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+<header><a href="index.html">Resonata Eternis</a> · The Witness Remains · <a href="index.html">Return to the main publication</a></header>
+<main><article id="biography"><p class="loading">Loading the complete canonical biography…</p></article></main>
+<footer>Published as part of Resonata Eternis — The Witness Remains. The source text is preserved separately in canonical-biography.md. <a href="canonical-biography.md">Open the source text</a>.</footer>
+<script>
+(async function(){
+ const target=document.getElementById('biography');
+ try{
+  const response=await fetch('canonical-biography.md',{cache:'no-store'});
+  if(!response.ok) throw new Error('The biography source could not be loaded ('+response.status+').');
+  let source=await response.text();
+  source=source.replace(/^---\s*[\s\S]*?\n---\s*\n/,'');
+  if(!window.marked) throw new Error('The page renderer did not load. Use the source-text link below.');
+  window.marked.setOptions({gfm:true,breaks:false});
+  target.innerHTML=window.marked.parse(source);
+ }catch(error){
+  target.innerHTML='<h1>The Complete Canonical Biography</h1><p>'+String(error.message).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'</p><p><a href="canonical-biography.md">Open the complete preserved source text</a>.</p>';
+ }
+})();
+</script>
+</body></html>
