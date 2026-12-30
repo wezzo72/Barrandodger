@@ -83,3 +83,10 @@ Query: in:sent after:2023/04/01 before:2023/07/01; page size 50.
 **Coverage status: incomplete.** No annual or whole-mailbox completeness claim is made.
 
 PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
+
+
+## 31 December 2026 — 2023 Q2 and 2022 Q4 continuation
+
+- 2023 Q2 query `in:sent after:2023/04/01 before:2023/07/01`: pages 1–4 returned 200 raw thread-summary rows; page 4 returned a continuation token. Page 1 reported one SUSPICIOUS_CONTENT omission. Full threads retrieved for NDIS Commission (3 messages; provider-registration explanation, separate reportable-incident issue not determined), Commonwealth Ombudsman (2; no Ombudsman reply in that thread, includes third-party clarification), and Victoria Police Police Conduct Unit / Ombudsman / IBAC complaint (1 sent message; no reply in thread). Batch: `2026/2026-12-31-gmail-continuation-2023-q2-pages-1-4.md`.
+- 2022 Q4 query `in:sent after:2022/10/01 before:2023/01/01`: fresh page 1 returned 50 rows against estimate 201+ and a continuation token. Candidate recipients include PM&C, NDIA, DSS, WorkSafe Victoria, Federal Circuit and Family Court, Victorian Attorney-General and parliamentary offices, IMHA, OPA and Pets of the Homeless. Full Pets of the Homeless thread (4 messages) shows a substantive response: no funding/housing assistance, offer to arrange temporary foster care for Crystal through social workers, then clarification that the organisation would close the submission without consent. PM&C thread is a duplicate of the previously examined thread. Batch: `2026/2026-12-31-gmail-continuation-2022-q4-page-1.md`.
+- Both queries remain incomplete. 2023 Q2 page 5 onward and 2022 Q4 page 2 onward remain. Counts are raw query rows, not deduplicated unique cases. Cross-batch reconciliation, further full-body retrieval, attachments and subsequent-outcome searches remain outstanding. No completeness claim.
