@@ -1,1 +1,85 @@
- 
+# All-domain historical sent-mail coverage ledger — maintained 31 December 2026
+
+Mailbox: connected Gmail account. Searches use sent-mail date partitions and no recipient-domain restriction unless explicitly stated. Scope includes government, regulators, disability and health services, police, legal services, ombudsmen, elected representatives, insurers, advocacy organisations and other public institutions.
+
+## Coverage ledger
+
+| Partition | Observed retrieval | Pagination status | Notes |
+|---|---:|---|---|
+| 2026 annual | Multiple pages in earlier batches; not exhausted | Incomplete | Current recent date windows have been separately checked; cross-batch reconciliation outstanding |
+| 2025 annual | 266 thread-summary rows across 6 pages | Exhausted for exact query | 50+50+50+50+50+16; raw rows, not unique agency cases |
+| 2024 annual | 288 thread-summary rows across 6 pages | Exhausted for exact query | 50+50+50+50+50+38; thread dates may cross year boundaries |
+| 2023 Q4 | 178 thread-summary rows across 4 pages | Exhausted for exact query | One suspicious-content omission reported |
+| 2023 Q3 | 506 thread-summary rows across 11 pages | Exhausted for exact query | One suspicious-content omission reported |
+| 2023 Q2 | 200 thread-summary rows across pages 1–4 | **Not exhausted** | Page 4 continuation token remains; page 1 reported one SUSPICIOUS_CONTENT omission |
+| 2023 Q1 | Not exhausted in this ledger | Outstanding | Search and pagination required |
+| 2022 Q4 | 50 rows, page 1 | **Not exhausted** | Continuation token was present; further pages outstanding |
+| 2022 Q1–Q3 / annual remainder | Not exhausted | Outstanding | Search and pagination required |
+| 2021 | Initial annual sample only | Incomplete | Earlier first-page searches were capped; further partitions required |
+| 2020 | Initial annual sample and quarterly checks | Incomplete | Further date partitions and reconciliation required |
+| 2019 annual | 51 rows across 2 pages | Exhausted for exact query | Full screening and deduplication outstanding |
+| 2018 annual | 22 rows | No continuation token | Screening and deduplication outstanding |
+| 2017 annual | 268 rows / 281 messages across 6 pages | Exhausted for exact query | Visible summaries screened for institutional recipients; thread-level classification remains |
+| 2016 annual | 113 rows across 3 pages | Exhausted for exact query | Recipient screening and deduplication remain |
+| Pre-2016 | Not exhausted | Outstanding | Search all available historical dates |
+
+## Recent 2026 date partitions
+
+- 21–23 December: 6 thread summaries.
+- 24–26 December: 2 thread summaries in one query; another replay returned 4 summaries / 119 thread messages for its slightly different date boundary.
+- 26–28 December: 20 thread summaries against estimate 22; two SPAM omissions; no continuation token.
+- 27–29 December: 9 thread summaries; no continuation token.
+- 29–31 December: 2 thread summaries / 34 thread messages; no continuation token.
+
+These recent windows are not a substitute for the 2026 annual query. Thread message counts are Gmail metadata, not counts of unique complaints.
+
+## Selected earlier preservation and examination
+
+- November 2026 audit batches 01–12: 126 thread IDs / 3,870 messages by thread metadata; earlier batch records describe the classifications and outstanding unopened threads.
+- 2025 audit batches 01–17: 162 examined thread IDs and the message totals recorded in the master README; later 2025 annual pagination produced 266 raw query rows and requires cross-batch ID reconciliation.
+- 2019 AHPRA notification thread 16e0ed2516f23ae9: 3 messages; full-thread preservation record exists.
+- 2019 NDIS / NHPOPC threads: 16d61fa2b8eca63c, 16eb985f16749273, 16d041edaef13367; full records exist with personal details redacted.
+- 2023 Q3/Q4 selected threads include NSW Police subpoena correspondence, NDIA section 100 review notification, Victoria Police assistance correspondence, NDIA ministerial representation acknowledgement and IBAC acknowledgement.
+- 2024 selected threads include AAT/NCAT matter 2024/7082 and IBAC acknowledgement.
+- 2025 selected threads include NSW Trustee & Guardian, NSW Health Community Intake, NDIS Commission, Commonwealth Bank, ICC and NSW ICAC Inspector correspondence.
+- 30 December 2026 selected threads: NDIS Commission provider-registration explanation (3 messages), PWDA Redress advocacy (10), IBAC CASE-20231101 (4), IBAC CASE-20233846 (2), PM&C FOI (3), IMHA (6).
+- 31 December 2026 selected threads: NDIS Commission thread 189063e6440a13b6 (3 messages), Commonwealth Ombudsman thread 188c7af84c3ed00f (2), Victoria Police / IBAC / Ombudsman complaint thread 1889ff8a35e9c523 (1). Their classifications and source Gmail links are in the dated batch file.
+
+## 31 December 2026 — 2023 Q2 page continuation
+
+Query: in:sent after:2023/04/01 before:2023/07/01; page size 50.
+
+- Page 1: 50 rows; one SUSPICIOUS_CONTENT omission; continuation present.
+- Page 2: 50 rows; continuation present.
+- Page 3: 50 rows; continuation present.
+- Page 4: 50 rows; continuation present.
+- Total pages 1–4: 200 raw thread-summary rows. Page 5 and later pages remain.
+- Relevant candidates surfaced include NDIS Commission, AHRC, Commonwealth Ombudsman, Victoria Police Police Conduct Unit, IBAC, Mental Health Tribunal, Independent Mental Health Advocacy, Victorian BDM / Department of Justice, Office of the Public Advocate, NDIS PID, Monash Health, PM&C PID, AFCA, ASIC, National Security Hotline and Victorian parliamentary correspondence.
+- Full bodies retrieved for threads 189063e6440a13b6, 188c7af84c3ed00f and 1889ff8a35e9c523. The first contains a provider-registration explanation but does not determine the separate incident concerns. The second contains sender correspondence and a third-party clarification, but no Ombudsman reply in that thread. The third is a one-message complaint to Victoria Police and Ombudsman with IBAC copied; no reply in that thread.
+- Other visible responses include an MHT hearing cancellation / new-date process, BDM application instructions, and an AFCA response candidate requiring full-thread retrieval. Delivery failures must be distinguished from refusals.
+
+## Interpretation and safeguards
+
+1. All row totals above are raw Gmail query results unless explicitly stated otherwise. They must not be summed as unique institutional threads.
+2. Deduplicate by Gmail thread ID across date windows, recipient searches and previous batches.
+3. Gmail may return a thread because one message matches the date query while other messages in that thread fall outside the interval.
+4. A sent message or a one-message thread supports only “no reply located in this retrieved thread”; it does not prove no response exists elsewhere.
+5. Distinguish substantive response, acknowledgement only, partial response, delivery failure, no reply located in the retrieved thread, and unresolved follow-up.
+6. Preserve source wording in full source records. Redact passwords, credentials, financial account identifiers, residential addresses, phone numbers and unnecessary sensitive third-party information from public copies.
+7. Attachment identifiers are not attachment bytes. Download and inspect relevant attachments before describing their contents.
+8. Gmail filters spam, confidential, encrypted and suspicious content; some filtered items may not be visible or enumerated.
+
+## Remaining work
+
+- Continue 2023 Q2 from the page-4 continuation token.
+- Continue 2022 Q4 from its page-1 continuation token.
+- Complete 2023 Q1, remaining 2022 quarters, 2021, 2020 and the full 2026 annual search.
+- Search all available dates before 2016.
+- Retrieve full bodies for the remaining candidate agency threads, and attachment bytes for relevant decisions.
+- Search later conversations for subsequent decisions and outcomes.
+- Reconcile all Gmail thread IDs against every earlier batch and update exact unique totals only after reconciliation.
+- Record every surfaced security-filter omission and the limits of what can be recovered.
+
+**Coverage status: incomplete.** No annual or whole-mailbox completeness claim is made.
+
+PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
