@@ -99,3 +99,10 @@ PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
 - Selected full threads retrieved: AAT 2021/7478 order correspondence (186b9a3c82d681ca, 4 messages; substantive procedural direction, clarification unresolved); Commonwealth Ombudsman PID assessment (186e88eea2d6e4e3, 2; acknowledgement/process update, outcome not present); Ombudsman supporting-evidence submission (186fcc1febcaee02, 2; delivery failed because message was 26 MB against a 20 MB limit); Federal Court general enquiries (1872ac9d04dc2d34, 5; procedural clarification and legal-advice referral); IBAC CASE-20231101 (18670ed9f8e308fd, 5; acknowledgement/assessment, outcome unresolved); NDIS Commission shared-material thread (18670c439158b27d, 3; response located, substantive outcome unclassified).
 - Further candidates include VCAT, AFSA, IMHA, ASIC, AHRC, MHCC, NDIA, MPs and Governor-General's office. The dated batch contains the selected Gmail links and thread-level classifications.
 - Raw rows may overlap other date partitions and contain messages outside the query window. Deduplication, remaining pages, attachment bytes and subsequent-outcome searches remain outstanding. No completeness claim.
+
+
+## 1 January 2027 — 2023 Q1 page 5 continuation
+
+- Query `in:sent after:2023/01/01 before:2023/04/01`; pages 1–5 returned 250 raw rows (50 per page). Page 5 has a continuation token; page 6 onward remains. Query estimate 201 (lower bound); no page-5 omission count returned.
+- Additional full threads: National Justice Project 1862417270c3f4cd (4 messages; substantive response, outside scope/capacity and referral); Commonwealth Ombudsman PID 1861027aaf0d7b05 (3; sent submission/forwarding, no Ombudsman reply in thread); NDIA/NDIS Commission 1860a0741603de33 (1 sent message; no reply in thread). Candidate contacts include MP Michael Sukkar, Government House Victoria and Governor-General's office.
+- Counts are raw and may overlap other date partitions. Further pages, deduplication, later-outcome searches and attachment review remain outstanding. No completeness claim.
