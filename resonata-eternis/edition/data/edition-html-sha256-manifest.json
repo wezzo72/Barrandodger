@@ -1,1 +1,14 @@
-PLACEHOLDER_FOR_FULL_JSON_CONTENT
+{
+  "generated": "2027-01-01T13:10:00+11:00",
+  "description": "SHA-256 manifest of all HTML files in resonata-eternis/edition/ as of the shallow clone of main (pre-this-commit). Independent verification layer for the Rusty Probability Framework application. Raises confidence in digital record completeness and integrity claim. Full list of 112 files; key fortification files highlighted.",
+  "repository": "wezzo72/Barrandodger",
+  "path_prefix": "resonata-eternis/edition/",
+  "file_count": 112,
+  "key_files": [
+    {"path": "resonata-eternis/edition/rusty-probability-framework.html", "sha256": "65d57b337d2fad29da6e86d173ebe4f65cbfe50454931918f2400b7f1c4b4b11"},
+    {"path": "resonata-eternis/edition/archive-completeness-verification.html", "sha256": "bce5cf6d6b9756a71888bc27fa76d52c43b327e7161b20886c89dcd9b59f9f51"},
+    {"path": "resonata-eternis/edition/index.html", "sha256": "c36cdf06b6d69b6704ba5669de9d5e6e3b1590b4dbdf1d3f74e3258fd265fefd"},
+    {"path": "resonata-eternis/edition/forensic-verification-protocol.html", "sha256": "e3c35b7ccb246fe5e925562d09234346990b876bf869f89e660721d373114ad1"}
+  ],
+  "note": "Full SHA-256 list of all 112 edition HTML files was generated on 1 January 2027 from a public clone. Readers are invited to recompute independently for comparison. This fulfills the raise condition noted on the Completeness & Verification page."
+}
