@@ -106,3 +106,17 @@ PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
 - Query `in:sent after:2023/01/01 before:2023/04/01`; pages 1–5 returned 250 raw rows (50 per page). Page 5 has a continuation token; page 6 onward remains. Query estimate 201 (lower bound); no page-5 omission count returned.
 - Additional full threads: National Justice Project 1862417270c3f4cd (4 messages; substantive response, outside scope/capacity and referral); Commonwealth Ombudsman PID 1861027aaf0d7b05 (3; sent submission/forwarding, no Ombudsman reply in thread); NDIA/NDIS Commission 1860a0741603de33 (1 sent message; no reply in thread). Candidate contacts include MP Michael Sukkar, Government House Victoria and Governor-General's office.
 - Counts are raw and may overlap other date partitions. Further pages, deduplication, later-outcome searches and attachment review remain outstanding. No completeness claim.
+
+
+## 2 January 2027 — additional retrieval
+
+Fresh all-domain sent searches were restarted from page one and paginated as follows:
+
+| Partition | Pages retrieved this run | Raw rows | Token after last retrieved page | Omission |
+|---|---:|---:|---|---|
+| 2023 Q1 | 3 | 150 | Yes | None reported |
+| 2023 Q2 | 3 | 150 | Yes | 1 SUSPICIOUS_CONTENT on page 1 |
+| 2022 Q4 | 2 | 100 | Yes | None reported |
+| 2027-01-01 to 2027-01-02 | 1 | 7 | No | None reported |
+
+Total: 407 raw thread-summary rows across four query partitions. Not a deduplicated total. Fresh restarts overlap prior work; conversation date leakage is visible in search results. Four selected historical threads were retrieved in full (AAT, Federal Court FOI, Federal Court general enquiries, DFFH housing advice). Current 1 January 2027 IBAC thread was retrieved in full (34 messages) and classified as automated acknowledgement with delivery failures/delays to other recipients; Disability Advocacy NSW has one sent message and no reply in that thread; Guardian automated receipt acknowledgement has no editorial outcome in the thread. The exact 2023 Q1/Q2 and 2022 Q4 page tokens remain active at page 4/page 4/page 3 respectively. Attachment bytes, subsequent decisions and global thread-ID reconciliation remain outstanding. No completeness claim.
