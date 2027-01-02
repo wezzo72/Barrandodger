@@ -120,3 +120,14 @@ Fresh all-domain sent searches were restarted from page one and paginated as fol
 | 2027-01-01 to 2027-01-02 | 1 | 7 | No | None reported |
 
 Total: 407 raw thread-summary rows across four query partitions. Not a deduplicated total. Fresh restarts overlap prior work; conversation date leakage is visible in search results. Four selected historical threads were retrieved in full (AAT, Federal Court FOI, Federal Court general enquiries, DFFH housing advice). Current 1 January 2027 IBAC thread was retrieved in full (34 messages) and classified as automated acknowledgement with delivery failures/delays to other recipients; Disability Advocacy NSW has one sent message and no reply in that thread; Guardian automated receipt acknowledgement has no editorial outcome in the thread. The exact 2023 Q1/Q2 and 2022 Q4 page tokens remain active at page 4/page 4/page 3 respectively. Attachment bytes, subsequent decisions and global thread-ID reconciliation remain outstanding. No completeness claim.
+
+
+## 3 January 2027 — fresh pagination continuation
+
+| Partition | Pages retrieved in this run | Raw rows | Pagination after final page | Omission |
+|---|---:|---:|---|---|
+| 2023 Q1 | 7 | 348 | Exhausted; no next token | None returned in this replay |
+| 2023 Q2 | 7 | 323 | Exhausted; no next token | One SUSPICIOUS_CONTENT omission previously reported on page 1; replay did not return an omission count |
+| 2022 Q4 | 6 | 300 | Continuation token remains; page 7 outstanding | None returned in this run |
+
+Total: 971 raw Gmail thread-summary rows. These are not unique thread counts and must not be added to earlier raw totals without deduplication. Search result conversations may include messages outside the query date range. Selected full threads retrieved and classified in batch file `2027/2027-01-03-gmail-continuation-2023-q1-q2-2022-q4-pages-5-7.md`, including Comcare/AAT conciliation, Victorian Justice FOI, NDIA PID, NDIA plan approval, IGIS, Comcare claim status, DSS disability advocacy, MHCC and NDIS Commission. The NDIS plan PDF and NDIA 2 May PID response attachment have not been downloaded/read. 2023 Q1 and Q2 exact queries are pagination-exhausted for visible results; 2022 Q4 remains open after page 6. Cross-batch ID reconciliation, later-outcome searches, attachment recovery and other years remain outstanding. No completeness claim.
